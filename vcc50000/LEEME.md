@@ -1,6 +1,6 @@
 # VCC50000 (versión del artefacto)
 
-Copia del artefacto de Claude, versión 1798596584-4008 (30 dic 2026): index.html e img/.
+Copia del artefacto de Claude, versión 1798644379-5cd8 (30 dic 2026): index.html e img/.
 
 - Fuente viva: https://claude.ai/artifact/EFomPBPBYKfWgWVx3Chs26
 - La base de datos (miembros, planes, precios, solicitudes, etc.) NO está en esta carpeta; vive en el artefacto.
