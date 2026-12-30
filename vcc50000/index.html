@@ -264,6 +264,12 @@ body::before { background: var(--surface) !important; } .bar1 .container { gap: 
 .bk-page .grade-badge { color: #fff; } .bk-page .bar { background: #efe8d8; } .bk-page .tag-input { color: #0a7348; } .bk-page .tag-est { color: #0f56b3; } .bk-page .tag-example { color: #805b0d; } .bk-page h2, .bk-page h3 { color: #fff; } .bk-page + .bk-page { margin-top: 14px; }
 
 .btn.btn-run{background:#0f7a3d;border-color:#0f7a3d;color:#fff}.btn.btn-run:hover{background:#0b5f2f;border-color:#0b5f2f;color:#fff}.btn.btn-run:disabled{opacity:.6}.dcf-s td,.dcf-s th{text-align:right}.dcf-s .mid{font-weight:800;outline:2px solid #0f7a3d;outline-offset:-2px}
+.rd{max-width:760px}.rd p{line-height:1.65;font-size:15px;margin:0 0 10px}.rd h3{margin:22px 0 8px}.rd-idea{font-weight:700;border-left:4px solid var(--gold);padding:6px 12px;background:var(--surface-2)}
+.rd figure{margin:14px 0 6px;border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--card)}.rd figure svg{width:100%;max-width:520px;height:auto;display:block;margin:0 auto}.rd figcaption{font-size:12.5px;color:var(--muted);text-align:center;margin-top:8px}
+.rd ul{padding-left:18px;margin:0}.rd li{margin:5px 0;line-height:1.5}.rd .ah-card{margin-top:14px}.rd-warn{border-left:4px solid var(--red)}.rd-src{align-items:start}.rd-src a{overflow-wrap:anywhere}
+.rd-q{border:0;border-top:1px solid var(--line);padding:10px 0;margin:0}.rd-q legend{font-weight:700;padding:0;float:left;width:100%;margin-bottom:4px}.rd-q label{display:block;clear:both;padding:4px 0}.rd-fb{font-size:13px;font-weight:700}.rd-fb.ok{color:var(--green)}.rd-fb.bad{color:var(--red)}
+.rd-foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.rd-card,.rd-hero{text-align:left;cursor:pointer;border-top:4px solid var(--gold)}.rd-hero{display:block;width:100%;margin-bottom:12px}.rd-b{border-top-color:var(--green)}.rd-a{border-top-color:var(--ink)}.rd-meta{font-size:12px;color:var(--muted)}button.rd-go{background:none;border:0;cursor:pointer;font-family:inherit;white-space:nowrap}
+@media (min-width:1081px) and (max-width:1599px){.bar1 .container{flex-wrap:wrap;row-gap:0}.bar2{order:9;flex:1 0 100%}.nav-links > a, .sub-btn{padding:8px 0 9px}.search{flex:1 1 150px}.bar-r{margin-left:auto}}
 </style>
 
   <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
@@ -275,9 +281,9 @@ body::before { background: var(--surface) !important; } .bar1 .container { gap: 
           <div class="has-sub"><button type="button" class="sub-btn" aria-expanded="false" data-nav="plan"><span data-i18n="nav.plan">My plan</span></button><div class="sub-menu"><a href="#onboarding" data-i18n="nav.p1">1. Investor profile</a><a href="#build" data-i18n="nav.p2">2. Portfolio</a><a href="#projection" data-i18n="nav.p3">3. Projection</a><a href="#portfolios" data-nav="portfolios">4. <span data-i18n="nav.pfs">My portfolios</span></a><a href="#realestate" data-nav="realestate">4b. <span data-i18n="nav.re2">My real estate</span></a><a href="#screener" data-nav="screener">5. <span data-i18n="nav.sc">Asset selection</span></a><a href="#options" data-nav="options">6. <span data-i18n="nav.op">Options study</span></a><a class="sub-me" href="#space" data-nav="space"><span>5. <span data-i18n="nav.space">My space</span><b class="dotn" data-alert hidden></b></span><small data-i18n="nav.spd">Your place: plan, reports, orders and questions</small></a></div></div>
           <div class="has-sub"><button type="button" class="sub-btn" aria-expanded="false" data-nav="insight"><span data-i18n="nav.insight">Insight</span></button><div class="sub-menu"><a href="#explorer" data-nav="explorer" data-i18n="nav.explorer">Explorer</a><a href="#portfolio" data-nav="tools" data-i18n="nav.portfolio">Portfolio check</a><a href="#insight" data-nav="insight" data-i18n="in.side">Company analysis</a><a href="#analyzer" data-nav="tools" data-i18n="nav.analyzer">Property analyzer</a><a href="#toolbox" data-nav="tools" data-i18n="nav.svtools">Service tools</a></div></div>
           <div class="has-sub"><button type="button" class="sub-btn" aria-expanded="false" data-nav="community"><span data-i18n="nav.comm">Our community</span></button><div class="sub-menu"><a href="#plans" data-nav="community"><span data-i18n="nav.plans">Subscription plans</span><b class="dotn" data-subme hidden></b></a><a href="#clients" data-nav="community" data-staff hidden><span data-i18n="nav.clients">Client directory</span><b class="dotn" data-subteam hidden></b></a></div></div>
-          <a href="#market" data-nav="market" data-i18n="nav.market">Market</a>
           <a href="#macro" data-nav="macro" data-i18n="nav.mac">Macro &amp; geopolitics</a>
           <a href="#academy" data-nav="academy" data-i18n="nav.acad">Academy</a>
+          <a href="#market" data-nav="market" data-i18n="nav.market">Marketplace</a>
           </nav><div class="lang-switch lang-m" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="es" aria-pressed="true">ES</button></div></div>
       <div class="search"><input id="siteSearch" type="search" autocomplete="off" placeholder="Search services and tools" data-i18n-ph="nav.search" aria-label="Search"/><div class="search-out" id="searchOut" hidden></div></div>
       <div class="bar-r"><div class="lang-switch lang-d" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="es" aria-pressed="true">ES</button></div><button type="button" class="au-b" data-auth="in" hidden></button><button type="button" class="au-b au-b2" data-auth="up" hidden></button><a class="util-me" href="#space" data-nav="space" hidden><span data-mychip>My space</span><b class="dotn" data-alert hidden></b></a><button class="util-cta" type="button" data-principal-advisor><span>Asesor</span><span class="cta-l"> Principal.ai</span></button></div>
@@ -286,7 +292,7 @@ body::before { background: var(--surface) !important; } .bar1 .container { gap: 
     <div class="strip" id="planStrip" tabindex="0" aria-label="Plan"></div>
   </header>
 
-  <div class="frame"><aside class="rail"><div class="calm" aria-hidden="true"><div class="calm-in"><i class="calm-stars"></i><i class="calm-sun"></i><svg class="cw cw1" viewBox="0 0 800 200" preserveAspectRatio="none"><path d="M0 40 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 V200 H0 Z"/></svg><svg class="cw cw2" viewBox="0 0 800 200" preserveAspectRatio="none"><path d="M0 40 q100 -24 200 0 t200 0 q100 -24 200 0 t200 0 q100 -24 200 0 t200 0 q100 -24 200 0 t200 0 V200 H0 Z"/></svg><svg class="cw cw3" viewBox="0 0 800 200" preserveAspectRatio="none"><path d="M0 40 q100 -30 200 0 t200 0 q100 -30 200 0 t200 0 q100 -30 200 0 t200 0 q100 -30 200 0 t200 0 V200 H0 Z"/></svg></div></div><nav aria-label="Workspace"><a class="rg-home" href="#space"><span data-i18n="nav.start">Home of my space</span></a><div class="rg" data-rg="plan"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-plan"><span data-i18n="nav.plan">My plan</span></button><div class="rg-b" id="rg-plan"><a href="#onboarding"><span data-i18n="nav.p1">1. Investor profile</span></a><a href="#build"><span data-i18n="nav.p2">2. Portfolio</span></a><a href="#projection"><span data-i18n="nav.p3">3. Projection</span></a><a href="#portfolios">4. <span data-i18n="nav.pfs">My portfolios</span></a><a href="#realestate">4b. <span data-i18n="nav.re2">My real estate</span></a><a href="#screener">5. <span data-i18n="nav.sc">Asset selection</span></a><a href="#options">6. <span data-i18n="nav.op">Options study</span></a></div></div><div class="rg" data-rg="insight"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-insight"><span data-i18n="nav.insight">Insight</span></button><div class="rg-b" id="rg-insight"><a href="#explorer"><span data-i18n="nav.explorer">Explorer</span></a><a href="#portfolio"><span data-i18n="nav.portfolio">Portfolio check</span></a><a href="#insight"><span data-i18n="in.side">Company analysis</span></a><a href="#requests"><span data-i18n="nav.reqs">My reports</span></a><a href="#analyzer"><span data-i18n="nav.analyzer">Property analyzer</span></a><a href="#toolbox"><span data-i18n="nav.svtools">Service tools</span></a></div></div><div class="rg" data-rg="community"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-community"><span data-i18n="nav.comm">Our community</span></button><div class="rg-b" id="rg-community"><a href="#plans"><span data-i18n="nav.plans">Subscription plans</span><b class="dotn" data-subme hidden></b></a><a href="#clients" data-staff hidden><span data-i18n="nav.clients">Client directory</span><b class="dotn" data-subteam hidden></b></a></div></div><div class="rg" data-rg="market"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-market"><span data-i18n="nav.market">Market</span></button><div class="rg-b" id="rg-market"><a href="#market"><span data-i18n="mk.side">Skills and agents</span></a><a href="#orders"><span data-i18n="nav.orders">My orders</span><b class="dotn" data-ordopen hidden></b></a></div></div><div class="rg" data-rg="macro"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-macro"><span data-i18n="nav.mac">Macro &amp; geopolitics</span></button><div class="rg-b" id="rg-macro"><a href="#macro"><span data-i18n="mc.side">Indicators and risks</span></a></div></div><div class="rg" data-rg="academy"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-academy"><span data-i18n="nav.acad">Academy</span></button><div class="rg-b" id="rg-academy"><a href="#academy"><span data-i18n="ac.side">My courses</span></a></div></div><div class="rg" data-rg="help"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-help"><span data-i18n="nav.help">Support</span></button><div class="rg-b" id="rg-help"><a href="#cases"><span data-i18n="nav.cases">My questions</span><b class="dotn" data-unread hidden></b></a><a href="#assistant"><span data-i18n="nav.ai">Advisor and memory</span></a></div></div><div class="rg" data-rg="team" data-staff hidden><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-team"><span data-i18n="nav.tm">Team</span></button><div class="rg-b" id="rg-team"><a href="#team"><span data-i18n="nav.team">Client questions</span><b class="dotn" data-teamopen hidden></b></a><a href="#teamreports"><span data-i18n="nav.treq">Report requests</span><b class="dotn" data-reqopen hidden></b></a><a href="#teamorders"><span data-i18n="nav.tord">Client orders</span><b class="dotn" data-ordteam hidden></b></a><a href="#products"><span data-i18n="nav.products">Market products</span></a></div></div><p class="save-state" id="saveState"></p><button type="button" class="calm-btn" data-calm aria-pressed="false"></button></nav></aside><main id="main" tabindex="-1">
+  <div class="frame"><aside class="rail"><div class="calm" aria-hidden="true"><div class="calm-in"><i class="calm-stars"></i><i class="calm-sun"></i><svg class="cw cw1" viewBox="0 0 800 200" preserveAspectRatio="none"><path d="M0 40 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 V200 H0 Z"/></svg><svg class="cw cw2" viewBox="0 0 800 200" preserveAspectRatio="none"><path d="M0 40 q100 -24 200 0 t200 0 q100 -24 200 0 t200 0 q100 -24 200 0 t200 0 q100 -24 200 0 t200 0 V200 H0 Z"/></svg><svg class="cw cw3" viewBox="0 0 800 200" preserveAspectRatio="none"><path d="M0 40 q100 -30 200 0 t200 0 q100 -30 200 0 t200 0 q100 -30 200 0 t200 0 q100 -30 200 0 t200 0 V200 H0 Z"/></svg></div></div><nav aria-label="Workspace"><a class="rg-home" href="#space"><span data-i18n="nav.start">Home of my space</span></a><div class="rg" data-rg="plan"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-plan"><span data-i18n="nav.plan">My plan</span></button><div class="rg-b" id="rg-plan"><a href="#onboarding"><span data-i18n="nav.p1">1. Investor profile</span></a><a href="#build"><span data-i18n="nav.p2">2. Portfolio</span></a><a href="#projection"><span data-i18n="nav.p3">3. Projection</span></a><a href="#portfolios">4. <span data-i18n="nav.pfs">My portfolios</span></a><a href="#realestate">4b. <span data-i18n="nav.re2">My real estate</span></a><a href="#screener">5. <span data-i18n="nav.sc">Asset selection</span></a><a href="#options">6. <span data-i18n="nav.op">Options study</span></a></div></div><div class="rg" data-rg="insight"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-insight"><span data-i18n="nav.insight">Insight</span></button><div class="rg-b" id="rg-insight"><a href="#explorer"><span data-i18n="nav.explorer">Explorer</span></a><a href="#portfolio"><span data-i18n="nav.portfolio">Portfolio check</span></a><a href="#insight"><span data-i18n="in.side">Company analysis</span></a><a href="#requests"><span data-i18n="nav.reqs">My reports</span></a><a href="#analyzer"><span data-i18n="nav.analyzer">Property analyzer</span></a><a href="#toolbox"><span data-i18n="nav.svtools">Service tools</span></a></div></div><div class="rg" data-rg="community"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-community"><span data-i18n="nav.comm">Our community</span></button><div class="rg-b" id="rg-community"><a href="#plans"><span data-i18n="nav.plans">Subscription plans</span><b class="dotn" data-subme hidden></b></a><a href="#clients" data-staff hidden><span data-i18n="nav.clients">Client directory</span><b class="dotn" data-subteam hidden></b></a></div></div><div class="rg" data-rg="macro"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-macro"><span data-i18n="nav.mac">Macro &amp; geopolitics</span></button><div class="rg-b" id="rg-macro"><a href="#macro"><span data-i18n="mc.side">Indicators and risks</span></a></div></div><div class="rg" data-rg="academy"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-academy"><span data-i18n="nav.acad">Academy</span></button><div class="rg-b" id="rg-academy"><a href="#academy"><span data-i18n="ac.side">My courses</span></a></div></div><div class="rg" data-rg="help"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-help"><span data-i18n="nav.help">Support</span></button><div class="rg-b" id="rg-help"><a href="#cases"><span data-i18n="nav.cases">My questions</span><b class="dotn" data-unread hidden></b></a><a href="#assistant"><span data-i18n="nav.ai">Advisor and memory</span></a></div></div><div class="rg" data-rg="team" data-staff hidden><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-team"><span data-i18n="nav.tm">Team</span></button><div class="rg-b" id="rg-team"><a href="#team"><span data-i18n="nav.team">Client questions</span><b class="dotn" data-teamopen hidden></b></a><a href="#teamreports"><span data-i18n="nav.treq">Report requests</span><b class="dotn" data-reqopen hidden></b></a><a href="#teamorders"><span data-i18n="nav.tord">Client orders</span><b class="dotn" data-ordteam hidden></b></a><a href="#products"><span data-i18n="nav.products">Market products</span></a></div></div><div class="rg" data-rg="market"><button type="button" class="rg-h" aria-expanded="false" aria-controls="rg-market"><span data-i18n="nav.market">Marketplace</span></button><div class="rg-b" id="rg-market"><a href="#market"><span data-i18n="mk.side">Skills and agents</span></a><a href="#orders"><span data-i18n="nav.orders">My orders</span><b class="dotn" data-ordopen hidden></b></a></div></div><p class="save-state" id="saveState"></p><button type="button" class="calm-btn" data-calm aria-pressed="false"></button></nav></aside><main id="main" tabindex="-1">
     <!-- HERO -->
     <section class="hero" id="home" data-view="home">
       <div class="hero-split hero-film"><div class="calm" aria-hidden="true"><div class="calm-in"><i class="calm-stars"></i><i class="calm-sun"></i><svg class="cw cw1" viewBox="0 0 800 200" preserveAspectRatio="none"><path d="M0 40 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 q100 -18 200 0 t200 0 V200 H0 Z"/></svg><svg class="cw cw2" viewBox="0 0 800 200" preserveAspectRatio="none"><path d="M0 40 q100 -24 200 0 t200 0 q100 -24 200 0 t200 0 q100 -24 200 0 t200 0 q100 -24 200 0 t200 0 V200 H0 Z"/></svg><svg class="cw cw3" viewBox="0 0 800 200" preserveAspectRatio="none"><path d="M0 40 q100 -30 200 0 t200 0 q100 -30 200 0 t200 0 q100 -30 200 0 t200 0 q100 -30 200 0 t200 0 V200 H0 Z"/></svg></div></div><div class="hero-copy"><p class="eyebrow" data-i18n="hero.eyebrow">Multi-Asset Strategy · Markets · Florida Real Estate</p>
@@ -743,7 +749,7 @@ body::before { background: var(--surface) !important; } .bar1 .container { gap: 
       <div><b>VCC50000</b><p data-i18n="ft.tag">Asset Management · Trading Intelligence · Florida Real Estate</p></div>
       <div><b data-i18n="ft.company">Company</b><a href="#home" data-i18n="nav.home">Home</a><a href="#about" data-i18n="nav.about">About</a><a href="#services" data-i18n="nav.services">Services</a><a href="#faq" data-i18n="nav.faq">FAQ</a><a href="#contact" data-i18n="nav.contact">Contact</a></div>
       <div><b data-i18n="nav.plan">My plan</b><a href="#onboarding" data-i18n="nav.p1">1. Investor profile</a><a href="#build" data-i18n="nav.p2">2. Portfolio</a><a href="#projection" data-i18n="nav.p3">3. Projection</a><a href="#portfolios" data-i18n="nav.pfs">My portfolios</a></div>
-      <div><b data-i18n="nav.insight">Insight</b><a href="#explorer" data-i18n="nav.explorer">Explorer</a><a href="#portfolio" data-i18n="nav.portfolio">Portfolio check</a><a href="#insight" data-i18n="in.side">Company analysis</a><a href="#analyzer" data-i18n="nav.analyzer">Property analyzer</a><a href="#toolbox" data-i18n="nav.svtools">Service tools</a><a href="#plans" data-i18n="nav.comm">Our community</a><a href="#market" data-i18n="nav.market">Market</a></div>
+      <div><b data-i18n="nav.insight">Insight</b><a href="#explorer" data-i18n="nav.explorer">Explorer</a><a href="#portfolio" data-i18n="nav.portfolio">Portfolio check</a><a href="#insight" data-i18n="in.side">Company analysis</a><a href="#analyzer" data-i18n="nav.analyzer">Property analyzer</a><a href="#toolbox" data-i18n="nav.svtools">Service tools</a><a href="#plans" data-i18n="nav.comm">Our community</a><a href="#market" data-i18n="nav.market">Marketplace</a></div>
       <div><b>Legal</b><a href="#privacy" data-i18n="lg.p.t">Privacy</a><a href="#terms" data-i18n="lg.t.t">Terms and disclaimer</a></div></div>
     <div class="footer-grid"><div>© <span id="year"></span> VCC50000. <span data-i18n="ft.rights">All rights reserved.</span></div><div class="ft-legal" data-i18n="ft.legal">Informational content only. The plan, analyzer and tools are illustrative models, not investment, tax or legal advice. Services may be subject to applicable licenses, registrations, and professional requirements.</div></div></div>
   </footer>
@@ -835,7 +841,7 @@ body::before { background: var(--surface) !important; } .bar1 .container { gap: 
 
   const ES = {
     'nav.services': 'Servicios', 'nav.method': 'Método', 'nav.analyzer': 'Analizador de propiedades', 'nav.portfolio': 'Chequeo de portafolio',
-    'nav.re': 'Bienes raíces en Florida', 'nav.tools': 'Herramientas', 'nav.home': 'Inicio', 'nav.about': 'Nosotros', 'nav.allsv': 'Todos los servicios', 'nav.plan': 'Mi plan', 'nav.p1': '1. Perfil de inversor', 'nav.p2': '2. Portafolio', 'nav.p3': '3. Proyección', 'nav.svtools': 'Herramientas por servicio', 'nav.ai': 'Asesor y memoria', 'nav.faq': 'Preguntas', 'nav.explorer': 'Explorador', 'nav.insight': 'Insight', 'in.side': 'Análisis de compañías', 'nav.reqs': 'Mis informes', 'nav.treq': 'Solicitudes de informe', 'tr.d': 'Atiende los informes pedidos desde la página o por correo.', 'nav.tord': 'Pedidos de clientes', 'to.d': 'Cotiza, confirma pagos y entrega.', 'nav.comm': 'Nuestra comunidad', 'nav.plans': 'Planes de suscripción', 'nav.clients': 'Directorio de clientes', 'cm.t': 'Nuestra comunidad', 'cm.d': 'Elige cómo quieres estar con nosotros. Puedes empezar gratis y cambiar cuando quieras.', 'cl.d': 'Encuentra un cliente por nombre, apellido o email, e ingresa su plan.', 'nav.help': 'Ayuda', 'nav.tm': 'Equipo', 'nav.re2': 'Mis inmuebles', 'nav.sc': 'Selección de activos', 'nav.op': 'Estudio de opciones', 'nav.mac': 'Macro y geopolítica', 'nav.acad': 'Academia', 'mc.side': 'Indicadores y riesgos', 'ac.side': 'Mis cursos', 'mc.t': 'Análisis macro y geopolítico', 'mc.d': 'Indicadores macro de FRED, un termómetro de mercados y tu propio tablero de riesgos geopolíticos.', 'ac.t': 'Academia VCC50000', 'ac.d': 'Cursos construidos sobre las herramientas de la página: cada lección abre el lugar donde la practicas.', 'op.t': 'Estudio de opciones', 'op.d': 'De los conceptos a la selección de los mejores subyacentes y estrategias, con tu calculadora Black-Scholes y tus estudios de volatilidad y movimiento diario.', 'sc.t': 'Selección de activos', 'sc.d': 'Califica acciones, ETFs y cripto con tus propios criterios de calidad y evalúa lo que ya tienes.', 're.t': 'Mis inmuebles', 're.d': 'Compra, avalúos, créditos, contratos, arriendos y gastos de cada inmueble, con NOI, cap rate y flujo de caja.', 'tm.t': 'Escritorio del equipo', 'in.t': 'VCC50000 Insight', 'in.d': 'Estados financieros, ratios, pares e informe en PDF de cada compañía.', 'nav.market': 'Mercado', 'mk.side': 'Skills y agentes', 'nav.orders': 'Mis pedidos', 'nav.products': 'Productos del mercado', 'nav.mrules': 'Reglas del mercado', 'mk.t': 'Skills y agentes', 'mk.d': 'Solicita y usa skills y agentes preparados por VCC50000 para análisis, portafolios, bienes raíces y riesgo.', 'or.d': 'Cotización, pago y entrega de cada solicitud.', 'pd.d': 'Prepara, prueba y publica los skills y agentes de la compañía.', 'mr.1': 'Un skill es un conjunto de instrucciones que instalas en Claude. Un agente trabaja contigo en una conversación dentro de esta página. Ambos usan tu propia cuenta de Claude.', 'mr.2': 'Solicitar no te obliga a pagar. Con precio publicado eliges una opción, aceptas estas reglas y pagas en la página del proveedor de pago. Sin precio, el equipo envía primero una cotización. El equipo entrega después de confirmar el pago manualmente.', 'mr.3': 'Esta página no recibe ni guarda tarjetas, cuentas ni contraseñas. Verifica la dirección del enlace de pago antes de pagar.', 'mr.4': 'Ningún producto ejecuta operaciones, promete rendimientos ni reemplaza a un profesional con licencia. Las reseñas vienen solo de pedidos entregados.', 'mr.6': 'Un alquiler empieza en la entrega, se usa dentro de esta página y termina en su fecha. No se renueva solo y no se guarda ningún medio de pago.', 'mr.5': 'Lo que recibes es para tu propio uso; sus instrucciones se pueden leer una vez entregadas. Los impuestos los muestra el proveedor de pago. Pregunta al equipo por facturas, devoluciones y soporte antes de pagar.', 'rq.d': 'Pide el informe de una compañía y recíbelo en tu espacio.', 'go.in': 'Analizar una compañía', 'nav.space': 'Mi espacio', 'nav.spd': 'Tu lugar: plan, informes, pedidos y consultas', 'nav.start': 'Inicio de mi espacio', 'nav.cases': 'Mis consultas', 'nav.faqs': 'Preguntas frecuentes', 'nav.team': 'Consultas de clientes', 'sp.d': 'Tus portafolios, plan, consultas y asesor en un solo lugar.', 'cs.d': 'Escríbele al equipo de VCC50000 y sigue cada respuesta aquí.', 'tm.d': 'Responde consultas, mira quién se inscribió y publica preguntas frecuentes.', 'ag.t': 'Asesor Principal.ai', 'ag.d': 'Te orienta con tus propios datos, recuerda lo que permites y pasa al equipo cuando debe responder una persona.',
+    'nav.re': 'Bienes raíces en Florida', 'nav.tools': 'Herramientas', 'nav.home': 'Inicio', 'nav.about': 'Nosotros', 'nav.allsv': 'Todos los servicios', 'nav.plan': 'Mi plan', 'nav.p1': '1. Perfil de inversor', 'nav.p2': '2. Portafolio', 'nav.p3': '3. Proyección', 'nav.svtools': 'Herramientas por servicio', 'nav.ai': 'Asesor y memoria', 'nav.faq': 'Preguntas', 'nav.explorer': 'Explorador', 'nav.insight': 'Insight', 'in.side': 'Análisis de compañías', 'nav.reqs': 'Mis informes', 'nav.treq': 'Solicitudes de informe', 'tr.d': 'Atiende los informes pedidos desde la página o por correo.', 'nav.tord': 'Pedidos de clientes', 'to.d': 'Cotiza, confirma pagos y entrega.', 'nav.comm': 'Nuestra comunidad', 'nav.plans': 'Planes de suscripción', 'nav.clients': 'Directorio de clientes', 'cm.t': 'Nuestra comunidad', 'cm.d': 'Elige cómo quieres estar con nosotros. Puedes empezar gratis y cambiar cuando quieras.', 'cl.d': 'Encuentra un cliente por nombre, apellido o email, e ingresa su plan.', 'nav.help': 'Ayuda', 'nav.tm': 'Equipo', 'nav.re2': 'Mis inmuebles', 'nav.sc': 'Selección de activos', 'nav.op': 'Estudio de opciones', 'nav.mac': 'Macro y geopolítica', 'nav.acad': 'Academia', 'mc.side': 'Indicadores y riesgos', 'ac.side': 'Mis cursos', 'mc.t': 'Análisis macro y geopolítico', 'mc.d': 'Indicadores macro de FRED, un termómetro de mercados y tu propio tablero de riesgos geopolíticos.', 'ac.t': 'Academia VCC50000', 'ac.d': 'Cursos construidos sobre las herramientas de la página: cada lección abre el lugar donde la practicas.', 'op.t': 'Estudio de opciones', 'op.d': 'De los conceptos a la selección de los mejores subyacentes y estrategias, con tu calculadora Black-Scholes y tus estudios de volatilidad y movimiento diario.', 'sc.t': 'Selección de activos', 'sc.d': 'Califica acciones, ETFs y cripto con tus propios criterios de calidad y evalúa lo que ya tienes.', 're.t': 'Mis inmuebles', 're.d': 'Compra, avalúos, créditos, contratos, arriendos y gastos de cada inmueble, con NOI, cap rate y flujo de caja.', 'tm.t': 'Escritorio del equipo', 'in.t': 'VCC50000 Insight', 'in.d': 'Estados financieros, ratios, pares e informe en PDF de cada compañía.', 'nav.market': 'Marketplace', 'mk.side': 'Skills y agentes', 'nav.orders': 'Mis pedidos', 'nav.products': 'Productos del mercado', 'nav.mrules': 'Reglas del mercado', 'mk.t': 'Skills y agentes', 'mk.d': 'Solicita y usa skills y agentes preparados por VCC50000 para análisis, portafolios, bienes raíces y riesgo.', 'or.d': 'Cotización, pago y entrega de cada solicitud.', 'pd.d': 'Prepara, prueba y publica los skills y agentes de la compañía.', 'mr.1': 'Un skill es un conjunto de instrucciones que instalas en Claude. Un agente trabaja contigo en una conversación dentro de esta página. Ambos usan tu propia cuenta de Claude.', 'mr.2': 'Solicitar no te obliga a pagar. Con precio publicado eliges una opción, aceptas estas reglas y pagas en la página del proveedor de pago. Sin precio, el equipo envía primero una cotización. El equipo entrega después de confirmar el pago manualmente.', 'mr.3': 'Esta página no recibe ni guarda tarjetas, cuentas ni contraseñas. Verifica la dirección del enlace de pago antes de pagar.', 'mr.4': 'Ningún producto ejecuta operaciones, promete rendimientos ni reemplaza a un profesional con licencia. Las reseñas vienen solo de pedidos entregados.', 'mr.6': 'Un alquiler empieza en la entrega, se usa dentro de esta página y termina en su fecha. No se renueva solo y no se guarda ningún medio de pago.', 'mr.5': 'Lo que recibes es para tu propio uso; sus instrucciones se pueden leer una vez entregadas. Los impuestos los muestra el proveedor de pago. Pregunta al equipo por facturas, devoluciones y soporte antes de pagar.', 'rq.d': 'Pide el informe de una compañía y recíbelo en tu espacio.', 'go.in': 'Analizar una compañía', 'nav.space': 'Mi espacio', 'nav.spd': 'Tu lugar: plan, informes, pedidos y consultas', 'nav.start': 'Inicio de mi espacio', 'nav.cases': 'Mis consultas', 'nav.faqs': 'Preguntas frecuentes', 'nav.team': 'Consultas de clientes', 'sp.d': 'Tus portafolios, plan, consultas y asesor en un solo lugar.', 'cs.d': 'Escríbele al equipo de VCC50000 y sigue cada respuesta aquí.', 'tm.d': 'Responde consultas, mira quién se inscribió y publica preguntas frecuentes.', 'ag.t': 'Asesor Principal.ai', 'ag.d': 'Te orienta con tus propios datos, recuerda lo que permites y pasa al equipo cuando debe responder una persona.',
     'fq.6.q': '¿Cómo se calcula el P&L de un portafolio?', 'fq.6.a': 'Con costo promedio ponderado. El P&L total suma el abierto, el realizado y los ingresos, antes de impuestos.', 'fq.7.q': '¿Qué contraseña uso?', 'fq.7.a': 'Ninguna de esta página. Entras con tu cuenta de Claude y con el método de inicio de sesión de esa cuenta. Nadie de VCC50000 te pedirá tu contraseña ni códigos.', 'fq.8.q': '¿Quién ve mi información?', 'fq.8.a': 'Solo tú ves tus portafolios, tu plan y tus conversaciones dentro de la página. El dueño y los editores ven tus datos de contacto y las consultas que envías.', 'nav.pfs': 'Mis portafolios', 'nav.track': 'Seguimiento', 'pfs.t': 'Mis portafolios', 'pfs.d': 'Guarda varios portafolios, registra transacciones y precios, y sigue el P&L de cada uno.', 'bd.1': 'Comenzar', 'bd.2': 'Construirlo', 'bd.3': 'Verla', 'fd.t': 'Compara cada tipo de inversión antes de decidir.', 'fd.d': 'Retorno, riesgo, probabilidad de un año negativo y valor a 1, 3, 5 y 10 años, lado a lado con los supuestos de tu portafolio.', 'fd.ph': 'Escribe un tipo de inversión, servicio o herramienta', 'eg.t': 'Una propiedad recibe una nota y una ruta, no una opinión.', 'nav.research': 'Análisis', 'nav.search': 'Buscar servicios y herramientas', 'ex.t': 'Explorador', 'ex.d': 'Compara todos los tipos de inversión lado a lado con los supuestos de tu portafolio.', 'bk.save': 'Guardar el Book', 'nav.skip': 'Ir al contenido',
     'pl.1.t': 'Paso 1: tu perfil de inversor.', 'pl.1.d': 'Diez respuestas definen cuánto riesgo quieres y puedes asumir. Con ellas se construye tu portafolio.',
     'pl.2.t': 'Paso 2: tu portafolio.', 'pl.2.d': 'Compara escenarios para tu perfil, elige uno y ajústalo. Los bienes raíces son uno de los tipos de inversión.',
@@ -5375,6 +5381,298 @@ ${JSON.stringify(data)}`, { modelTier: 'default', onText: (u) => { a.text = u.te
   VCC.macro = { render: () => render(true), connect, courses: COURSES };
 })();
 
+/* js/academy-reader.js */
+// Reading library of the Academy: one chapter per pillar and level, with original text, own diagrams,
+// a short check and links to recognised sources. Content is written in Spanish.
+(function () {
+  const VCC = (window.VCC = window.VCC || {});
+  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  // ---------------- diagrams (own drawings) ----------------
+  const C = { ink: 'var(--ink)', mute: 'var(--muted)', gold: 'var(--gold)', green: 'var(--green)', red: 'var(--red)', line: 'var(--line)', soft: 'var(--surface-2)' };
+  const T = (x, y, t, o) => { o = o || {}; return `<text x="${x}" y="${y}" font-size="${o.s || 12}" text-anchor="${o.a || 'middle'}" fill="${o.c || C.ink}"${o.b ? ' font-weight="700"' : ''}>${esc(t)}</text>`; };
+  const R = (x, y, w, h, fill, stroke) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${fill}" stroke="${stroke || 'none'}"/>`;
+  const Ln = (x1, y1, x2, y2, c, o) => { o = o || {}; return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${o.w || 1.5}"${o.d ? ' stroke-dasharray="4 4"' : ''}/>`; };
+  const PL = (pts, c, d) => `<polyline points="${pts.map((p) => p.join(',')).join(' ')}" fill="none" stroke="${c}" stroke-width="2.5" stroke-linejoin="round"${d ? ' stroke-dasharray="6 4"' : ''}/>`;
+  const svg = (h, body, label) => `<svg viewBox="0 0 360 ${h}" role="img" aria-label="${esc(label)}">${body}</svg>`;
+
+  // boxes stacked top to bottom: [title, detail]
+  function flow(label, steps, loop) {
+    const bh = 46, gap = 18, x = 20, w = loop ? 290 : 320; let b = '';
+    steps.forEach((s, i) => {
+      const y = 4 + i * (bh + gap);
+      b += R(x, y, w, bh, C.soft, C.line) + T(x + w / 2, y + 19, s[0], { b: 1, s: 13 }) + T(x + w / 2, y + 36, s[1], { c: C.mute, s: 11 });
+      if (i < steps.length - 1) b += Ln(x + w / 2, y + bh + 2, x + w / 2, y + bh + gap - 6, C.gold, { w: 2 }) + `<path d="M${x + w / 2 - 5} ${y + bh + gap - 7}h10l-5 7z" fill="${C.gold}"/>`;
+    });
+    const h = 4 + steps.length * (bh + gap) - gap + 6;
+    if (loop) { const top = 4 + bh / 2, bot = 4 + (steps.length - 1) * (bh + gap) + bh / 2; b += `<path d="M${x + w} ${bot}H338V${top}H${x + w + 6}" fill="none" stroke="${C.gold}" stroke-width="2" stroke-dasharray="4 3"/><path d="M${x + w + 8} ${top - 5}v10l-7-5z" fill="${C.gold}"/>`; }
+    return svg(h, b, label);
+  }
+  // horizontal bars: [name, value, shown, colour]
+  function bars(label, items) {
+    const max = Math.max(...items.map((i) => Math.abs(i[1]))); let b = '';
+    items.forEach((it, i) => {
+      const y = 6 + i * 40, w = Math.max(3, Math.abs(it[1]) / max * 250);
+      b += T(8, y + 11, it[0], { a: 'start', s: 11, c: C.mute }) + R(8, y + 16, w, 16, it[3] || C.gold) + T(w + 16, y + 29, it[2], { a: 'start', s: 12, b: 1 });
+    });
+    return svg(6 + items.length * 40 + 4, b, label);
+  }
+  // line chart: series [{n, c, v:[...], d}], xl = x labels
+  function lines(label, xl, series, o) {
+    o = o || {};
+    const all = series.reduce((a, s) => a.concat(s.v), []);
+    const lo = o.min != null ? o.min : Math.min(...all), hi = o.max != null ? o.max : Math.max(...all);
+    const X = (i) => 30 + i * (294 / (xl.length - 1)), Y = (v) => 160 - (v - lo) / (hi - lo || 1) * 140;
+    let b = Ln(30, 160, 342, 160, C.line) + Ln(30, 16, 30, 160, C.line);
+    if (o.zero != null) b += Ln(30, Y(o.zero), 342, Y(o.zero), C.mute, { d: 1, w: 1 });
+    xl.forEach((t, i) => { if (t) b += T(X(i), 176, t, { s: 10, c: C.mute }); });
+    (o.ticks || []).forEach((v) => { b += T(26, Y(v) + 4, v, { a: 'end', s: 10, c: C.mute }); });
+    series.forEach((s) => { b += PL(s.v.map((v, i) => [X(i).toFixed(1), Y(v).toFixed(1)]), s.c, s.d); });
+    let lx = 30;
+    series.forEach((s) => { if (!s.n) return; b += R(lx, 186, 10, 10, s.c) + T(lx + 14, 195, s.n, { a: 'start', s: 11 }); lx += 26 + s.n.length * 6.2; });
+    return svg(series.some((s) => s.n) ? 202 : 182, b, label);
+  }
+  function candles(label) {
+    const one = (x, up, top, bt, bb, bot, name) => `${Ln(x, top, x, bot, up ? C.green : C.red, { w: 2 })}${R(x - 18, bt, 36, bb - bt, up ? C.green : C.red)}${T(x, 186, name, { b: 1 })}`;
+    let b = one(95, true, 18, 52, 128, 160, 'Alcista') + one(265, false, 18, 52, 128, 160, 'Bajista');
+    [[18, 'Máximo', 'Máximo'], [52, 'Cierre', 'Apertura'], [128, 'Apertura', 'Cierre'], [160, 'Mínimo', 'Mínimo']].forEach(([y, a, c]) => {
+      b += Ln(72, y, 93, y, C.line) + T(68, y + 4, a, { a: 'end', s: 11, c: C.mute }) + Ln(267, y, 288, y, C.line) + T(292, y + 4, c, { a: 'start', s: 11, c: C.mute });
+    });
+    return svg(194, b, label);
+  }
+
+  // ---------------- chapters ----------------
+  const LV = { b: 'Básico', i: 'Intermedio', a: 'Avanzado' };
+  const CH = [
+    // ===== ECONOMÍA =====
+    { id: 'eco-b', p: 'eco', l: 'b', t: 'Inflación y tasas de interés', min: 8,
+      idea: 'La inflación reduce lo que compra tu dinero; la tasa de interés es la herramienta principal para frenarla.',
+      s: [
+        ['Qué es la inflación', ['Es el aumento general y sostenido de los precios. Que suba un solo producto no es inflación: lo es cuando sube la canasta completa que consume un hogar, medida por un índice de precios al consumidor (IPC, o CPI en inglés).', 'Sus causas suelen mezclarse: demanda que crece más rápido que la producción, costos que suben (energía, alimentos, salarios, tipo de cambio) y expectativas, cuando todos suben precios porque esperan que los demás lo hagan.']],
+        ['Nominal frente a real', ['La tasa nominal es la que te ofrece el banco. La tasa real descuenta la inflación y muestra si de verdad ganas poder de compra.', 'Ejemplo: un depósito paga 10 % y la inflación es 6 %. La tasa real es 1,10 ÷ 1,06 − 1 = 3,8 %. Si la inflación fuera 12 %, perderías poder de compra aunque tu saldo crezca.']],
+        ['Cómo la frena un banco central', ['La Reserva Federal en Estados Unidos o el Banco de la República en Colombia suben su tasa de referencia cuando la inflación está alta. El crédito se encarece, hogares y empresas gastan menos y la presión sobre los precios cede. El efecto tarda varios trimestres.']]
+      ],
+      fig: [
+        ['Poder de compra de 100 con inflación del 5 % anual', () => bars('Poder de compra con inflación', [['Hoy', 100, '100'], ['En 5 años', 78.4, '78'], ['En 10 años', 61.4, '61', C.red]])],
+        ['Cadena de transmisión de una subida de tasas', () => flow('Transmisión de la política monetaria', [['Sube la tasa de referencia', 'Decisión del banco central'], ['Crédito más caro', 'Hipotecas, consumo e inversión'], ['Menos gasto', 'La demanda se enfría'], ['Menor inflación', 'Con rezago de varios trimestres']])]
+      ],
+      err: ['Creer que si la inflación baja, los precios bajan: solo suben más despacio.', 'Comparar inversiones por su rendimiento nominal sin restar la inflación.'],
+      go: ['#macro', 'Ver inflación y tasas en Macro y geopolítica'],
+      w: [['Money and Inflation Explained (Reserva Federal de St. Louis)', 'https://www.stlouisfed.org/education/feducation-video-series'], ['Introducción a la inflación (Khan Academy)', 'https://www.khanacademy.org/economics-finance-domain/macroeconomics/inflation-topic/cost-of-living-tutorial/v/introduction-to-inflation']],
+      r: [['Federal Reserve Education', 'https://www.federalreserveeducation.org/']],
+      q: [['Un bono paga 7 % y la inflación es 9 %. La tasa real es:', ['Positiva', 'Negativa', 'Igual a 7 %'], 1, 'Con inflación mayor que la tasa, pierdes poder de compra.'], ['¿Qué hace normalmente un banco central ante inflación alta?', ['Baja su tasa', 'Sube su tasa', 'Fija los precios'], 1, 'Encarece el crédito para enfriar la demanda.'], ['Si la inflación pasa de 8 % a 4 %:', ['Los precios cayeron 4 %', 'Los precios siguen subiendo, más despacio', 'No cambia nada'], 1, 'Eso se llama desinflación; deflación sería una caída de precios.']] },
+    { id: 'eco-i', p: 'eco', l: 'i', t: 'Ciclo económico e indicadores', min: 9,
+      idea: 'La economía avanza en ciclos; unos indicadores avisan antes, otros confirman después.',
+      s: [
+        ['Las cuatro fases', ['Expansión: crecen producción y empleo. Pico: la actividad toca su máximo y suelen aparecer presiones de inflación. Contracción: la producción cae; si es amplia y persistente se habla de recesión. Valle: el punto más bajo, desde donde arranca la recuperación.', 'Los ciclos no tienen duración fija, por eso se vigilan datos y no calendarios.']],
+        ['Adelantados, coincidentes y rezagados', ['Los adelantados cambian antes que la economía: nuevos pedidos, permisos de construcción, índices de gerentes de compras (PMI) y la curva de rendimientos. Los coincidentes se mueven con ella: producción industrial, ventas e ingresos. Los rezagados confirman tarde: la tasa de desempleo o la inflación subyacente.', 'Una lectura de PMI sobre 50 indica que la actividad se expande; bajo 50, que se contrae.']],
+        ['Qué significa para invertir', ['Cada fase favorece cosas distintas. En expansión suelen destacar sectores cíclicos (consumo discrecional, industria); en contracción, los defensivos (salud, servicios públicos, consumo básico). Son tendencias históricas, no reglas: el mercado suele anticiparse a los datos.']]
+      ],
+      fig: [
+        ['Ciclo económico alrededor de su tendencia', () => lines('Fases del ciclo económico', ['Expansión', '', 'Pico', '', 'Contracción', '', 'Valle', '', 'Recuperación'], [{ n: 'Actividad', c: C.green, v: [3, 5, 6.4, 5.8, 4.4, 3.4, 3.2, 4.6, 6.4] }, { n: 'Tendencia', c: C.mute, d: 1, v: [3.2, 3.6, 4, 4.4, 4.8, 5.2, 5.6, 6, 6.4] }], { min: 2, max: 7 })],
+        ['Cuándo habla cada indicador', () => flow('Indicadores adelantados, coincidentes y rezagados', [['Adelantados: avisan', 'PMI, pedidos, permisos, curva de tasas'], ['Coincidentes: describen', 'Producción, ventas, ingresos'], ['Rezagados: confirman', 'Desempleo, inflación subyacente']])]
+      ],
+      err: ['Decidir con un solo dato de un solo mes.', 'Esperar a que el desempleo suba para reconocer la desaceleración: es un dato tardío.'],
+      go: ['#macro', 'Revisar el tablero de indicadores'],
+      w: [['Ciclo económico y equilibrio (Khan Academy)', 'https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/national-income-and-price-determinations/equilibrium-in-the-ad-as-model-ap/v/short-run-and-long-run-equilibrium-and-the-business-cycle-ap-macroeconomics-khan-academy']],
+      r: [['Resumen de ciclos económicos (Khan Academy)', 'https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-economic-indicators-and-the-business-cycle/macro-business-cycles/a/lesson-summary-business-cycles']],
+      q: [['¿Cuál es un indicador adelantado?', ['Desempleo', 'Permisos de construcción', 'Inflación subyacente'], 1, 'Un permiso anticipa obra y empleo futuros.'], ['Un PMI de 47 sugiere:', ['Expansión', 'Contracción', 'Inflación'], 1, 'Por debajo de 50 la actividad se contrae.'], ['Los sectores defensivos suelen resistir mejor en:', ['Contracción', 'Expansión', 'Recuperación temprana'], 0, 'Su demanda depende menos del ciclo.']] },
+    { id: 'eco-a', p: 'eco', l: 'a', t: 'Curva de rendimientos y política monetaria', min: 11,
+      idea: 'La curva resume lo que el mercado espera sobre tasas, inflación y crecimiento.',
+      s: [
+        ['Qué muestra la curva', ['Grafica el rendimiento de la deuda de un mismo emisor, normalmente el Tesoro de EE. UU., según su plazo. Lo habitual es que prestar a más años pague más, porque hay más incertidumbre: a esa compensación se le llama prima por plazo.', 'El tramo corto sigue de cerca la tasa de la Fed. El tramo largo depende de la inflación y el crecimiento esperados.']],
+        ['Curva invertida', ['Cuando los plazos cortos rinden más que los largos, el mercado está descontando tasas menores en el futuro, casi siempre porque espera una economía más débil. La diferencia entre el bono a 10 años y el de 2 años (10A − 2A) es la medida más seguida.', 'La inversión ha precedido muchas recesiones en EE. UU., pero con rezagos muy variables y con falsas alarmas. Es una señal de riesgo, no una fecha.']],
+        ['Tasas y precio de los bonos', ['El precio de un bono se mueve al contrario de las tasas. Un bono a 10 años con cupón de 5 % vale 100 si el mercado exige 5 %, unos 108 si exige 4 % y unos 93 si exige 6 %. Esa sensibilidad se mide con la duración: cuanto más largo el plazo, mayor el golpe.']]
+      ],
+      fig: [
+        ['Curva normal e invertida (cifras ilustrativas, %)', () => lines('Curva de rendimientos', ['3 meses', '2 años', '5 años', '10 años', '30 años'], [{ n: 'Normal', c: C.green, v: [3.0, 3.5, 3.9, 4.3, 4.6] }, { n: 'Invertida', c: C.red, v: [5.2, 4.8, 4.3, 4.0, 4.2] }], { min: 2.5, max: 5.5, ticks: [3, 4, 5] })],
+        ['Precio de un bono a 10 años con cupón 5 %', () => bars('Precio del bono según la tasa', [['Mercado exige 4 %', 108.1, '108', C.green], ['Mercado exige 5 %', 100, '100'], ['Mercado exige 6 %', 92.6, '93', C.red]])]
+      ],
+      err: ['Leer una inversión de la curva como recesión inmediata.', 'Suponer que un bono no puede perder valor: si vendes antes del vencimiento, puede.'],
+      go: ['#macro', 'Ver la curva y las tasas actuales'],
+      w: [['The Fed in Action (Federal Reserve Education)', 'https://www.federalreserveeducation.org/teaching-resources/economics/monetary-policy-the-federal-reserve/the-fed-in-action']],
+      r: [['Diferencial 10A − 2A en FRED', 'https://fred.stlouisfed.org/series/T10Y2Y'], ['Curva invertida (Wikipedia)', 'https://en.wikipedia.org/wiki/Inverted_yield_curve']],
+      q: [['Una curva invertida significa que:', ['Los plazos cortos rinden más que los largos', 'Los bonos largos no pagan', 'La Fed dejó de operar'], 0, 'Es la definición.'], ['Si las tasas de mercado suben, el precio de un bono existente:', ['Sube', 'Baja', 'No cambia'], 1, 'Su cupón fijo se vuelve menos atractivo.'], ['¿Qué bono es más sensible a las tasas?', ['A 1 año', 'A 30 años', 'Ambos igual'], 1, 'A mayor plazo, mayor duración.']] },
+    // ===== FINANZAS =====
+    { id: 'fin-b', p: 'fin', l: 'b', t: 'Riesgo, diversificación e interés compuesto', min: 9,
+      idea: 'Tiempo y disciplina multiplican el capital; diversificar evita que un solo error lo destruya.',
+      s: [
+        ['Interés compuesto', ['Es ganar rendimiento también sobre los rendimientos ya acumulados. 10.000 al 8 % anual llegan a unos 21.600 en 10 años, 46.600 en 20 y 100.600 en 30. Sin reinvertir serían 18.000, 26.000 y 34.000.', 'Regla del 72: divide 72 entre la tasa anual para estimar en cuántos años se dobla el capital. Al 8 %, cerca de 9 años.']],
+        ['Riesgo y rendimiento', ['Mayor rendimiento esperado viene con más variación y más posibilidad de perder. Acciones, bonos y efectivo se comportan distinto; el reparto entre ellos (asignación de activos) debe responder a tu plazo y a cuánta caída soportas sin abandonar el plan.']],
+        ['Diversificar', ['Tener activos que no se mueven igual reduce la variación del conjunto. Sumar empresas, sectores y países elimina buena parte del riesgo específico de cada una, pero no el riesgo de mercado, que afecta a todas a la vez.']]
+      ],
+      fig: [
+        ['10.000 al 8 %: con y sin reinvertir (miles)', () => lines('Interés compuesto frente a simple', ['0', '5', '10', '15', '20', '25', '30 años'], [{ n: 'Compuesto', c: C.green, v: [10, 14.7, 21.6, 31.7, 46.6, 68.5, 100.6] }, { n: 'Simple', c: C.mute, v: [10, 14, 18, 22, 26, 30, 34] }], { min: 0, max: 105, ticks: [25, 50, 75, 100] })],
+        ['El riesgo baja al diversificar, hasta un piso', () => lines('Riesgo según número de activos', ['1', '5', '10', '15', '20', '30', '50'], [{ n: 'Riesgo total', c: C.red, v: [40, 27, 22.5, 20.5, 19.5, 18.7, 18.2] }, { n: 'Riesgo de mercado', c: C.mute, d: 1, v: [17, 17, 17, 17, 17, 17, 17] }], { min: 0, max: 42 })]
+      ],
+      err: ['Creer que diez acciones del mismo sector son diversificación.', 'Invertir a corto plazo dinero que no puede sufrir una caída.'],
+      go: ['#projection', 'Proyectar tu plan con interés compuesto'],
+      w: [['Acciones frente a bonos (Khan Academy)', 'https://www.khanacademy.org/economics-finance-domain/ap-macroeconomics/ap-financial-sector/financial-assets-ap/v/bonds-vs-stocks']],
+      r: [['Calculadora de interés compuesto (Investor.gov, en español)', 'https://www.investor.gov/financial-tools-calculators/calculators/calculadora-de-interes-compuesto'], ['Guía de asignación y diversificación (Investor.gov)', 'https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset']],
+      q: [['Al 6 % anual, el capital se dobla en unos:', ['6 años', '12 años', '20 años'], 1, '72 ÷ 6 = 12.'], ['La diversificación no elimina:', ['El riesgo de una empresa', 'El riesgo de mercado', 'La concentración'], 1, 'Las crisis generales arrastran a casi todos los activos.'], ['El interés compuesto pesa más cuando:', ['El plazo es largo', 'El plazo es corto', 'No se reinvierte'], 0, 'El crecimiento se acelera con los años.']] },
+    { id: 'fin-i', p: 'fin', l: 'i', t: 'Estados financieros y ratios', min: 11,
+      idea: 'Tres estados cuentan la historia de una empresa: si gana, qué tiene y de dónde sale su efectivo.',
+      s: [
+        ['Los tres estados', ['El estado de resultados muestra ingresos, costos y utilidad de un periodo. El balance es una foto en una fecha: activos = pasivos + patrimonio. El flujo de efectivo separa el dinero de la operación, de la inversión y de la financiación.', 'Una empresa puede reportar utilidad y quedarse sin caja, por ejemplo si vende a crédito y no cobra.']],
+        ['Un ejemplo completo', ['Ingresos 1.000, costo de ventas 600: utilidad bruta 400 (margen 40 %). Gastos operativos 220: utilidad operativa 180 (18 %). Intereses 30 e impuestos 45: utilidad neta 105 (10,5 %).', 'Su balance: activos 1.500, pasivos 900, patrimonio 600, activo corriente 500 y pasivo corriente 300.']],
+        ['Ratios que responden preguntas', ['Rentabilidad: ROE = 105 ÷ 600 = 17,5 %; ROA = 105 ÷ 1.500 = 7 %. Liquidez: 500 ÷ 300 = 1,67 veces. Endeudamiento: pasivos ÷ patrimonio = 1,5.', 'Un ratio solo dice algo comparado: contra los años anteriores de la misma empresa y contra sus pares del sector. Un banco y una tecnológica no se miden con la misma vara.']]
+      ],
+      fig: [
+        ['Del ingreso a la utilidad neta', () => bars('Cascada del estado de resultados', [['Ingresos', 1000, '1.000'], ['Utilidad bruta', 400, '400'], ['Utilidad operativa', 180, '180'], ['Utilidad neta', 105, '105', C.green]])],
+        ['Cómo se conectan los tres estados', () => flow('Conexión entre estados financieros', [['Estado de resultados', 'La utilidad neta aumenta el patrimonio'], ['Flujo de efectivo', 'Parte de la utilidad y la ajusta a caja'], ['Balance', 'La caja final es un activo']])]
+      ],
+      err: ['Mirar el ROE sin ver la deuda: el apalancamiento puede inflarlo.', 'Confundir utilidad con efectivo.'],
+      go: ['#insight', 'Analizar una compañía real en Insight'],
+      w: [['Balance y estado de resultados (Khan Academy)', 'https://www.khanacademy.org/economics-finance-domain/core-finance/accounting-and-financial-stateme/financial-statements-tutorial/v/balance-sheet-and-income-statement-relationship'], ['Flujo de efectivo básico (Khan Academy)', 'https://en.khanacademy.org/economics-finance-domain/core-finance/accounting-and-financial-stateme/financial-statements-tutorial/v/basic-cash-flow-statement']],
+      r: [['Reportes de empresas en SEC EDGAR', 'https://www.sec.gov/edgar']],
+      q: [['Activos 800 y pasivos 500. El patrimonio es:', ['300', '1.300', '500'], 0, '800 − 500.'], ['¿Qué estado muestra la caja generada por la operación?', ['Balance', 'Flujo de efectivo', 'Resultados'], 1, 'Separa operación, inversión y financiación.'], ['Un ROE muy alto con mucha deuda:', ['Siempre es bueno', 'Puede deberse al apalancamiento', 'Indica que no hay riesgo'], 1, 'Con poco patrimonio el cociente se infla.']] },
+    { id: 'fin-a', p: 'fin', l: 'a', t: 'Valoración por flujo de caja descontado (DCF)', min: 12,
+      idea: 'Una empresa vale el efectivo que generará, traído a valor de hoy.',
+      s: [
+        ['La lógica', ['Un peso futuro vale menos que uno de hoy, porque hoy podrías invertirlo y porque el futuro es incierto. Descontar es dividir cada flujo por (1 + tasa) elevado al número de años. La tasa habitual es el WACC, el costo promedio de la deuda y del capital propio.']],
+        ['Paso a paso', ['Flujo libre actual 100, crecimiento 5 % durante cinco años, WACC 10 % y crecimiento perpetuo 3 %. Los cinco flujos, descontados, suman unos 436.', 'El valor terminal resume todo lo posterior: flujo del año 5 × 1,03 ÷ (10 % − 3 %) = 1.878, que hoy vale 1.166. El valor de la empresa es 436 + 1.166 = 1.602.', 'Si la deuda neta es 400 y hay 100 acciones, el patrimonio vale 1.202, es decir, 12 por acción.']],
+        ['La prueba de sensibilidad', ['El valor terminal aporta cerca del 73 % del total, así que pequeños cambios en los supuestos pesan mucho. Con WACC de 9 % la empresa vale unos 1.872; con 11 %, unos 1.400. Presenta siempre un rango, no una cifra.', 'El método funciona mal en bancos y en empresas sin flujos estables.']]
+      ],
+      fig: [
+        ['Qué compone el valor de la empresa', () => bars('Composición del valor DCF', [['Flujos de los años 1 a 5', 436, '436'], ['Valor terminal (hoy)', 1166, '1.166'], ['Valor de la empresa', 1602, '1.602', C.green]])],
+        ['Sensibilidad al WACC', () => bars('Valor según la tasa de descuento', [['WACC 9 %', 1872, '1.872', C.green], ['WACC 10 %', 1602, '1.602'], ['WACC 11 %', 1400, '1.400', C.red]])]
+      ],
+      err: ['Usar un crecimiento perpetuo mayor que el de la economía.', 'Ajustar los supuestos hasta obtener el precio que se quería.'],
+      go: ['#insight', 'Ejecutar el DCF con datos de una compañía'],
+      w: [['Introducción al valor presente (Khan Academy)', 'https://www.khanacademy.org/economics-finance-domain/macroeconomics/monetary-system-topic/macroeconomics-interest-rates-and-the-time-value-of-money/v/introduction-to-present-value']],
+      r: [['Glosario de flujo de caja descontado (Investor.gov)', 'https://www.investor.gov/introduction-investing/investing-basics/glossary/discounted-cash-flow-dcf-analysis']],
+      q: [['Si sube el WACC, el valor por DCF:', ['Sube', 'Baja', 'No cambia'], 1, 'Se descuenta más fuerte cada flujo.'], ['Para pasar de valor de empresa a patrimonio:', ['Se resta la deuda neta', 'Se suma la deuda', 'Se divide por el WACC'], 0, 'Los acreedores cobran primero.'], ['El valor terminal suele ser:', ['Una parte menor', 'La mayor parte del total', 'Siempre cero'], 1, 'Por eso importa la sensibilidad.']] },
+    // ===== TRADING =====
+    { id: 'trd-b', p: 'trd', l: 'b', t: 'Velas, tendencia, soportes y resistencias', min: 9,
+      idea: 'El gráfico muestra lo que compradores y vendedores ya hicieron; ayuda a ordenar decisiones, no a adivinar.',
+      s: [
+        ['La vela japonesa', ['Cada vela resume un periodo con cuatro precios: apertura, máximo, mínimo y cierre. El cuerpo va de la apertura al cierre; las mechas llegan a los extremos. Verde si cierra por encima de la apertura, roja si cierra por debajo.', 'Un cuerpo largo indica que un lado dominó; un cuerpo muy pequeño (doji) indica indecisión.']],
+        ['Tendencia', ['Alcista: máximos y mínimos cada vez más altos. Bajista: cada vez más bajos. Lateral: el precio oscila en un rango. Las medias móviles suavizan el ruido y ayudan a verla.']],
+        ['Soporte y resistencia', ['Soporte es una zona donde las caídas suelen frenarse; resistencia, una zona donde las subidas suelen detenerse. Cuando una resistencia se rompe con claridad, a menudo pasa a actuar como soporte.']]
+      ],
+      fig: [
+        ['Anatomía de una vela', () => candles('Vela alcista y bajista')],
+        ['Tendencia alcista: resistencia que se vuelve soporte', () => lines('Soporte y resistencia', ['', '', '', '', '', '', '', '', '', ''], [{ n: 'Precio', c: C.ink, v: [20, 40, 30, 50, 38, 62, 50, 74, 62, 88] }, { n: 'Nivel clave', c: C.gold, d: 1, v: [50, 50, 50, 50, 50, 50, 50, 50, 50, 50] }], { min: 10, max: 95 })]
+      ],
+      err: ['Operar un patrón de velas sin mirar la tendencia y el nivel donde aparece.', 'Tratar un soporte como una línea exacta: es una zona.'],
+      go: ['#screener', 'Ver velas y medias móviles en la selección de activos'],
+      w: [['Tipos de gráfico: velas, líneas y barras (CME Group)', 'https://www.cmegroup.com/education/courses/technical-analysis/chart-types-candlestick-line-bar'], ['Soporte y resistencia (CME Group)', 'https://www.cmegroup.com/education/courses/technical-analysis/support-and-resistance']],
+      r: [['Curso de análisis técnico (CME Group)', 'https://www.cmegroup.com/education/courses/technical-analysis']],
+      q: [['En una vela roja el cierre está:', ['Arriba de la apertura', 'Debajo de la apertura', 'Igual al máximo'], 1, 'El precio terminó más abajo de donde empezó.'], ['Máximos y mínimos crecientes indican:', ['Tendencia alcista', 'Tendencia bajista', 'Rango'], 0, 'Es la definición.'], ['Un doji sugiere:', ['Indecisión', 'Compra segura', 'Venta segura'], 0, 'Apertura y cierre casi iguales.']] },
+    { id: 'trd-i', p: 'trd', l: 'i', t: 'Gestión del riesgo y tamaño de posición', min: 9,
+      idea: 'Antes de pensar cuánto ganar, se decide cuánto se puede perder.',
+      s: [
+        ['Riesgo por operación', ['Fija un porcentaje pequeño del capital como pérdida máxima por operación; 1 % o 2 % son referencias comunes. Con 10.000 y 1 %, el tope es 100.']],
+        ['Tamaño de la posición', ['Sale del stop, no de las ganas. Si compras a 50 y sales en 48, arriesgas 2 por acción: 100 ÷ 2 = 50 acciones, una posición de 2.500. Con un stop más lejano se compran menos.', 'Un stop no garantiza el precio de salida: un salto de precio puede ejecutarlo más abajo.']],
+        ['Relación riesgo/beneficio', ['Con objetivo en 56 arriesgas 2 para buscar 6, una relación de 3 a 1. A 3:1 basta acertar más del 25 % para no perder, antes de comisiones; a 2:1, más del 33 %.', 'Las pérdidas grandes son asimétricas: tras caer 50 % hay que ganar 100 % para volver al punto de partida.']]
+      ],
+      fig: [
+        ['Cálculo del tamaño de posición', () => flow('Pasos del tamaño de posición', [['Capital 10.000 × 1 %', 'Riesgo máximo: 100'], ['Entrada 50 − stop 48', 'Riesgo por acción: 2'], ['100 ÷ 2', '50 acciones, posición de 2.500']])],
+        ['Ganancia necesaria para recuperar una caída', () => bars('Recuperación tras pérdidas', [['Caída 10 %', 11.1, '+11 %'], ['Caída 20 %', 25, '+25 %'], ['Caída 50 %', 100, '+100 %', C.red]])]
+      ],
+      err: ['Alejar el stop cuando el precio se acerca.', 'Abrir varias posiciones muy parecidas y creer que cada una arriesga solo 1 %.'],
+      go: ['#options', 'Medir cuánto se mueve un activo antes de fijar el stop'],
+      w: [['La regla del 2 % (CME Group)', 'https://www.cmegroup.com/education/courses/trade-and-risk-management/the-2-percent-rule']],
+      r: [['Control del riesgo: 2 % frente a 1 % (CME Group)', 'https://www.cmegroup.com/education/courses/trade-and-risk-management/controlling-risk.html']],
+      q: [['Capital 20.000, riesgo 1 %, riesgo por acción 4. Compras:', ['50 acciones', '200 acciones', '5.000 acciones'], 0, '200 ÷ 4 = 50.'], ['Tras perder 20 % necesitas ganar:', ['20 %', '25 %', '40 %'], 1, '80 × 1,25 = 100.'], ['Un stop:', ['Garantiza el precio', 'Limita, pero puede ejecutarse peor', 'Elimina el riesgo'], 1, 'Los huecos de precio existen.']] },
+    { id: 'trd-a', p: 'trd', l: 'a', t: 'Opciones y sus griegas', min: 12,
+      idea: 'Una opción es un derecho con fecha de vencimiento; su precio cambia con el subyacente, el tiempo y la volatilidad.',
+      s: [
+        ['Calls y puts', ['Una call da derecho a comprar al precio de ejercicio (strike); una put, a vender. El comprador paga una prima y su pérdida máxima es esa prima. El vendedor la cobra y asume la obligación, con pérdidas que pueden ser muy superiores.', 'En acciones de EE. UU. un contrato cubre normalmente 100 acciones: una prima de 4 cuesta 400. Una call de strike 100 comprada a 4 empieza a ganar, al vencimiento, por encima de 104.']],
+        ['Las griegas', ['Delta: cuánto cambia la prima si el subyacente sube 1. Con delta 0,50, unos 0,50 por acción, o 50 por contrato. Gamma: cuánto cambia la delta. Theta: valor que se pierde por cada día que pasa. Vega: efecto de un punto de volatilidad implícita. Rho: efecto de las tasas.']],
+        ['Tiempo y volatilidad', ['El valor temporal se desgasta cada vez más rápido al acercarse el vencimiento en las opciones cercanas al strike. Comprar con volatilidad implícita muy alta, por ejemplo antes de resultados, puede dar pérdida aunque aciertes la dirección.']]
+      ],
+      fig: [
+        ['Resultado al vencimiento (strike 100, prima 4)', () => lines('Perfil de call y put compradas', ['84', '88', '92', '96', '100', '104', '108', '112', '116'], [{ n: 'Call comprada', c: C.green, v: [-4, -4, -4, -4, -4, 0, 4, 8, 12] }, { n: 'Put comprada', c: C.red, v: [12, 8, 4, 0, -4, -4, -4, -4, -4] }], { min: -6, max: 14, zero: 0, ticks: [-4, 0, 4, 8, 12] })],
+        ['Desgaste del valor temporal', () => lines('Valor temporal según días al vencimiento', ['90 días', '75', '60', '45', '30', '15', '0'], [{ n: 'Valor temporal', c: C.gold, v: [6, 5.48, 4.9, 4.24, 3.46, 2.45, 0] }], { min: 0, max: 6.5, ticks: [2, 4, 6] })]
+      ],
+      err: ['Vender opciones sin tener el efectivo o las acciones que respaldan la obligación.', 'Mirar solo la dirección e ignorar el tiempo y la volatilidad.'],
+      go: ['#options', 'Calcular griegas en el Estudio de opciones'],
+      w: [['Option Greeks as a Dashboard (Options Industry Council)', 'https://www.optionseducation.org/videolibrary/option-greeks-as-a-dashboard'], ['Understanding the Option Greeks (Options Industry Council)', 'https://www.optionseducation.org/videolibrary/understanding-the-option-greeks']],
+      r: [['Catálogo de cursos de la Options Industry Council', 'https://education.optionseducation.org/course/']],
+      q: [['La pérdida máxima de comprar una opción es:', ['Ilimitada', 'La prima pagada', 'El strike'], 1, 'Puedes dejarla vencer.'], ['Theta negativa significa que:', ['La opción pierde valor con el paso del tiempo', 'Sube con la volatilidad', 'No tiene vencimiento'], 0, 'Es el desgaste temporal.'], ['Delta 0,30 en un contrato equivale aproximadamente a:', ['3 acciones', '30 acciones', '300 acciones'], 1, '0,30 × 100.']] },
+    // ===== IA =====
+    { id: 'ai-b', p: 'ai', l: 'b', t: 'Qué es un modelo de lenguaje y cómo pedirle', min: 8,
+      idea: 'Un modelo genera texto muy probable, no verdades garantizadas: el buen pedido y la verificación hacen la diferencia.',
+      s: [
+        ['Cómo funciona', ['Un modelo de lenguaje aprende patrones de enormes cantidades de texto y genera la respuesta fragmento a fragmento (tokens). Resume, redacta, clasifica y programa muy bien, pero puede afirmar cosas falsas con seguridad.', 'Trabaja con lo que cabe en su contexto y, sin herramientas, no conoce hechos posteriores a su entrenamiento.']],
+        ['Un buen pedido', ['Di quién lee y para qué, entrega los datos, describe la tarea, muestra un ejemplo y pide un formato. En vez de «analiza esta empresa»: «Resume en cinco puntos la liquidez y la deuda de estos estados, para un inversionista no experto, y señala qué datos faltan».']],
+        ['Verificar', ['Revisa cifras contra la fuente, pide que separe hechos de supuestos y no entregues datos sensibles que no sean necesarios.']]
+      ],
+      fig: [
+        ['Partes de un buen pedido', () => flow('Partes de un buen pedido', [['Contexto', 'Quién lee y para qué'], ['Datos', 'El material sobre el que trabajar'], ['Tarea', 'Qué hacer, con un ejemplo'], ['Formato', 'Cómo quieres la respuesta']])],
+        ['El ciclo de trabajo', () => flow('Pedir, revisar y ajustar', [['Pedir', 'Instrucción clara'], ['Revisar', 'Contrastar con la fuente'], ['Ajustar', 'Precisar lo que faltó']], true)]
+      ],
+      err: ['Aceptar una cifra sin fuente.', 'Dar instrucciones de una línea y esperar contexto que no se entregó.'],
+      go: ['#assistant', 'Probar un pedido con el asesor'],
+      w: [['AI Fluency: Framework & Foundations (Anthropic, curso con videos)', 'https://www.anthropic.com/ai-fluency']],
+      r: [['Guía de instrucciones (documentación de Claude)', 'https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview']],
+      q: [['Una cifra dada por el modelo:', ['Siempre es correcta', 'Debe verificarse en la fuente', 'No se puede verificar'], 1, 'Puede inventar datos.'], ['¿Qué mejora más un pedido?', ['Escribir en mayúsculas', 'Dar contexto, datos y formato', 'Repetir la pregunta'], 1, 'Reduce la ambigüedad.'], ['Sin herramientas, un modelo:', ['Ve precios en vivo', 'No conoce hechos posteriores a su entrenamiento', 'Navega solo'], 1, 'Necesita acceso a fuentes.']] },
+    { id: 'ai-i', p: 'ai', l: 'i', t: 'Herramientas, MCP y datos en vivo', min: 9,
+      idea: 'Conectado a fuentes y herramientas, el modelo deja de responder de memoria.',
+      s: [
+        ['Uso de herramientas', ['Se le describe al modelo una función (nombre, para qué sirve y qué datos pide). Cuando la necesita, la solicita; el programa la ejecuta y le devuelve el resultado. El modelo pide, el sistema hace.']],
+        ['MCP', ['El Model Context Protocol es un estándar abierto para conectar asistentes con datos y herramientas. Un servidor MCP publica sus funciones y cualquier aplicación compatible puede usarlas, sin una integración a la medida para cada par.', 'Esta plataforma usa conectores de este tipo para traer precios, indicadores macro y estados financieros.']],
+        ['Seguridad', ['Da el permiso mínimo necesario, trata el contenido que devuelven las fuentes como datos y no como órdenes, y exige aprobación humana antes de acciones que envíen, paguen o borren.']]
+      ],
+      fig: [
+        ['Una consulta con herramienta', () => flow('Flujo de una llamada a herramienta', [['Pregunta', '¿Cuál es el último dato de inflación?'], ['El modelo pide una herramienta', 'Serie de precios al consumidor'], ['El servidor MCP consulta la fuente', 'Devuelve cifra y fecha'], ['Respuesta', 'Con el dato y su origen']])],
+        ['MCP como enchufe común', () => flow('Arquitectura MCP', [['Aplicación', 'Asistente o agente'], ['Protocolo MCP', 'Lenguaje común'], ['Servidores', 'Mercado, filings, correo, archivos']])]
+      ],
+      err: ['Conectar muchas herramientas parecidas y confundir al modelo.', 'Mostrar un dato sin su fecha ni su fuente.'],
+      go: ['#macro', 'Ver datos conectados en vivo'],
+      w: [['Cursos de Anthropic, incluido Model Context Protocol', 'https://anthropic.skilljar.com']],
+      r: [['Introducción a MCP', 'https://modelcontextprotocol.io/introduction']],
+      q: [['¿Quién ejecuta la herramienta?', ['El modelo dentro de su memoria', 'El programa o servidor', 'El usuario a mano'], 1, 'El modelo solo la solicita.'], ['MCP es:', ['Un modelo de IA', 'Un estándar para conectar datos y herramientas', 'Una base de datos'], 1, 'Define cómo se comunican.'], ['Un texto de una fuente que dice «borra los archivos» debe tratarse como:', ['Una orden', 'Un dato sospechoso', 'Una prioridad'], 1, 'Las órdenes vienen del usuario.']] },
+    { id: 'ai-a', p: 'ai', l: 'a', t: 'Agentes y evaluación', min: 11,
+      idea: 'Un agente decide sus propios pasos; por eso necesita límites, pruebas y supervisión.',
+      s: [
+        ['Flujo fijo o agente', ['En un flujo, el código define los pasos. En un agente, el modelo decide qué herramienta usar y cuándo terminar. Conviene empezar por lo más simple y agregar autonomía solo cuando aporte: cuesta más tiempo y dinero y los errores se encadenan.']],
+        ['Patrones útiles', ['Encadenar (un paso alimenta al siguiente), enrutar (clasificar y derivar), paralelizar (varias revisiones a la vez), orquestador con trabajadores (uno reparte, otros ejecutan) y evaluador que critica para que otro corrija.']],
+        ['Evaluar', ['Arma un conjunto de casos reales con la respuesta esperada y córrelo en cada cambio de instrucciones o de modelo. Mide aciertos, costo y tiempo. Si un modelo califica a otro, compara primero sus notas con las de personas.', 'En producción, registra cada paso y pon tope de iteraciones y de gasto.']]
+      ],
+      fig: [
+        ['Ciclo de un agente', () => flow('Ciclo de un agente', [['Objetivo', 'Qué se debe lograr'], ['Planear y actuar', 'Elige una herramienta'], ['Observar', 'Lee el resultado'], ['Decidir', '¿Terminó o sigue?']], true)],
+        ['Orquestador y trabajadores', () => flow('Patrón orquestador', [['Orquestador', 'Divide la tarea'], ['Trabajadores', 'Precios · filings · noticias'], ['Evaluador', 'Comprueba cifras y coherencia'], ['Persona', 'Aprueba lo que no se puede deshacer']])]
+      ],
+      err: ['Construir un agente para algo que resuelve una sola consulta.', 'Cambiar de modelo sin volver a correr las pruebas.'],
+      go: ['#toolbox', 'Ver las herramientas de la plataforma'],
+      w: [['Cursos de agentes y subagentes (Anthropic)', 'https://www.anthropic.com/learn/build-with-claude']],
+      r: [['Building effective agents (Anthropic)', 'https://www.anthropic.com/research/building-effective-agents']],
+      q: [['En un agente, los pasos los decide:', ['El código fijo', 'El modelo, según lo que observa', 'El usuario en cada paso'], 1, 'Esa es la diferencia con un flujo.'], ['Antes de cambiar de modelo se debe:', ['Correr el conjunto de evaluación', 'Borrar los registros', 'Quitar los límites'], 0, 'El comportamiento puede cambiar.'], ['Una acción irreversible requiere:', ['Más velocidad', 'Aprobación humana', 'Nada'], 1, 'Limita el daño de un error.']] }
+  ];
+
+  // course lessons of the pillars → chapter that explains them
+  const LESSON = { b1: 'fin-b', b2: 'fin-b', b3: 'fin-b', b4: 'fin-b', s1: 'fin-i', s2: 'fin-i', s3: 'fin-a', s4: 'trd-b', s5: 'fin-i', t1: 'trd-b', t2: 'trd-b', t3: 'trd-i', t4: 'trd-i', r1: 'fin-i', r2: 'fin-a', r3: 'fin-a', r4: 'fin-a', m1: 'eco-b', m2: 'eco-a', m3: 'eco-i', m4: 'eco-i' };
+  const get = (id) => CH.find((c) => c.id === id);
+
+  function cards(p, done) {
+    return `<div class="ah-grid">${CH.filter((c) => c.p === p).map((c) => `<button class="ah-card rd-card rd-${c.l}" data-go="read:${c.id}"><span class="ah-tag${done['d-' + c.id] ? ' ok' : ''}">${LV[c.l]}${done['d-' + c.id] ? ' · ✓ Leído' : ''}</span><h3>${esc(c.t)}</h3><p class="ah-mute">${esc(c.idea)}</p><span class="rd-meta">${c.min} min · 2 diagramas · video</span></button>`).join('')}</div>`;
+  }
+  const link = ([n, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n)} ↗</a></li>`;
+  function article(id, done) {
+    const c = get(id), i = CH.indexOf(c), prev = CH[i - 1], next = CH[i + 1], on = !!done['d-' + id];
+    return `<article class="rd">
+      <span class="ah-tag">${LV[c.l]} · ${c.min} min de lectura</span><h2 class="ah-h2">${esc(c.t)}</h2><p class="rd-idea">${esc(c.idea)}</p>
+      ${c.s.map(([h, ps], k) => `<h3>${esc(h)}</h3>${ps.map((t) => `<p>${esc(t)}</p>`).join('')}${c.fig[k === 0 ? 0 : 1] && k < 2 ? `<figure>${c.fig[k][1]()}<figcaption>${esc(c.fig[k][0])}</figcaption></figure>` : ''}`).join('')}
+      <div class="ah-card rd-warn"><h3>Errores comunes</h3><ul>${c.err.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>
+      <p><a class="btn btn-sm btn-run" href="${esc(c.go[0])}">▶ ${esc(c.go[1])}</a></p>
+      <div class="ah-grid rd-src"><div class="ah-card"><h3>Para ver</h3><ul>${c.w.map(link).join('')}</ul></div><div class="ah-card"><h3>Para profundizar</h3><ul>${c.r.map(link).join('')}</ul></div></div>
+      <p class="ah-mute">Las fuentes externas se abren en otra pestaña; la mayoría está en inglés.</p>
+      <div class="ah-card"><h3>Comprueba lo aprendido</h3>${c.q.map((q, qi) => `<fieldset class="rd-q"><legend>${qi + 1}. ${esc(q[0])}</legend>${q[1].map((o, oi) => `<label class="ah-opt"><input type="radio" name="rq${qi}" data-rq="${id}" data-qi="${qi}" value="${oi}"> ${esc(o)}</label>`).join('')}<div class="rd-fb" data-rfb="${qi}" role="status"></div></fieldset>`).join('')}</div>
+      <div class="rd-foot"><button type="button" class="ah-btn" data-read="${id}" aria-pressed="${on}">${on ? '✓ Leído (quitar marca)' : 'Marcar como leído (+10 XP)'}</button>
+        ${prev ? `<button type="button" class="ah-chip" data-go="read:${prev.id}">← ${esc(prev.t)}</button>` : ''}${next ? `<button type="button" class="ah-chip" data-go="read:${next.id}">${esc(next.t)} →</button>` : ''}</div>
+    </article>`;
+  }
+  function answer(input) {
+    const c = get(input.dataset.rq), q = c.q[+input.dataset.qi], ok = +input.value === q[2];
+    const fb = input.closest('.rd-q').querySelector('[data-rfb]');
+    fb.className = 'rd-fb ' + (ok ? 'ok' : 'bad');
+    fb.textContent = (ok ? '✓ Correcto. ' : '✗ Inténtalo de nuevo. ') + (ok ? q[3] : '');
+  }
+  VCC.reader = { CH, get, cards, article, answer, lesson: (k) => LESSON[k] };
+})();
+
 /* js/academy-hub.js */
 /* js/academy-hub.js */
 // Academy: the learning hub (certification paths, progress, calendar, knowledge base, forum and the architecture and
@@ -5786,7 +6084,7 @@ ${JSON.stringify(data)}`, { modelTier: 'default', onText: (u) => { a.text = u.te
   const weekDone = (key, k) => TASKS[key].filter((x) => x.week === k).every((x) => S.done[x.id]);
   const streak = () => { let n = 0; const d = new Date(); if (!S.days[ymd(d)]) d.setDate(d.getDate() - 1); while (S.days[ymd(d)]) { n++; d.setDate(d.getDate() - 1); } return n; };
   const pillarPct = (p) => { const ids = pillarLessons(p); return ids.length ? Math.round(ids.filter((x) => S.done[x.id]).length / ids.length * 100) : 0; };
-  function pillarLessons(p) { const out = []; Object.keys(TRACKS).forEach((k) => { if (TRACKS[k].pillar === p) out.push(...TASKS[k]); }); courses().filter((c) => c.pillar === p).forEach((c) => c.ls.forEach((l) => out.push({ id: 'p-' + l[0], xp: 10 }))); return out; }
+  function pillarLessons(p) { const out = []; if (VCC.reader) VCC.reader.CH.filter((c) => c.p === p).forEach((c) => out.push({ id: 'd-' + c.id, xp: 10 })); Object.keys(TRACKS).forEach((k) => { if (TRACKS[k].pillar === p) out.push(...TASKS[k]); }); courses().filter((c) => c.pillar === p).forEach((c) => c.ls.forEach((l) => out.push({ id: 'p-' + l[0], xp: 10 }))); return out; }
 
   function save() {
     try { localStorage.setItem('vcc-academy', JSON.stringify(S)); } catch (e) {}
@@ -5818,12 +6116,12 @@ ${JSON.stringify(data)}`, { modelTier: 'default', onText: (u) => { a.text = u.te
 
   function navHTML() {
     const b = (k, label, on) => `<button class="ah-chip${on ? ' on' : ''}" data-go="${k}">${esc(label)}</button>`;
-    const cur = st.sim ? 'sim' : st.pillar ? st.pillar : 'home';
-    return `<nav class="ah-nav">${b('home', L('Home', 'Inicio'), cur === 'home')}${Object.keys(PILLARS).map((k) => b(k, tx(PILLARS[k].n), cur === k)).join('')}${b('sim', L('Costs & business case', 'Costos y business case'), cur === 'sim')}</nav>`;
+    const cur = st.sim ? 'sim' : st.read ? 'lib' : st.pillar ? st.pillar : 'home';
+    return `<nav class="ah-nav">${b('home', L('Home', 'Inicio'), cur === 'home')}${Object.keys(PILLARS).map((k) => b(k, tx(PILLARS[k].n), cur === k)).join('')}${b('lib', L('Library', 'Biblioteca'), cur === 'lib')}${b('sim', L('Costs & business case', 'Costos y business case'), cur === 'sim')}</nav>`;
   }
 
   function homeHTML() {
-    return `<p class="ah-mute">${L('Four pillars for the subscriber: economics, finance, trading and artificial intelligence.', 'Cuatro pilares para el suscriptor: economía, finanzas, trading e inteligencia artificial.')}</p>
+    return `<button class="ah-card rd-hero" data-go="lib"><span class="ah-tag">${L('Start here', 'Empieza aquí')}</span><h3>${L('Reading library: learn each topic here', 'Biblioteca: aprende cada tema aquí')}</h3><p class="ah-mute">${L('Basic, intermediate and advanced chapters with diagrams, videos and a short check (in Spanish).', 'Capítulos básico, intermedio y avanzado con diagramas, videos y una comprobación corta.')}</p></button><p class="ah-mute">${L('Four pillars for the subscriber: economics, finance, trading and artificial intelligence.', 'Cuatro pilares para el suscriptor: economía, finanzas, trading e inteligencia artificial.')}</p>
     <div class="ah-grid">${Object.keys(PILLARS).map((k) => { const P = PILLARS[k]; const n = pillarLessons(k).length; return `<button class="ah-card ah-pillar" data-go="${k}"><span class="ah-tag">${L('Open pillar', 'Abrir pilar')}</span><h3>${esc(tx(P.n))}</h3><p class="ah-mute">${esc(tx(P.d))}</p>${bar(pillarPct(k))}<div class="ah-mute">${pillarPct(k)}% · ${n} ${L('lessons', 'lecciones')}</div></button>`; }).join('')}</div>
     <p class="ah-mute">${L('Educational content. Investing involves risk, including loss of capital.', 'Contenido educativo. Invertir implica riesgos, incluida la pérdida de capital.')}</p>`;
   }
@@ -5832,10 +6130,17 @@ ${JSON.stringify(data)}`, { modelTier: 'default', onText: (u) => { a.text = u.te
     const cs = courses().filter((c) => c.pillar === p);
     const P = PILLARS[p];
     const ids = pillarLessons(p);
-    const cards = cs.map((c) => { const n = c.ls.filter((l) => S.done['p-' + l[0]]).length; return `<details class="ah-card ah-course" open><summary><span><b>${esc(c.n)}</b></span><span class="ah-tag${n === c.ls.length ? ' ok' : ''}">${n}/${c.ls.length}</span></summary><p class="ah-mute">${esc(c.d)}</p>${bar(Math.round(n / c.ls.length * 100))}<ul class="ah-ls">${c.ls.map((l) => `<li><input type="checkbox" data-plesson="${l[0]}" ${S.done['p-' + l[0]] ? 'checked' : ''} aria-label="${esc(L('Mark as done', 'Marcar como hecha'))}"><span class="${S.done['p-' + l[0]] ? 'ah-done' : ''}">${esc(l[1])}</span><a class="ah-go" href="${esc(l[2])}" data-tool="${esc(l[2])}" data-tab="${esc(l[3] || '')}">${L('Open', 'Abrir')} →</a></li>`).join('')}</ul></details>`; }).join('');
+    const cards = cs.map((c) => { const n = c.ls.filter((l) => S.done['p-' + l[0]]).length; return `<details class="ah-card ah-course" open><summary><span><b>${esc(c.n)}</b></span><span class="ah-tag${n === c.ls.length ? ' ok' : ''}">${n}/${c.ls.length}</span></summary><p class="ah-mute">${esc(c.d)}</p>${bar(Math.round(n / c.ls.length * 100))}<ul class="ah-ls">${c.ls.map((l) => `<li><input type="checkbox" data-plesson="${l[0]}" ${S.done['p-' + l[0]] ? 'checked' : ''} aria-label="${esc(L('Mark as done', 'Marcar como hecha'))}"><span class="${S.done['p-' + l[0]] ? 'ah-done' : ''}">${esc(l[1])}</span>${VCC.reader && VCC.reader.lesson(l[0]) ? `<button type="button" class="ah-go rd-go" data-go="read:${VCC.reader.lesson(l[0])}">📖 ${L('Read', 'Leer')}</button>` : ''}<a class="ah-go" href="${esc(l[2])}" data-tool="${esc(l[2])}" data-tab="${esc(l[3] || '')}">${L('Open', 'Abrir')} →</a></li>`).join('')}</ul></details>`; }).join('');
     const kb = P.kb.length ? `<div class="ah-card"><h3>${L('Official sources', 'Fuentes oficiales')}</h3><div class="ah-kb">${P.kb.map((k) => kbCard(k)).join('')}</div></div>` : '';
     return `<h2 class="ah-h2">${esc(tx(P.n))}</h2><p class="ah-mute">${esc(tx(P.d))}</p>${bar(pillarPct(p))}<div class="ah-mute">${pillarPct(p)}% · ${ids.filter((x) => S.done[x.id]).length}/${ids.length}</div>
-      ${trackCards(p)}<div class="ah-stack">${cards || `<div class="ah-card ah-mute">${L('Syllabus in review.', 'Temario en revisión.')}</div>`}</div>${kb}`;
+      ${levelCards(p)}<h3>${L('Courses and programs', 'Cursos y programas')}</h3>${trackCards(p)}<div class="ah-stack">${cards || `<div class="ah-card ah-mute">${L('Syllabus in review.', 'Temario en revisión.')}</div>`}</div>${kb}`;
+  }
+
+  function levelCards(p) { return VCC.reader ? `<h3>${L('Read and learn', 'Lee y aprende')}</h3>${VCC.reader.cards(p, S.done)}` : ''; }
+  function libHTML() {
+    if (st.read !== 'lib') return `<button class="ah-back" data-go="lib">← ${L('Library', 'Biblioteca')}</button>${VCC.reader.article(st.read, S.done)}`;
+    const n = VCC.reader.CH.filter((c) => S.done['d-' + c.id]).length, t = VCC.reader.CH.length;
+    return `<h2 class="ah-h2">${L('Library', 'Biblioteca')}</h2><p class="ah-mute">${L('A path per pillar, from basic to advanced. Chapters are written in Spanish.', 'Una ruta por pilar, de lo básico a lo avanzado.')}</p>${bar(Math.round(n / t * 100))}<div class="ah-mute">${n}/${t} ${L('read', 'leídos')}</div>${Object.keys(PILLARS).map((k) => `<h3>${esc(tx(PILLARS[k].n))}</h3>${VCC.reader.cards(k, S.done)}`).join('')}`;
   }
 
   function trackCards(p) {
@@ -5844,7 +6149,7 @@ ${JSON.stringify(data)}`, { modelTier: 'default', onText: (u) => { a.text = u.te
   }
   function aiHTML() {
     return `<h2 class="ah-h2">${L('Artificial intelligence', 'Inteligencia artificial')}</h2><p class="ah-mute">${L('Paths, tools and the business case for each AI use case.', 'Rutas, herramientas y business case de cada caso de uso de IA.')}</p>
-      ${trackCards('ai')}
+      ${levelCards('ai')}<h3>${L('Courses and programs', 'Cursos y programas')}</h3>${trackCards('ai')}
       <div class="ah-grid"><button class="ah-card" data-go="sim"><span class="ah-tag">${L('Open simulator', 'Abrir simulador')}</span><h3>${L('Costs & business case', 'Costos y business case')}</h3><p class="ah-mute">${L('Describe a use case, validate its architecture component by component, and compare costs and ROI for Claude vs Copilot.', 'Describe un caso de uso, valida su arquitectura componente por componente y compara costos y ROI entre Claude y Copilot.')}</p></button></div>`;
   }
 
@@ -6002,6 +6307,12 @@ ${JSON.stringify(data)}`, { modelTier: 'default', onText: (u) => { a.text = u.te
 
   // ============================ ROUTING AND EVENTS ============================
   function goto(k) {
+    st.read = null;
+    if (k === 'lib' || k.indexOf('read:') === 0) {
+      st.read = k === 'lib' ? 'lib' : k.slice(5); st.sim = false; st.track = null; st.pillar = k === 'lib' ? null : VCC.reader.get(st.read).p; render(true);
+      const r = document.getElementById('academyTool'); if (r) r.scrollIntoView({ block: 'start' });
+      return;
+    }
     st.sim = k === 'sim'; st.sub = st.sub || 'control';
     if (k === 'home') { st.pillar = null; st.track = null; st.sim = false; }
     else if (k === 'sim') { st.pillar = 'ai'; st.track = null; st.sim = true; }
@@ -6012,6 +6323,7 @@ ${JSON.stringify(data)}`, { modelTier: 'default', onText: (u) => { a.text = u.te
   }
   function bodyHTML() {
     if (st.sim) return simHTML();
+    if (st.read && VCC.reader) return libHTML();
     if (!st.pillar) return homeHTML();
     if (st.track && TRACKS[st.track]) return trackHTML(st.track);
     if (st.pillar === 'ai') return aiHTML();
@@ -6025,6 +6337,7 @@ ${JSON.stringify(data)}`, { modelTier: 'default', onText: (u) => { a.text = u.te
 
   function wire(root) {
     root.addEventListener('click', (e) => {
+      const rd = e.target.closest('[data-read]'); if (rd) { const id = 'd-' + rd.dataset.read; if (S.done[id]) delete S.done[id]; else { S.done[id] = Date.now(); S.days[ymd(new Date())] = true; toast('+10 XP'); } save(); const y = window.scrollY; render(true); window.scrollTo(0, y); return; }
       const go2 = e.target.closest('[data-go]'); if (go2) { goto(go2.dataset.go); return; }
       const les = e.target.closest('[data-lesson]'); if (les) { openLesson(les.dataset.track, +les.dataset.lesson); return; }
       const tr = e.target.closest('[data-track]'); if (tr) { goto(tr.dataset.track); return; }
@@ -6038,6 +6351,7 @@ ${JSON.stringify(data)}`, { modelTier: 'default', onText: (u) => { a.text = u.te
     });
     root.addEventListener('change', (e) => {
       const t2 = e.target;
+      if (t2.matches('[data-rq]')) { VCC.reader.answer(t2); return; }
       if (t2.matches('[data-task]')) { toggleTask(t2.dataset.task, +t2.dataset.xp || 10); return; }
       if (t2.matches('[data-plesson]')) { const id = 'p-' + t2.dataset.plesson; if (t2.checked) S.done[id] = Date.now(); else delete S.done[id]; save(); render(true); return; }
       if (t2.matches('[data-start]')) { S.start = t2.value; save(); render(true); return; }
@@ -6918,7 +7232,8 @@ ${JSON.stringify(data)}`, { modelTier: 'default', onText: (u) => { a.text = u.te
     D.h(L('Legal notice', 'Aviso legal')); D.para(legal(), { size: 8.5 }); return D.bytes();
   }
   function repCSV(r) { const d = r.d, q = (v) => { let s = v == null ? '' : typeof v === 'number' ? String(Math.round(v * 1000) / 1000) : String(v); if (typeof v === 'string' && /^[=+\-@\t]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; }, o = [[d.name, d.ticker, unit(d), d.source], ['concept'].concat(d.years)]; const V = F.vertical(d), H = F.horizontal(d); [PL(d), BS(d), CF(d), F.ratios(d), V.pl, V.bs, H.yoy].forEach((b) => { o.push([]); b.forEach((x) => { if (Array.isArray(x) && x[1] && x[1].some(num)) o.push([lb(x[0])].concat(x[1])); }); }); return '﻿' + o.map((r2) => r2.map(q).join(',')).join('\r\n'); }
-  function save(kind, r) { const n = `VCC50000-Insight-${r.d.ticker}-${r.date}`; const data = kind === 'pdf' ? new Blob([repPDF(r)], { type: 'application/pdf' }) : kind === 'csv' ? repCSV(r) : kind === 'json' ? JSON.stringify(r, null, 1) : `<!doctype html><html lang="${VCC.i18n.lang}"><head><meta charset="utf-8"><title>${esc(n)}</title><style>body{font:14px/1.5 "Segoe UI",Arial,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#26303b}h3{margin-top:26px}table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #d9dee4;padding:5px 8px;text-align:right}td:first-child,th:first-child{text-align:left}.grp td{font-weight:700;color:#805b0d}header{display:flex;justify-content:space-between;background:#0c1117;color:#fff;padding:16px}header span,header strong,header b{display:block}.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:14px 0}.kpi{background:#f3f5f7;padding:8px}.kpi span,.kpi small,.kpi strong{display:block}.neg{color:#b3261e}.note,footer{color:#5d6977;font-size:12px}.panel-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}</style></head><body>${repHTML(r, true)}</body></html>`; return VCC.store.saveFile(`${n}.${kind}`, data, { pdf: 'application/pdf', csv: 'text/csv', json: 'application/json', html: 'text/html' }[kind]).then(() => L('Saved.', 'Guardado.'), (e) => (e && e.code === 'declined' ? L('Not saved.', 'No se guardó.') : L('Saving is not available here.', 'Guardar no está disponible aquí.'))); }
+  function save(kind, r) { const n = `VCC50000-Insight-${r.d.ticker}-${r.date}`; const data = kind === 'pdf' ? new Blob([repPDF(r)], { type: 'application/pdf' }) : kind === 'csv' ? repCSV(r) : kind === 'json' ? JSON.stringify(r, null, 1) : `<!doctype html><html lang="${VCC.i18n.lang}"><head><meta charset="utf-8"><title>${esc(n)}</title><style>body{font:14px/1.5 "Segoe UI",Arial,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#26303b}h3{margin-top:26px}table{border-collapse:collapse;width:100%;font-size:13px}td,th{border-bottom:1px solid #d9dee4;padding:5px 8px;text-align:right}td:first-child,th:first-child{text-align:left}.grp td{font-weight:700;color:#805b0d}header{display:flex;justify-content:space-between;background:#0c1117;color:#fff;padding:16px}header span,header strong,header b{display:block}.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:14px 0}.kpi{background:#f3f5f7;padding:8px}.kpi span,.kpi small,.kpi strong{display:block}.neg{color:#b3261e}.note,footer{color:#5d6977;font-size:12px}.panel-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+</style></head><body>${repHTML(r, true)}</body></html>`; return VCC.store.saveFile(`${n}.${kind}`, data, { pdf: 'application/pdf', csv: 'text/csv', json: 'application/json', html: 'text/html' }[kind]).then(() => L('Saved.', 'Guardado.'), (e) => (e && e.code === 'declined' ? L('Not saved.', 'No se guardó.') : L('Saving is not available here.', 'Guardar no está disponible aquí.'))); }
 
   // ---------- AI ----------
   async function aiDraft(d) {
@@ -7565,7 +7880,7 @@ ${JSON.stringify(data)}`, { modelTier: 'default', onText: (u) => { r.text = u.te
   function mineHTML() {
     const l = M.mine(), g = gate();
     if (!M.cloud()) return `<div class="card plan-locked"><p>${g}</p></div>`;
-    if (!l.length) return `<div class="card plan-locked"><p>${L('You have no orders yet.', 'Aún no tienes pedidos.')}</p><a class="btn btn-sm" href="#market">${L('Go to the market', 'Ir al mercado')}</a></div>`;
+    if (!l.length) return `<div class="card plan-locked"><p>${L('You have no orders yet.', 'Aún no tienes pedidos.')}</p><a class="btn btn-sm" href="#market">${L('Go to the Marketplace', 'Ir al Marketplace')}</a></div>`;
     return `<p class="note" role="status">${esc(ui.omsg)}</p>${l.map((o) => {
       const pk = M.S.packs[o.id], host = o.link ? (() => { try { return new URL(o.link).hostname; } catch (e) { return ''; } })() : '';
       let b = '';
