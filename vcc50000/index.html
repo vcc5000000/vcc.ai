@@ -20,6 +20,7 @@
 .gx-badge{align-self:flex-start;font-size:12px;font-weight:700;padding:2px 9px}.gx-badge.up{background:rgba(31,138,91,.15);color:#1f8a5b}.gx-badge.dn{background:rgba(192,57,43,.13);color:#c0392b}.gx-badge.neu{background:rgba(107,122,140,.15);color:#6b7a8c}
 .gx-s.up .gx-svg .gx-l{stroke:#1f8a5b}.gx-s.dn .gx-svg .gx-l{stroke:#c0392b}.gx-s.neu .gx-svg .gx-l{stroke:#6b7a8c}.gx-s.up .gx-svg .gx-d{fill:#1f8a5b}.gx-s.dn .gx-svg .gx-d{fill:#c0392b}.gx-s.neu .gx-svg .gx-d{fill:#6b7a8c}
 .gx-radar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}.gx-col{display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;padding:10px}.gx-col>b{flex-basis:100%}.gx-col.up{background:rgba(31,138,91,.09)}.gx-col.up>b{color:#1f8a5b}.gx-col.dn{background:rgba(192,57,43,.08)}.gx-col.dn>b{color:#c0392b}.gx-col.neu{background:rgba(107,122,140,.09)}.gx-chip{font:inherit;font-size:13px;color:inherit;cursor:pointer;background:none;border:1px solid rgba(127,127,127,.4);padding:4px 9px}.gx-chip small{opacity:.65}
+#mvTbl{font-size:.8rem}#mvTbl th,#mvTbl td{padding:6px 7px;text-align:left;vertical-align:top;white-space:nowrap}#mvTbl .mv-d{white-space:normal;overflow-wrap:anywhere;min-width:200px;max-width:300px}#mvTbl .mv-t{white-space:normal;min-width:110px}#mvTbl .pos,#mvTbl .neg{text-align:right}.q-grid.re-wide{grid-template-columns:minmax(0,1fr)}#cierre select,#mvYr{width:auto;min-width:110px}
 </style></head><body>
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>VCC50000</title>
@@ -640,7 +641,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     <section id="options" data-view="options"><div class="container"><div class="section-head"><h2 data-i18n="op.t">Options study</h2><p data-i18n="op.d">From the concepts to choosing the best underlyings and strategies, with your Black-Scholes calculator, volatility and daily-move studies.</p></div><div id="optionsTool"></div></div></section>
     <section id="macro" data-view="macro"><div class="container"><div class="section-head"><h2 data-i18n="mc.t">Macro and geopolitical analysis</h2><p data-i18n="mc.d">Macro indicators from FRED, a market thermometer and your own geopolitical risk board.</p></div><div id="macroTool"></div></div></section>
     <section id="academy" data-view="academy"><div class="container"><div class="section-head"><h2 data-i18n="ac.t">VCC50000 Academy</h2><p data-i18n="ac.d">Courses built on the page’s own tools: every lesson opens the place where you practise it.</p></div><div id="academyTool"></div></div></section>
-    <section id="realestate" data-view="realestate"><div class="container"><div class="section-head"><h2 data-i18n="re.t">My real estate</h2><p data-i18n="re.d">Purchase, appraisals, loans, leases, rent and expenses of each property, with NOI, cap rate and cash flow.</p></div><div class="card mt" id="cierre2026"><h4>Cierre 2026 · Closing 2026 <span class="note">(caja real, USD / actual cash, USD)</span></h4><div class="tbl-scroll"><table class="tbl"><thead><tr><th>Inmueble / Property</th><th>Ingresos / Income</th><th>Gastos / Expenses</th><th>NOI 2026</th><th>Margen NOI / NOI margin</th></tr></thead><tbody><tr><td>Brayton</td><td>$15.200</td><td>$12.358</td><td class="pos">$2.842</td><td>18,7%</td></tr><tr><td>Dagenham (con leasing fees / with leasing fees)</td><td>$20.487</td><td>$45.013</td><td class="neg">-$24.526</td><td>-119,7%</td></tr><tr><td>Memo: Dagenham sin leasing fees / without</td><td>$18.937</td><td>$12.655</td><td class="pos">$6.282</td><td>33,2%</td></tr><tr><td>Knollwood</td><td>$28.354</td><td>$16.450</td><td class="pos">$11.904</td><td>42,0%</td></tr><tr><td><b>Total (con leasing fees)</b></td><td><b>$64.041</b></td><td><b>$73.821</b></td><td class="neg"><b>-$9.780</b></td><td>-15,3%</td></tr></tbody></table></div><p class="note">Excluye Trading Brokers, Other, crédito, depreciación y precio de compra. / Excludes Trading Brokers, Other, loans, depreciation and purchase price.</p></div><div id="realestateTool"></div></div></section>
+    <section id="realestate" data-view="realestate"><div class="container"><div class="section-head"><h2 data-i18n="re.t">My real estate</h2><p data-i18n="re.d">Purchase, appraisals, loans, leases, rent and expenses of each property, with NOI, cap rate and cash flow.</p></div><div id="realestateTool"></div></div></section>
     <section id="portfolios" data-view="portfolios"><div class="container"><div class="section-head"><h2 data-i18n="pfs.t">My portfolios</h2><p data-i18n="pfs.d">Keep several portfolios, record transactions and prices, and follow the P&amp;L of each one.</p></div><div id="portfoliosTool"></div></div></section>
     <section id="explorer" data-view="explorer"><div class="container"><div class="section-head"><h2 data-i18n="ex.t">Explorer</h2><p data-i18n="ex.d">Compare every investment type side by side with the assumptions of your portfolio.</p></div><div id="explorerTool"></div></div></section>
     <section id="faq" data-view="faq"><div class="container"><div class="section-head"><h2 data-i18n="fq.t">Frequently asked questions</h2></div><div id="faqTool"></div><div id="faqStatic" hidden><details class="faq card" data-cat="account"><summary data-i18n="fq.1.q">Do I have to complete the profile first?</summary><p data-i18n="fq.1.a">Yes. The portfolio and the projection use your answers. You can open the property analyzer and the other tools without a profile.</p></details><details class="faq card" data-cat="realestate"><summary data-i18n="fq.2.q">Is real estate part of the portfolio?</summary><p data-i18n="fq.2.a">Yes. It is one of seven investment types. You can use a general assumption or the property you analyzed.</p></details><details class="faq card" data-cat="portfolio"><summary data-i18n="fq.3.q">Are the projected returns guaranteed?</summary><p data-i18n="fq.3.a">No. They are estimates based on assumptions you can change. Actual results can be lower and you can lose money.</p></details><details class="faq card" data-cat="realestate"><summary data-i18n="fq.4.q">Why can the projection at one year be negative for a property?</summary><p data-i18n="fq.4.a">Because it assumes a sale that year, and selling costs weigh more in short periods.</p></details><details class="faq card" data-cat="account"><summary data-i18n="fq.5.q">Where is my information stored?</summary><p data-i18n="fq.5.a">In your private space of this page or, without an account, in this browser. Your contact details and questions are visible to the owner and editors.</p></details><details class="faq card" data-cat="portfolio"><summary data-i18n="fq.6.q">How is the P&amp;L of a portfolio calculated?</summary><p data-i18n="fq.6.a">With weighted average cost. Total P&amp;L adds open P&amp;L, realized P&amp;L and income, before taxes.</p></details><details class="faq card" data-cat="account"><summary data-i18n="fq.7.q">Which password do I use?</summary><p data-i18n="fq.7.a">None of this page. You enter with your Claude account, with the sign-in method of that account. Nobody from VCC50000 will ask for your password or codes.</p></details><details class="faq card" data-cat="account"><summary data-i18n="fq.8.q">Who sees my information?</summary><p data-i18n="fq.8.a">Only you see your portfolios, plan and conversations inside the page. The owner and editors see your contact details and the questions you send.</p></details></div></div></section>
@@ -3602,7 +3603,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     const b = d.buy || {}, lo = d.loan || {}, le = d.lease || {}, fx = d.fixed || {}, ln = d.link || {};
     const values = {}; Object.keys(d.values || {}).forEach((k) => { const v = num(d.values[k]); if (isDate(k) && v != null && v > 0) values[k] = v; });
     const led = (Array.isArray(d.led) ? d.led : []).map((e) => (e && OLDCAT[e.cat] && !(CATS[e.k] || {})[e.cat] ? Object.assign({}, e, { cat: OLDCAT[e.cat] }) : e)).filter((e) => e && isDate(e.d) && KINDS[e.k] && num(e.amt) != null).slice(-2000)
-      .map((e) => ({ id: str(e.id || uid('m'), 30), d: e.d, k: e.k, cat: CATS[e.k][e.cat] ? e.cat : Object.keys(CATS[e.k])[0], amt: Math.abs(num(e.amt)), note: str(e.note, 140) }));
+      .map((e) => ({ id: str(e.id || uid('m'), 30), d: e.d, k: e.k, cat: CATS[e.k][e.cat] ? e.cat : Object.keys(CATS[e.k])[0], amt: Math.abs(num(e.amt)), note: str(e.note, 140), typ: str(e.typ, 60), src: e.src === 'xlsx' ? 'xlsx' : '' }));
     return {
       kind: 'property', name: str(d.name, 60).trim() || 'Inmueble', addr: str(d.addr, 120), city: str(d.city, 60), country: str(d.country, 60),
       type: TYPES[d.type] ? d.type : 'sfh', use: USES[d.use] ? d.use : 'rent', cur: ['USD', 'COP', 'EUR'].includes(d.cur) ? d.cur : 'USD',
@@ -4011,9 +4012,9 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     } else if (ui.tab === 'pl') {
       body = plHTML(p, m);
     } else if (ui.tab === 'mov') {
-      const rows = p.led.slice().sort((a, b) => (a.d < b.d ? 1 : -1));
-      body = `<div class="svc-row"><button type="button" class="btn btn-sm" data-mv="in">+ ${L('Income', 'Ingreso')}</button><button type="button" class="btn btn-outline btn-sm" data-mv="out">+ ${L('Expense', 'Gasto')}</button><button type="button" class="btn btn-outline btn-sm" data-mv="capex">+ Capex</button><button type="button" class="btn btn-outline btn-sm" data-mv="debt">+ ${L('Loan payment', 'Pago crédito')}</button><button type="button" class="btn btn-outline btn-sm" id="reCsv" ${rows.length ? '' : 'disabled'}>${L('Export CSV', 'Exportar CSV')}</button></div>
-        ${impHTML()}${rows.length ? `<div class="tbl-scroll mt"><table class="tbl"><thead><tr><th>${L('Date', 'Fecha')}</th><th>${L('Kind', 'Clase')}</th><th>${L('Category', 'Categoría')}</th><th>${L('Note', 'Nota')}</th><th>${L('Amount', 'Monto')}</th><th></th></tr></thead><tbody>${rows.map((e) => `<tr><td>${dt(e.d)}</td><td>${esc(lab(KINDS, e.k))}</td><td>${esc(lab(CATS[e.k], e.cat))}</td><td>${esc(e.note)}</td><td class="${e.k === 'in' ? 'pos' : ''}">${e.k === 'in' ? '+' : '−'}${money(e.amt, c, 2).replace('−', '')}</td><td><button type="button" class="lnk neg" data-delmv="${esc(e.id)}">${ui.arm === e.id ? L('Confirm', 'Confirmar') : '×'}</button></td></tr>`).join('')}</tbody></table></div>` : `<p class="note mt">${L('Record rent received and every expense so the page can compute the real NOI and cash flow.', 'Registra los arriendos recibidos y cada gasto para que la página calcule el NOI y el flujo de caja reales.')}</p>`}`;
+      const rows = p.led;
+      body = `<div class="svc-row"><button type="button" class="btn btn-sm" data-xl="1">${L('Import Excel', 'Importar Excel')}</button><button type="button" class="btn btn-sm" data-mv="in">+ ${L('Income', 'Ingreso')}</button><button type="button" class="btn btn-outline btn-sm" data-mv="out">+ ${L('Expense', 'Gasto')}</button><button type="button" class="btn btn-outline btn-sm" data-mv="capex">+ Capex</button><button type="button" class="btn btn-outline btn-sm" data-mv="debt">+ ${L('Loan payment', 'Pago crédito')}</button><button type="button" class="btn btn-outline btn-sm" id="reCsv" ${rows.length ? '' : 'disabled'}>${L('Export CSV', 'Exportar CSV')}</button></div>
+        ${impHTML()}${rows.length ? ledgerHTML(p, c) : `<p class="note mt">${L('Record rent received and every expense so the page can compute the real NOI and cash flow.', 'Registra los arriendos recibidos y cada gasto para que la página calcule el NOI y el flujo de caja reales.')}</p>`}}`;
     } else if (ui.tab === 'lease') {
       const li = (l, v) => `<li><span>${l}</span> <b>${v}</b></li>`;
       body = `<div class="panel-grid"><div class="card"><h4>${L('Lease', 'Contrato de arriendo')}</h4><ul class="sp-list">${li(L('Status', 'Estado'), m.active ? L('Active', 'Vigente') : L('No active lease', 'Sin contrato vigente'))}${li(L('Tenant', 'Arrendatario'), esc(p.lease.tenant || '—'))}${li(L('Monthly rent', 'Canon mensual'), money(p.lease.rent, c))}${li(L('Period', 'Periodo'), dt(p.lease.start) + ' → ' + dt(p.lease.end))}${li(L('Days left', 'Días restantes'), m.leaseLeft == null ? '—' : m.leaseLeft)}${li(L('Deposit', 'Depósito'), money(p.lease.deposit, c))}${li(L('Due day', 'Día de pago'), p.lease.due)}</ul>${m.active ? `<button type="button" class="btn btn-sm mt" id="reRent">${L('Record this month’s rent', 'Registrar arriendo de este mes')}</button>` : ''}</div>
@@ -4027,6 +4028,153 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     return `<div class="pf-body"><div class="pf-head"><div><h3>${esc(p.name)}</h3><small>${esc([lab(TYPES, p.type), lab(USES, p.use), p.addr, p.city, p.country].filter(Boolean).join(' · '))}</small></div><div class="svc-row"><button type="button" class="btn btn-outline btn-sm" id="reEdit">${L('Edit', 'Editar')}</button><button type="button" class="btn btn-outline btn-sm" id="reDel">${ui.arm === 'del' ? L('Confirm delete', 'Confirmar borrado') : L('Delete', 'Borrar')}</button></div></div>
       <div class="svc-tabs" role="tablist">${tabs.map(([k, l]) => `<button type="button" role="tab" data-rt="${k}" aria-selected="${ui.tab === k}">${l}</button>`).join('')}</div>${body}</div>`;
   }
+  // ---------- Excel import (monthly ledger) and yearly closing ----------
+  async function unzip(buf) {
+    const v = new DataView(buf), u = new Uint8Array(buf), td = new TextDecoder(); let e = u.length - 22;
+    while (e >= 0 && v.getUint32(e, true) !== 0x06054b50) e--;
+    if (e < 0) throw new Error('zip');
+    let o = v.getUint32(e + 16, true); const files = {};
+    for (let i = 0, k = v.getUint16(e + 10, true); i < k; i++) {
+      const method = v.getUint16(o + 10, true), size = v.getUint32(o + 20, true), nl = v.getUint16(o + 28, true), el = v.getUint16(o + 30, true), cl = v.getUint16(o + 32, true), lo = v.getUint32(o + 42, true);
+      const start = lo + 30 + v.getUint16(lo + 26, true) + v.getUint16(lo + 28, true);
+      files[td.decode(u.subarray(o + 46, o + 46 + nl))] = { method, data: u.subarray(start, start + size) };
+      o += 46 + nl + el + cl;
+    }
+    return async (name) => { const f = files[name]; if (!f) return null; if (!f.method) return td.decode(f.data); return new Response(new Blob([f.data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text(); };
+  }
+  const tags = (node, t) => [...node.getElementsByTagNameNS('*', t)];
+  async function readLedger(buf) {
+    const get = await unzip(buf), xml = async (n) => { const t = await get(n); return t == null ? null : new DOMParser().parseFromString(t, 'application/xml'); };
+    const ss = await xml('xl/sharedStrings.xml'), strings = ss ? tags(ss, 'si').map((si) => tags(si, 't').filter((t) => t.parentNode.localName !== 'rPh').map((t) => t.textContent).join('')) : [];
+    const wb = await xml('xl/workbook.xml'), rels = await xml('xl/_rels/workbook.xml.rels'); if (!wb || !rels) throw new Error('xlsx');
+    const target = {}; tags(rels, 'Relationship').forEach((r) => { const t = r.getAttribute('Target'); target[r.getAttribute('Id')] = t.startsWith('/') ? t.slice(1) : 'xl/' + t; });
+    for (const sh of tags(wb, 'sheet')) {
+      const doc = await xml(target[sh.getAttribute('r:id')]); if (!doc) continue;
+      let cols = null; const rows = [];
+      for (const row of tags(doc, 'row')) {
+        const cells = {};
+        tags(row, 'c').forEach((c) => {
+          const col = (c.getAttribute('r') || '').replace(/\d+/g, ''), t = c.getAttribute('t'), val = tags(c, 'v')[0];
+          if (t === 'inlineStr') cells[col] = tags(c, 't').map((x) => x.textContent).join('');
+          else if (val) cells[col] = t === 's' ? strings[+val.textContent] : t === 'str' || t === 'e' ? val.textContent : +val.textContent;
+        });
+        if (!cols) {
+          const find = (re) => Object.keys(cells).find((k) => re.test(String(cells[k]).trim()));
+          const c = { d: find(/^(date|fecha)$/i), desc: find(/^(description|descripci[oó]n)$/i), inc: find(/ingreso|amount income/i), out: find(/gasto|amount outcome/i), typ: find(/account_movements_description|tipolog/i), prop: find(/p[re]*operty_?name|^(inmueble|casa)$/i) };
+          if (c.d && c.inc && c.out && c.typ && c.prop) cols = c;
+          continue;
+        }
+        rows.push({ d: cells[cols.d], desc: cells[cols.desc], inc: cells[cols.inc], out: cells[cols.out], typ: cells[cols.typ], prop: cells[cols.prop] });
+      }
+      if (cols) return { sheet: sh.getAttribute('name'), rows };
+    }
+    throw new Error('columns');
+  }
+  function outCat(t) {
+    const R2 = [[/energy|water|pool/i, 'util'], [/hoa/i, 'hoa'], [/insurance/i, 'ins'], [/tax/i, 'tax'], [/maintenance/i, 'maint'], [/management/i, 'mgmt'], [/leasing/i, 'comm'], [/renew/i, 'legal']];
+    const hit = R2.find(([re]) => re.test(t)); return hit ? hit[1] : 'oop';
+  }
+  const serial = (v) => (typeof v === 'number' && v > 30000 && v < 80000 ? new Date(Date.UTC(1899, 11, 30) + Math.floor(v) * 86400000).toISOString().slice(0, 10) : isDate(v) ? v : '');
+  function toEntries(rows) {
+    const byName = {}; Object.entries(items).forEach(([id, p]) => { byName[p.name.trim().toLowerCase()] = id; });
+    const list = [], skip = { other: 0, unknown: {}, bad: 0, dep: 0 };
+    rows.forEach((r, i) => {
+      const prop = String(r.prop || '').trim(), typ = String(r.typ || '').replace(/\s+/g, ' ').trim();
+      if (!prop && !typ) return;
+      if (/^other$/i.test(prop)) { skip.other++; return; }
+      const id = byName[prop.toLowerCase()]; if (!id) { skip.unknown[prop || '—'] = (skip.unknown[prop || '—'] || 0) + 1; return; }
+      const d = serial(r.d); if (!d || d > today()) { skip.bad++; return; }
+      if (/depreciation/i.test(typ)) { skip.dep++; return; }
+      const add = (k, cat, amt) => { const a = Math.round(Math.abs(amt) * 100) / 100; if (a) list.push({ pid: id, e: { id: 'x' + i.toString(36) + k + Math.floor(Math.random() * 1e9).toString(36), d, k, cat, amt: a, note: str(r.desc, 140), typ: str(typ, 60), src: 'xlsx' } }); };
+      const expense = (a) => (/interest/i.test(typ) ? add('debt', 'pay', a) : add('out', outCat(typ), a));
+      if (typeof r.inc === 'number' && r.inc) { if (r.inc > 0) add('in', /rent/i.test(typ) ? 'rent' : 'other', r.inc); else expense(r.inc); }
+      if (typeof r.out === 'number' && r.out) { if (r.out < 0) expense(r.out); else add('in', 'other', r.out); }
+    });
+    return { list, skip };
+  }
+  const yearsOf = (arr) => [...new Set(arr.map((e) => e.d.slice(0, 4)))].sort().reverse();
+  const replaced = (e, y) => e.d.slice(0, 4) === y && (e.k === 'in' || e.k === 'out' || e.src === 'xlsx');
+  function totals(led) {
+    let inc = 0, out = 0;
+    led.forEach((e) => { if (e.k === 'in' && e.cat !== 'deposit') inc += e.amt; else if (e.k === 'out' && e.cat !== 'itax') out += e.amt; });
+    return { inc, out, noi: inc - out, m: inc ? (inc - out) / inc : null };
+  }
+  function xlPreview() {
+    const X = ui.xl; if (!X) return '';
+    const years = yearsOf(X.list.map((x) => x.e)), y = X.year;
+    const ids = [...new Set(X.list.filter((x) => x.e.d.startsWith(y)).map((x) => x.pid))];
+    let less = false;
+    const body = ids.map((id) => {
+      const p = items[id], neu = X.list.filter((x) => x.pid === id && x.e.d.startsWith(y)).map((x) => x.e), old = p.led.filter((e) => replaced(e, y)), t = totals(neu);
+      if (neu.length < old.length) less = true;
+      return `<tr><td>${esc(p.name)}</td><td>${old.length}</td><td>${neu.length}</td><td class="pos">${money(t.inc, p.cur, 2)}</td><td>${money(t.out, p.cur, 2)}</td><td class="${sg(t.noi)}"><b>${money(t.noi, p.cur, 2)}</b></td><td>${pct(t.m)}</td></tr>`;
+    }).join('');
+    const sk = X.skip, unk = Object.entries(sk.unknown).map(([k, v]) => `${esc(k)} (${v})`).join(', ');
+    const outside = X.list.length - X.list.filter((x) => x.e.d.startsWith(y)).length;
+    return `<div class="card mt" id="xlPrev"><h4>${L('Review before replacing', 'Revisa antes de reemplazar')} · ${esc(X.file)}</h4>
+      <label class="fld" style="max-width:220px"><span>${L('Year to load', 'Año a cargar')}</span><select id="xlYear">${years.map((v) => `<option${v === y ? ' selected' : ''}>${v}</option>`).join('')}</select></label>
+      <div class="tbl-scroll mt"><table class="tbl"><thead><tr><th>${L('Property', 'Inmueble')}</th><th>${L('Removed', 'Se quitan')}</th><th>${L('Added', 'Entran')}</th><th>${L('Income', 'Ingresos')}</th><th>${L('Expenses', 'Gastos')}</th><th>NOI</th><th>${L('Margin', 'Margen')}</th></tr></thead><tbody>${body}</tbody></table></div>
+      <p class="note">${L('Replaces income and expenses of that year, including ones typed by hand. Capex and loan payments typed by hand stay.', 'Reemplaza ingresos y gastos de ese año, incluidos los digitados a mano. El capex y los pagos de crédito digitados se conservan.')}
+      ${L('Left out:', 'Quedan fuera:')} Other ${sk.other}${unk ? ' · ' + L('unknown property: ', 'inmueble desconocido: ') + unk : ''}${sk.bad ? ' · ' + L('bad or future date: ', 'fecha inválida o futura: ') + sk.bad : ''}${sk.dep ? ' · ' + L('depreciation: ', 'depreciación: ') + sk.dep : ''}${outside ? ' · ' + L('other years: ', 'de otros años: ') + outside : ''}</p>
+      ${less ? `<p class="neg">${L('This file has fewer movements than what is saved for at least one property. Check that it is complete.', 'Este archivo trae menos movimientos que los guardados en al menos un inmueble. Verifica que esté completo.')}</p>` : ''}
+      <div class="svc-row mt"><button type="button" class="btn btn-sm" id="xlApply">${L('Replace', 'Reemplazar')} ${y}</button><button type="button" class="btn btn-outline btn-sm" id="xlCancel">${L('Cancel', 'Cancelar')}</button></div></div>`;
+  }
+  function closingHTML() {
+    const all2 = Object.values(items); if (!all2.length) return '';
+    const years = yearsOf(all2.flatMap((p) => p.led)); const y = years.includes(ui.yr) ? ui.yr : years[0] || today().slice(0, 4);
+    const rows = all2.slice().sort((a, b) => a.name.localeCompare(b.name)).map((p) => ({ p, led: p.led.filter((e) => e.d.startsWith(y)) }));
+    const curs = [...new Set(rows.map((r) => r.p.cur))];
+    const line = (name, t, c, b) => `<tr><td>${b ? '<b>' + name + '</b>' : name}</td><td class="pos">${money(t.inc, c, 2)}</td><td>${money(t.out, c, 2)}</td><td class="${sg(t.noi)}"><b>${money(t.noi, c, 2)}</b></td><td>${pct(t.m)}</td></tr>`;
+    const body = curs.map((c) => { const g = rows.filter((r) => r.p.cur === c); return g.map((r) => line(esc(r.p.name), totals(r.led), c)).join('') + line(L('Total', 'Total') + (curs.length > 1 ? ' ' + c : ''), totals(g.flatMap((r) => r.led)), c, true); }).join('');
+    const names = {}; rows.forEach((r) => r.led.forEach((e) => { if (e.k !== 'in' && e.k !== 'out') return; const key = (e.k === 'in' ? '1' : '2') + '|' + (e.typ || lab(CATS[e.k], e.cat)).replace(/\s*(Brayton|Dagenham|Dangeham|Knollwood)\s*$/i, ''); (names[key] = names[key] || {})[r.p.name] = ((names[key] || {})[r.p.name] || 0) + e.amt; }));
+    const typ = Object.keys(names).sort().map((k) => `<tr><td>${esc(k.slice(2))}<small>${k[0] === '1' ? L('Income', 'Ingreso') : L('Expense', 'Gasto')}</small></td>${rows.map((r) => `<td class="${k[0] === '1' ? 'pos' : ''}">${names[k][r.p.name] ? money(names[k][r.p.name], r.p.cur, 2) : '—'}</td>`).join('')}</tr>`).join('');
+    return `<div class="card mt" id="cierre"><div class="svc-row"><h4 style="margin:0">${L('Closing', 'Cierre')} ${y}</h4><select id="reYr" aria-label="${L('Year', 'Año')}">${(years.length ? years : [y]).map((v) => `<option${v === y ? ' selected' : ''}>${v}</option>`).join('')}</select><button type="button" class="btn btn-sm" data-xl="1">${L('Import Excel', 'Importar Excel')}</button>${ui.xlUndo ? `<button type="button" class="btn btn-outline btn-sm" id="xlUndo">${L('Undo last import', 'Deshacer la última importación')}</button>` : ''}</div>
+      <input type="file" id="xlFile" accept=".xlsx" hidden><p class="note" role="status">${esc(ui.xlMsg || '')}</p>
+      <div class="tbl-scroll"><table class="tbl"><thead><tr><th>${L('Property', 'Inmueble')}</th><th>${L('Income', 'Ingresos')}</th><th>${L('Expenses', 'Gastos')}</th><th>NOI</th><th>${L('NOI margin', 'Margen NOI')}</th></tr></thead><tbody>${body}</tbody></table></div>
+      <p class="note">${L('Cash basis, from your movements. Without loan, capex or depreciation.', 'Caja real, según tus movimientos. Sin crédito, capex ni depreciación.')}</p>
+      ${typ ? `<details${ui.typ ? ' open' : ''} id="reTyp"><summary><b>${L('By cost type', 'Por tipología')}</b></summary><div class="tbl-scroll mt"><table class="tbl"><thead><tr><th>${L('Type', 'Tipología')}</th>${rows.map((r) => `<th>${esc(r.p.name)}</th>`).join('')}</tr></thead><tbody>${typ}</tbody></table></div></details>` : ''}</div>${xlPreview()}`;
+  }
+  function ledgerHTML(p, c) {
+    const years = yearsOf(p.led), y = ui.yr === 'all' || !years.includes(ui.yr) ? (ui.yr === 'all' ? 'all' : years[0]) : ui.yr;
+    const rows = p.led.filter((e) => y === 'all' || e.d.startsWith(y)).sort((a, b) => (a.d < b.d ? 1 : -1)), t = totals(rows);
+    const mon = (d) => new Date(d + 'T00:00:00').toLocaleDateString(es() ? 'es-CO' : 'en-US', { month: 'short' });
+    return `<div class="svc-row mt"><label class="fld"><span>${L('Year', 'Año')}</span><select id="mvYr"><option value="all"${y === 'all' ? ' selected' : ''}>${L('All', 'Todos')}</option>${years.map((v) => `<option${v === y ? ' selected' : ''}>${v}</option>`).join('')}</select></label><span>${rows.length} ${L('movements', 'movimientos')} · ${L('Income', 'Ingresos')} <b class="pos">${money(t.inc, c, 2)}</b> · ${L('Expenses', 'Gastos')} <b>${money(t.out, c, 2)}</b> · NOI <b class="${sg(t.noi)}">${money(t.noi, c, 2)}</b> (${pct(t.m)})</span></div>
+      <div class="tbl-scroll mt"><table class="tbl" id="mvTbl"><thead><tr><th>${L('Date', 'Fecha')}</th><th>${L('Description', 'Descripción')}</th><th>${L('Income', 'Ingresos')}</th><th>${L('Expenses / costs', 'Gastos y/o costos')}</th><th>${L('Cost type (Excel)', 'Tipología (Excel)')}</th><th>${L('P&L category', 'Categoría P&G')}</th><th>${L('Kind', 'Clase')}</th><th>${L('Property', 'Casa')}</th><th>${L('Year', 'Año')}</th><th>${L('Month', 'Mes')}</th><th></th></tr></thead><tbody>${rows.map((e) => `<tr><td>${dt(e.d)}</td><td class="mv-d">${esc(e.note)}</td><td class="pos">${e.k === 'in' ? money(e.amt, c, 2) : ''}</td><td class="neg">${e.k === 'in' ? '' : money(e.amt, c, 2)}</td><td class="mv-t">${esc(e.typ || '—')}</td><td class="mv-t">${esc(lab(CATS[e.k], e.cat))}</td><td>${esc(lab(KINDS, e.k))}</td><td>${esc(p.name)}</td><td>${e.d.slice(0, 4)}</td><td>${esc(mon(e.d))}</td><td><button type="button" class="lnk neg" data-delmv="${esc(e.id)}">${ui.arm === e.id ? L('Confirm', 'Confirmar') : '×'}</button></td></tr>`).join('')}</tbody></table></div>`;
+  }
+  function wireXl(root) {
+    const q = (s2) => root.querySelector(s2), file = q('#xlFile');
+    root.querySelectorAll('[data-xl]').forEach((b) => { b.onclick = () => file && file.click(); });
+    if (file) file.onchange = async () => {
+      const f2 = file.files[0]; if (!f2) return; ui.xl = null; ui.xlMsg = '';
+      try {
+        if (f2.size > 8e6) throw new Error('size');
+        const r = await readLedger(await f2.arrayBuffer()), o = toEntries(r.rows);
+        if (!o.list.length) ui.xlMsg = L('No movements for your properties. The property name column must match their names.', 'No hay movimientos de tus inmuebles. La columna de casa debe coincidir con sus nombres.');
+        else { const count = {}; o.list.forEach((x) => { const y = x.e.d.slice(0, 4); count[y] = (count[y] || 0) + 1; }); ui.xl = { file: f2.name, list: o.list, skip: o.skip, year: Object.keys(count).sort((a, b) => count[b] - count[a])[0] }; }
+      } catch (e) { ui.xlMsg = L('The file could not be read. Use .xlsx with the columns Date, Ingresos, Gastos y/o Costos, account_movements_description and peoperty_name.', 'No se pudo leer el archivo. Usa .xlsx con las columnas Date, Ingresos, Gastos y/o Costos, account_movements_description y peoperty_name.'); }
+      render(true); const el = document.getElementById('xlPrev'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    };
+    const yr = q('#reYr'); if (yr) yr.onchange = () => { ui.yr = yr.value; render(true); };
+    const my = q('#mvYr'); if (my) my.onchange = () => { ui.yr = my.value; render(true); };
+    const ty = q('#reTyp'); if (ty) ty.ontoggle = () => { ui.typ = ty.open; };
+    const xy = q('#xlYear'); if (xy) xy.onchange = () => { ui.xl.year = xy.value; render(true); };
+    const no = q('#xlCancel'); if (no) no.onclick = () => { ui.xl = null; render(true); };
+    const ok = q('#xlApply'); if (ok) ok.onclick = async () => {
+      ok.disabled = true; const X = ui.xl, y = X.year, undo = {}; let n2 = 0, fail = [];
+      for (const id of [...new Set(X.list.filter((x) => x.e.d.startsWith(y)).map((x) => x.pid))]) {
+        const p = clone(items[id]), add = X.list.filter((x) => x.pid === id && x.e.d.startsWith(y)).map((x) => x.e), before = p.led;
+        p.led = before.filter((e) => !replaced(e, y)).concat(add);
+        const err2 = await save(id, p); if (err2) fail.push(p.name); else { undo[id] = before; n2 += add.length; }
+      }
+      ui.xl = null; ui.yr = y; ui.xlUndo = Object.keys(undo).length ? undo : null;
+      ui.xlMsg = L(n2 + ' movements loaded for ' + y + '.', n2 + ' movimientos cargados de ' + y + '.') + (fail.length ? ' ' + L('Not saved: ', 'No se guardó: ') + fail.join(', ') : ''); render(true);
+    };
+    const un = q('#xlUndo'); if (un) un.onclick = async () => {
+      un.disabled = true; const U = ui.xlUndo, fail = [];
+      for (const id of Object.keys(U)) { if (!items[id]) continue; const p = clone(items[id]); p.led = U[id]; if (await save(id, p)) fail.push(p.name); }
+      ui.xlUndo = fail.length ? U : null; ui.xlMsg = fail.length ? L('Could not undo: ', 'No se pudo deshacer: ') + fail.join(', ') : L('Import undone.', 'Importación deshecha.'); render(true);
+    };
+  }
   function html() {
     const list = Object.entries(items).sort((a, b) => a[1].name.localeCompare(b[1].name));
     const st = state === 'loading' ? L('Loading your properties…', 'Cargando tus inmuebles…') : state === 'cloud' ? L('Saved in your private space', 'Guardado en tu espacio privado') : L('Saved in this browser only', 'Guardado solo en este navegador');
@@ -4038,7 +4186,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     else if (ui.form && ui.form.kind === 'val' && items[ui.sel]) form = valueForm(items[ui.sel]);
     if (!list.length && !form) return top + `<div class="card plan-locked mt"><h3>${L('Manage your real estate here', 'Gestiona aquí tus inmuebles')}</h3><p>${L('For each property: purchase, appraisals, loan, lease, rent received and expenses. The page computes NOI, cap rate, cash flow, cash-on-cash and equity, and warns you about leases ending, missing rent and high leverage.', 'Para cada inmueble: compra, avalúos, crédito, contrato, arriendos recibidos y gastos. La página calcula NOI, cap rate, flujo de caja, cash-on-cash y patrimonio, y te avisa de contratos por vencer, arriendos sin registrar y apalancamiento alto.')}</p></div>`;
     if (list.length && !items[ui.sel]) ui.sel = list[0][0];
-    return top + `<div class="mt">${summaryHTML(list)}</div>${form ? `<div class="mt">${form}</div>` : ''}<div class="q-grid mt">${listHTML(list)}${detailHTML(ui.sel)}</div>`;
+    return top + closingHTML() + `<div class="mt">${summaryHTML(list)}</div>${form ? `<div class="mt">${form}</div>` : ''}<div class="q-grid mt${ui.tab === 'mov' ? ' re-wide' : ''}">${listHTML(list)}${detailHTML(ui.sel)}</div>`;
   }
 
   function previewPl() { const p = items[ui.sel]; if (!p) return; const keep = items[ui.sel]; const d = {}; Object.keys(ui.pldraft).forEach((k) => { if (k[0] !== '_') d[k] = ui.pldraft[k]; }); items[ui.sel] = Object.assign({}, keep, { pl: d, dep: ui.depdraft }); const y = window.scrollY; render(true); items[ui.sel] = keep; window.scrollTo(0, y); }
@@ -4082,6 +4230,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     const prj = $('#reProj', root); if (prj) prj.ontoggle = () => { ui.proj = prj.open; if (prj.open) drawProj(); };
     const cmp = $('#reCmp', root); if (cmp) cmp.ontoggle = () => { ui.cmp = cmp.open; };
     all('[data-goto]', root).forEach((b) => { b.addEventListener('click', () => { ui.tab = b.dataset.goto; render(true); }); });
+    wireXl(root);
     const cons = $('#reCons', root); if (cons) cons.ontoggle = () => { ui.cons = cons.open; };
     const mk = $('#mvForm select[name=k]', root); if (mk) mk.onchange = () => { const fd = read($('#mvForm', root)); ui.form = Object.assign(ui.form, fd, { k: mk.value, cat: '' }); render(true); };
     on('#reForm', 'submit', async (e) => {
