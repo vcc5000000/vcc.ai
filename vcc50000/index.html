@@ -20,6 +20,11 @@
 .gx-badge{align-self:flex-start;font-size:12px;font-weight:700;padding:2px 9px}.gx-badge.up{background:rgba(31,138,91,.15);color:#1f8a5b}.gx-badge.dn{background:rgba(192,57,43,.13);color:#c0392b}.gx-badge.neu{background:rgba(107,122,140,.15);color:#6b7a8c}
 .gx-s.up .gx-svg .gx-l{stroke:#1f8a5b}.gx-s.dn .gx-svg .gx-l{stroke:#c0392b}.gx-s.neu .gx-svg .gx-l{stroke:#6b7a8c}.gx-s.up .gx-svg .gx-d{fill:#1f8a5b}.gx-s.dn .gx-svg .gx-d{fill:#c0392b}.gx-s.neu .gx-svg .gx-d{fill:#6b7a8c}
 .gx-radar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}.gx-col{display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;padding:10px}.gx-col>b{flex-basis:100%}.gx-col.up{background:rgba(31,138,91,.09)}.gx-col.up>b{color:#1f8a5b}.gx-col.dn{background:rgba(192,57,43,.08)}.gx-col.dn>b{color:#c0392b}.gx-col.neu{background:rgba(107,122,140,.09)}.gx-chip{font:inherit;font-size:13px;color:inherit;cursor:pointer;background:none;border:1px solid rgba(127,127,127,.4);padding:4px 9px}.gx-chip small{opacity:.65}
+:root{--an-inc:#2a78d6;--an-exp:#eb6834}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--an-inc:#3987e5;--an-exp:#d95926}}:root[data-theme="dark"]{--an-inc:#3987e5;--an-exp:#d95926}
+.an-scroll{overflow-x:auto}.an-svg{width:100%;min-width:560px;height:auto;display:block}.an-svg text{font-size:11px;fill:currentColor;opacity:.65}
+.an-cat summary{display:grid;grid-template-columns:minmax(120px,220px) minmax(60px,1fr) 56px 100px;gap:10px;align-items:center;padding:8px 0;cursor:pointer;border-bottom:1px solid var(--line)}.an-cat b,.an-amt{text-align:right}.an-track{height:14px}.an-track i{display:block;height:100%;background:var(--an-inc);border-radius:0 4px 4px 0}.an-cat ul{margin:6px 0 10px;padding-left:18px;font-size:.85rem}.an-cat small{display:block;color:var(--muted);overflow-wrap:anywhere}
+.tbl.an-lev td,.tbl.an-lev th{text-align:left;vertical-align:top}.tbl.an-tbl td{white-space:nowrap}.an-lev .an-tip{white-space:normal;min-width:240px}.an-lev input{width:70px}.an-tbl{font-size:.8rem}#anYr{width:auto;min-width:100px}
+@media (max-width:600px){.an-cat summary{grid-template-columns:1fr 60px 90px}.an-track{display:none}}
 #mvTbl{font-size:.8rem}#mvTbl th,#mvTbl td{padding:6px 7px;text-align:left;vertical-align:top;white-space:nowrap}#mvTbl .mv-d{white-space:normal;overflow-wrap:anywhere;min-width:200px;max-width:300px}#mvTbl .mv-t{white-space:normal;min-width:110px}#mvTbl .pos,#mvTbl .neg{text-align:right}.q-grid.re-wide{grid-template-columns:minmax(0,1fr)}#cierre select,#mvYr{width:auto;min-width:110px}
 </style></head><body>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -3613,7 +3618,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
       lease: { tenant: str(le.tenant, 80), rent: num(le.rent), start: isDate(le.start) ? le.start : '', end: isDate(le.end) ? le.end : '', deposit: num(le.deposit), due: Math.min(28, Math.max(1, Math.round(z(le.due) || 5))) },
       fixed: { tax: num(fx.tax), ins: num(fx.ins), hoa: num(fx.hoa), mgmt: num(fx.mgmt), maint: num(fx.maint), vac: num(fx.vac) },
       link: { pf: str(ln.pf, 40), sym: str(ln.sym, 24) },
-      pl: cleanPl(d.pl, fx, le), fc: { rg: num((d.fc || {}).rg) == null ? 3 : num(d.fc.rg), eg: num((d.fc || {}).eg) == null ? 3.5 : num(d.fc.eg), ap: num((d.fc || {}).ap) == null ? 3.5 : num(d.fc.ap), wacc: num((d.fc || {}).wacc) == null ? 10 : num(d.fc.wacc), sell: num((d.fc || {}).sell) == null ? 7 : num(d.fc.sell), vol: num((d.fc || {}).vol) == null ? 12 : num(d.fc.vol) }, dep: { land: num((d.dep || {}).land) == null ? 20 : Math.min(100, Math.max(0, num(d.dep.land))), years: num((d.dep || {}).years) || 27.5 },
+      pl: cleanPl(d.pl, fx, le), fc: { rg: num((d.fc || {}).rg) == null ? 3 : num(d.fc.rg), eg: num((d.fc || {}).eg) == null ? 3.5 : num(d.fc.eg), ap: num((d.fc || {}).ap) == null ? 3.5 : num(d.fc.ap), wacc: num((d.fc || {}).wacc) == null ? 10 : num(d.fc.wacc), sell: num((d.fc || {}).sell) == null ? 7 : num(d.fc.sell), vol: num((d.fc || {}).vol) == null ? 12 : num(d.fc.vol), rv: num((d.fc || {}).rv) > 0 ? num(d.fc.rv) : null }, dep: { land: num((d.dep || {}).land) == null ? 20 : Math.min(100, Math.max(0, num(d.dep.land))), years: num((d.dep || {}).years) || 27.5 },
       led, notes: str(d.notes, 1500), created: str(d.created || new Date().toISOString(), 40)
     };
   }
@@ -3741,13 +3746,13 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     const w = rows[0].p.fc.wacc / 100, same = rows.every((r) => r.p.fc.wacc === rows[0].p.fc.wacc);
     const flows = [0, 1, 2, 3, 4, 5].map((y) => ({ y, inv: 0, fcf: 0, sale: 0 })); rows.forEach((r) => r.B.flows.forEach((x, i) => { flows[i].inv += x.inv || 0; flows[i].fcf += x.fcf || 0; flows[i].sale += x.sale || 0; }));
     const T = evalFlows(flows, w), M = (v) => money(v, cur), yr = (v) => (v == null ? L('> 5 yrs', '> 5 años') : v.toFixed(1) + ' ' + L('yrs', 'años'));
-    const tr = (name, B, cls, inv, id) => `<tr class="${cls || ''}"><td>${id ? `<button type="button" class="lnk" data-re="${id}" data-goto="fc">${esc(name)}</button>` : esc(name)}</td><td>${M(inv)}</td><td class="${sg(B.npv)}">${M(B.npv)}</td><td class="${B.irr == null ? '' : B.irr >= B.w ? 'pos' : 'neg'}">${B.irr == null ? '—' : pct(B.irr)}</td><td>${B.roi == null ? '—' : pct(B.roi)}</td><td>${yr(B.pay)}</td><td>${yr(B.dpay)}</td><td><span class="st ${B.npv >= 0 ? 'st-answered' : 'st-open'}">${B.npv >= 0 ? L('Viable', 'Viable') : L('Destroys value', 'Destruye valor')}</span></td></tr>`;
+    const tr = (name, B, cls, inv, id) => `<tr class="${cls || ''}"><td>${id ? `<button type="button" class="lnk" data-re="${id}" data-goto="fc">${esc(name)}</button>` : esc(name)}</td><td>${M(inv)}</td><td>${id ? `<input class="w-in" inputmode="decimal" data-rv="${id}" value="${items[id].fc.rv ?? ''}" aria-label="${L('Residual value', 'Valor residual')} ${esc(name)}" style="width:110px;text-align:right"/>` : M(B.sale)}</td><td class="${sg(B.npv)}">${M(B.npv)}</td><td class="${B.irr == null ? '' : B.irr >= B.w ? 'pos' : 'neg'}">${B.irr == null ? '—' : pct(B.irr)}</td><td>${B.roi == null ? '—' : pct(B.roi)}</td><td>${yr(B.pay)}</td><td>${yr(B.dpay)}</td><td><span class="st ${B.npv >= 0 ? 'st-answered' : 'st-open'}">${B.npv >= 0 ? L('Viable', 'Viable') : L('Destroys value', 'Destruye valor')}</span></td></tr>`;
     const best = rows.slice().sort((a, b) => b.B.npv - a.B.npv)[0];
     return `<details class="card mt" ${ui.cmp ? 'open' : ''} id="reCmp"><summary class="fld-l"><b>${L('Business case by property', 'Business case por inmueble')}</b> · ${L('WACC', 'WACC')} ${same ? rows[0].p.fc.wacc + '%' : L('per property', 'por inmueble')} · ${L('portfolio NPV', 'VPN del portafolio')} <span class="${sg(T.npv)}">${M(T.npv)}</span></summary>
-      <div class="tbl-scroll mt"><table class="tbl re-pl"><thead><tr><th>${L('Property', 'Inmueble')}</th><th>${L('Investment', 'Inversión')}</th><th>${L('NPV', 'VPN')}</th><th>${L('IRR', 'TIR')}</th><th>${L('Disc. ROI', 'ROI desc.')}</th><th>Payback</th><th>${L('Disc. payback', 'Payback desc.')}</th><th></th></tr></thead><tbody>
+      <div class="tbl-scroll mt"><table class="tbl re-pl"><thead><tr><th>${L('Property', 'Inmueble')}</th><th>${L('Investment', 'Inversión')}</th><th>${L('Residual value', 'Valor residual')}</th><th>${L('NPV', 'VPN')}</th><th>${L('IRR', 'TIR')}</th><th>${L('Disc. ROI', 'ROI desc.')}</th><th>Payback</th><th>${L('Disc. payback', 'Payback desc.')}</th><th></th></tr></thead><tbody>
       ${rows.map((r) => tr(r.p.name, r.B, '', r.B.inv, r.id)).join('')}${rows.length > 1 ? tr(L('Portfolio (all together)', 'Portafolio (todos juntos)'), T, 'tot', -flows[0].inv) : ''}</tbody></table></div>
       <p class="re-read mt">${esc(verdict(T, 5))}${rows.length > 1 ? ' ' + esc(L(`Best NPV: ${best.p.name}.`, `Mejor VPN: ${best.p.name}.`)) : ''}${same ? '' : ' ' + esc(L('Properties use different WACCs; the portfolio row uses the first one.', 'Los inmuebles usan WACC distintos; la fila del portafolio usa el primero.'))}</p>
-      <p class="note">${L('NPV decides (> 0 is viable); IRR and discounted ROI rate the attractiveness; payback measures the risk. Properties without a budget in the P&L tab are left out.', 'El VPN decide (> 0 es viable); la TIR y el ROI descontado miden el atractivo; el payback mide el riesgo. Los inmuebles sin presupuesto en la pestaña P&L quedan fuera.')}</p></details>`;
+      <p class="note">${L('Without residual values the portfolio NPV would be', 'Sin valores residuales el VPN del portafolio sería')} ${M(rows.reduce((a, r) => a + r.B.npvOp, 0))}. ${L('NPV decides (> 0 is viable); IRR and discounted ROI rate the attractiveness; payback measures the risk. Properties without a budget in the P&L tab are left out.', 'El VPN decide (> 0 es viable); la TIR y el ROI descontado miden el atractivo; el payback mide el riesgo. Los inmuebles sin presupuesto en la pestaña P&L quedan fuera.')}</p></details>`;
   }
   function summaryHTML(list) {
     const byCur = {};
@@ -3850,7 +3855,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     return out;
   }
   // Business case: unlevered cash flows discounted at the WACC. Year 0 = all-in cost; years 1–5 = EBITDA − tax on EBIT;
-  // year 5 adds the sale at the projected value minus selling costs.
+  // year 5 adds the residual value typed for the property (not a projected market price).
   function evalFlows(flows, w) {
     flows.forEach((x) => { x.tot = (x.inv || 0) + (x.fcf || 0) + (x.sale || 0); x.df = 1 / Math.pow(1 + w, x.y); x.pv = x.tot * x.df; });
     const npv = flows.reduce((s2, x) => s2 + x.pv, 0), at = (r) => flows.reduce((s2, x) => s2 + x.tot / Math.pow(1 + r, x.y), 0);
@@ -3865,14 +3870,15 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     const w = pct(B.w, 1), out = [];
     out.push(B.npv >= 0 ? L(`Viable: at a ${w} WACC the project adds ${money(B.npv, 'USD')} in today’s money.`, `Viable: con un WACC de ${w} el proyecto agrega ${money(B.npv, 'USD')} en dinero de hoy.`) : L(`Destroys value at a ${w} WACC: it falls ${money(-B.npv, 'USD')} short in today’s money.`, `Destruye valor con un WACC de ${w}: le faltan ${money(-B.npv, 'USD')} en dinero de hoy.`));
     if (B.irr != null) out.push(B.irr >= B.w ? L(`The IRR of ${pct(B.irr)} beats the WACC by ${pct(B.irr - B.w)}.`, `La TIR de ${pct(B.irr)} supera el WACC en ${pct(B.irr - B.w)}.`) : L(`The IRR of ${pct(B.irr)} is ${pct(B.w - B.irr)} below the WACC.`, `La TIR de ${pct(B.irr)} queda ${pct(B.w - B.irr)} por debajo del WACC.`));
-    out.push(B.dpay == null ? L(`The investment is not recovered in present value within ${years} years, even counting the sale.`, `La inversión no se recupera en valor presente dentro de ${years} años, aun contando la venta.`) : B.dpay > years - 1 ? L(`Recovery depends on the sale in year ${years}: rent alone does not pay the investment back in that time.`, `La recuperación depende de la venta del año ${years}: el arriendo solo no paga la inversión en ese plazo.`) : L(`Discounted payback in ${B.dpay.toFixed(1)} years.`, `Recuperación descontada en ${B.dpay.toFixed(1)} años.`));
+    out.push(B.dpay == null ? L(`The investment is not recovered in present value within ${years} years.`, `La inversión no se recupera en valor presente dentro de ${years} años.`) : L(`Discounted payback in ${B.dpay.toFixed(1)} years.`, `Recuperación descontada en ${B.dpay.toFixed(1)} años.`));
     return out.join(' ');
   }
   function bizcase(p, F, m) {
-    const w = p.fc.wacc / 100, inv = m.invested, sale = F[4].val * (1 - p.fc.sell / 100);
+    const w = p.fc.wacc / 100, inv = m.invested, sale = z(p.fc.rv);
     const flows = [{ y: 0, inv: -inv, fcf: 0, sale: 0 }].concat(F.map((f) => ({ y: f.y, inv: 0, fcf: f.fcf, sale: f.y === 5 ? sale : 0 })));
     const E = evalFlows(flows, w);
-    return Object.assign(E, { inv, sale, pvSale: sale / Math.pow(1 + w, 5) });
+    const pvSale = sale / Math.pow(1 + w, 5);
+    return Object.assign(E, { inv, sale, pvSale, npvOp: E.npv - pvSale });
   }
   const kfmt = (v, c) => { const a = Math.abs(v), s = a >= 1e6 ? (a / 1e6).toFixed(1) + 'M' : a >= 1e3 ? Math.round(a / 1e3) + 'k' : String(Math.round(a)); return (v < 0 ? '−' : '') + (c === 'EUR' ? '€' : '$') + s; };
   function fcHTML(p, m) {
@@ -3881,7 +3887,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     const tot = F.reduce((a, f) => ({ inc: a.inc + f.S.egi, cost: a.cost + f.costs, net: a.net + f.S.net, cf: a.cf + f.S.cfAfterRes }), { inc: 0, cost: 0, net: 0, cf: 0 });
     const gain = F[4].val - (m.val || 0), cash = m.cash;
     const roi = cash > 0 ? (tot.cf + gain + (z(p.loan.bal) - F[4].bal)) / cash : null;
-    const assume = `<div class="card tool-inputs"><div class="svc-row">${[['rg', L('Rent growth % / yr', 'Crecimiento del arriendo % / año')], ['eg', L('Cost growth % / yr', 'Crecimiento de costos % / año')], ['ap', L('Value growth % / yr', 'Valorización % / año')], ['wacc', L('WACC % (discount rate)', 'WACC % (tasa de descuento)')], ['sell', L('Selling costs % in year 5', 'Costos de venta % en el año 5')], ['vol', L('Value volatility % / yr (range)', 'Volatilidad del valor % / año (rango)')]].map(([k, l]) => `<label class="fld"><span>${l}</span><input class="w-in" inputmode="decimal" data-fc="${k}" value="${p.fc[k]}"/></label>`).join('')}</div><p class="note">${L('Year 1 is the budget of the P&L tab. Assumptions are editable and saved with the property; they are not a promise of returns.', 'El año 1 es el presupuesto de la pestaña P&L. Los supuestos se pueden editar y se guardan con el inmueble; no son una promesa de rentabilidad.')}</p></div>`;
+    const assume = `<div class="card tool-inputs"><div class="svc-row">${[['rg', L('Rent growth % / yr', 'Crecimiento del arriendo % / año')], ['eg', L('Cost growth % / yr', 'Crecimiento de costos % / año')], ['ap', L('Value growth % / yr', 'Valorización % / año')], ['wacc', L('WACC % (discount rate)', 'WACC % (tasa de descuento)')], ['rv', L('Residual value in year 5', 'Valor residual en el año 5')], ['vol', L('Value volatility % / yr (range)', 'Volatilidad del valor % / año (rango)')]].map(([k, l]) => `<label class="fld"><span>${l}</span><input class="w-in" inputmode="decimal" data-fc="${k}" value="${p.fc[k] == null ? '' : p.fc[k]}"/></label>`).join('')}</div><p class="note">${L('Year 1 is the budget of the P&L tab. Assumptions are editable and saved with the property; they are not a promise of returns.', 'El año 1 es el presupuesto de la pestaña P&L. Los supuestos se pueden editar y se guardan con el inmueble; no son una promesa de rentabilidad.')}</p></div>`;
     const kp = `<div class="kpis re-kpis mt">${kpi(L('Revenue, 5 years', 'Ingresos, 5 años'), M(tot.inc))}${kpi(L('Costs, 5 years', 'Egresos, 5 años'), M(tot.cost), L('operating + interest + tax', 'operativos + intereses + impuestos'))}${kpi(L('Net income, 5 years', 'Utilidad neta, 5 años'), M(tot.net), '', sg(tot.net))}${kpi(L('Cash flow, 5 years', 'Flujo de caja, 5 años'), M(tot.cf), '', sg(tot.cf))}${kpi(L('Value in year 5', 'Valor en el año 5'), M(F[4].val), L('equity', 'patrimonio') + ' ' + M(F[4].equity))}${kpi(L('Total return on cash', 'Retorno total sobre caja'), roi == null ? '—' : pct(roi), L('cash flow + value gain + principal paid', 'flujo + valorización + capital pagado'), sg(roi))}</div>`;
     const toggle = `<div class="seg plan-seg mt" role="group" aria-label="${L('View', 'Vista')}"><button type="button" data-fcv="chart" aria-pressed="${view === 'chart'}">${L('Chart', 'Gráfica')}</button><button type="button" data-fcv="table" aria-pressed="${view === 'table'}">${L('Table', 'Tabla')}</button></div>`;
     let main = '';
@@ -3898,18 +3904,19 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     }
     const B = bizcase(p, F, m), ok = B.npv >= 0;
     const bc = `<div class="card mt re-bc"><div class="pf-head"><h4>${L('Business case · 5 years', 'Business case · 5 años')}</h4><span class="st ${ok ? 'st-answered' : 'st-open'}">${ok ? L('Creates value at this WACC', 'Crea valor a este WACC') : L('Does not cover the WACC', 'No cubre el WACC')}</span></div>
-      <div class="kpis re-kpis">${kpi(L('NPV at', 'VPN al') + ' ' + p.fc.wacc + '%', M(B.npv), L('decides: > 0 is viable', 'decide: > 0 es viable'), sg(B.npv))}${kpi(L('IRR (unlevered)', 'TIR (sin apalancamiento)'), B.irr == null ? '—' : pct(B.irr), B.irr == null ? '' : (B.irr >= B.w ? L('above', 'por encima del') : L('below', 'por debajo del')) + ' WACC', B.irr == null ? '' : B.irr >= B.w ? 'pos' : 'neg')}${kpi(L('Discounted ROI', 'ROI descontado'), B.roi == null ? '—' : pct(B.roi), L('NPV ÷ PV of the investment', 'VPN ÷ VP de la inversión'), B.roi == null ? '' : B.roi >= 0 ? 'pos' : 'neg')}${kpi(L('Payback', 'Payback'), B.pay == null ? L('beyond year 5', 'después del año 5') : B.pay.toFixed(1) + ' ' + L('years', 'años'), L('simple, includes the sale', 'simple, incluye la venta'))}${kpi(L('Discounted payback', 'Payback descontado'), B.dpay == null ? L('beyond year 5', 'después del año 5') : B.dpay.toFixed(1) + ' ' + L('years', 'años'), L('at the WACC', 'al WACC'))}${kpi(L('Profitability index', 'Índice de rentabilidad'), B.pi == null ? '—' : B.pi.toFixed(2) + 'x', L('PV in ÷ PV invested', 'VP recibido ÷ VP invertido'), B.pi == null ? '' : B.pi >= 1 ? 'pos' : 'neg')}</div>
+      <div class="kpis re-kpis">${kpi(L('NPV at', 'VPN al') + ' ' + p.fc.wacc + '%', M(B.npv), L('decides: > 0 is viable', 'decide: > 0 es viable'), sg(B.npv))}${kpi(L('IRR (unlevered)', 'TIR (sin apalancamiento)'), B.irr == null ? '—' : pct(B.irr), B.irr == null ? '' : (B.irr >= B.w ? L('above', 'por encima del') : L('below', 'por debajo del')) + ' WACC', B.irr == null ? '' : B.irr >= B.w ? 'pos' : 'neg')}${kpi(L('Discounted ROI', 'ROI descontado'), B.roi == null ? '—' : pct(B.roi), L('NPV ÷ PV of the investment', 'VPN ÷ VP de la inversión'), B.roi == null ? '' : B.roi >= 0 ? 'pos' : 'neg')}${kpi(L('Payback', 'Payback'), B.pay == null ? L('beyond year 5', 'después del año 5') : B.pay.toFixed(1) + ' ' + L('years', 'años'), L('includes residual value', 'incluye valor residual'))}${kpi(L('Discounted payback', 'Payback descontado'), B.dpay == null ? L('beyond year 5', 'después del año 5') : B.dpay.toFixed(1) + ' ' + L('years', 'años'), L('at the WACC', 'al WACC'))}${kpi(L('Profitability index', 'Índice de rentabilidad'), B.pi == null ? '—' : B.pi.toFixed(2) + 'x', L('PV in ÷ PV invested', 'VP recibido ÷ VP invertido'), B.pi == null ? '' : B.pi >= 1 ? 'pos' : 'neg')}</div>
       <p class="re-read mt">${esc(verdict(B, 5))}</p>
       <div class="tbl-scroll mt"><table class="tbl re-pl"><thead><tr><th></th>${B.flows.map((x) => `<th>${L('Year', 'Año')} ${x.y}</th>`).join('')}</tr></thead><tbody>
         <tr><td>${L('Investment (price + closing + improvements)', 'Inversión (precio + cierre + mejoras)')}</td>${B.flows.map((x) => `<td>${x.inv ? M(x.inv) : ''}</td>`).join('')}</tr>
         <tr><td>${L('Free cash flow (EBITDA − tax)', 'Flujo libre (EBITDA − impuestos)')}</td>${B.flows.map((x) => `<td>${x.y ? M(x.fcf) : ''}</td>`).join('')}</tr>
-        <tr><td>${L('Sale (value − selling costs)', 'Venta (valor − costos de venta)')}</td>${B.flows.map((x) => `<td>${x.sale ? M(x.sale) : ''}</td>`).join('')}</tr>
+        <tr><td>${L('Residual value', 'Valor residual')}</td>${B.flows.map((x) => `<td>${x.sale ? M(x.sale) : ''}</td>`).join('')}</tr>
         <tr class="sub"><td>${L('Total flow', 'Flujo total')}</td>${B.flows.map((x) => `<td class="${sg(x.tot)}">${M(x.tot)}</td>`).join('')}</tr>
         <tr><td>${L('Discount factor', 'Factor de descuento')}</td>${B.flows.map((x) => `<td>${x.df.toFixed(4)}</td>`).join('')}</tr>
         <tr class="tot"><td>${L('Present value', 'Valor presente')}</td>${B.flows.map((x) => `<td class="${sg(x.pv)}">${M(x.pv)}</td>`).join('')}</tr>
         <tr><td>${L('Cumulative flow (payback)', 'Flujo acumulado (payback)')}</td>${B.flows.map((x) => `<td class="${sg(x.totCum)}">${M(x.totCum)}</td>`).join('')}</tr>
         <tr><td>${L('Cumulative PV (discounted payback)', 'VP acumulado (payback descontado)')}</td>${B.flows.map((x) => `<td class="${sg(x.pvCum)}">${M(x.pvCum)}</td>`).join('')}</tr></tbody></table></div>
-      <p class="note">${L('Unlevered view: the loan is left out, so WACC is the right rate. Tax is the income tax % of the P&L applied to EBIT. The sale in year 5 is', 'Vista sin apalancamiento: el crédito no entra, por eso la tasa correcta es el WACC. El impuesto es el % de renta del P&L sobre el EBIT. La venta del año 5 es')} ${M(F[4].val)} − ${p.fc.sell}% = ${M(B.sale)}; ${L('its present value is', 'su valor presente es')} ${M(B.pvSale)}, ${B.npv ? pct(B.pvSale / Math.max(1, B.inv)) : ''} ${L('of the investment.', 'de la inversión.')}</p></div>`;
+      <p class="note">${L('Unlevered view: the loan is left out, so WACC is the right rate. Tax is the income tax % of the P&L applied to EBIT. Year 5 adds the residual value you type.', 'Vista sin apalancamiento: el crédito no entra, por eso la tasa correcta es el WACC. El impuesto es el % de renta del P&L sobre el EBIT. El año 5 suma el valor residual que escribes.')}
+      ${B.sale ? L('Residual value', 'Valor residual') + ' ' + M(B.sale) + '; ' + L('present value', 'valor presente') + ' ' + M(B.pvSale) + '; ' + L('NPV without it would be', 'sin él el VPN sería') + ' ' + M(B.npvOp) + '.' : L('No residual value typed yet: only operating flows count.', 'Aún no hay valor residual: solo cuenta el flujo de la operación.')}</p></div>`;
     return assume + kp + bc + toggle + main + `<div class="svc-row mt"><button type="button" class="btn btn-outline btn-sm" id="fcCsv">${L('Export CSV', 'Exportar CSV')}</button></div>`;
   }
   const nice = (lo, hi) => { const raw = (hi - lo) / 5 || 1, mag = Math.pow(10, Math.floor(Math.log10(raw))), st = [1, 2, 2.5, 5, 10].map((k) => k * mag).find((k) => k >= raw); const a = Math.floor(lo / st) * st, b = Math.ceil(hi / st) * st; return { lo: a, hi: b, st, n: Math.round((b - a) / st) }; };
@@ -3998,7 +4005,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
   function detailHTML(id) {
     const p = items[id]; if (!p) return `<div class="card plan-locked"><p>${L('Choose a property, or add one.', 'Elige un inmueble o agrega uno.')}</p></div>`;
     const m = metrics(p), c = p.cur, al = alerts(p, m);
-    const tabs = [['sum', L('Summary', 'Resumen')], ['pl', 'P&L'], ['mov', L('Movements', 'Movimientos') + ` (${p.led.length})`], ['lease', L('Lease and loan', 'Contrato y crédito')], ['val', L('Value', 'Valor')], ['fc', L('5-year forecast', 'Proyección 5 años')]];
+    const tabs = [['sum', L('Summary', 'Resumen')], ['pl', 'P&L'], ['mov', L('Movements', 'Movimientos') + ` (${p.led.length})`], ['an', L('Charts', 'Gráficas')], ['lease', L('Lease and loan', 'Contrato y crédito')], ['val', L('Value', 'Valor')], ['fc', L('5-year forecast', 'Proyección 5 años')]];
     let body = '';
     if (ui.tab === 'sum') {
       const S = m.S;
@@ -4011,6 +4018,8 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
       body = fcHTML(p, m);
     } else if (ui.tab === 'pl') {
       body = plHTML(p, m);
+    } else if (ui.tab === 'an') {
+      body = anHTML(p, c);
     } else if (ui.tab === 'mov') {
       const rows = p.led;
       body = `<div class="svc-row"><button type="button" class="btn btn-sm" data-xl="1">${L('Import Excel', 'Importar Excel')}</button><button type="button" class="btn btn-sm" data-mv="in">+ ${L('Income', 'Ingreso')}</button><button type="button" class="btn btn-outline btn-sm" data-mv="out">+ ${L('Expense', 'Gasto')}</button><button type="button" class="btn btn-outline btn-sm" data-mv="capex">+ Capex</button><button type="button" class="btn btn-outline btn-sm" data-mv="debt">+ ${L('Loan payment', 'Pago crédito')}</button><button type="button" class="btn btn-outline btn-sm" id="reCsv" ${rows.length ? '' : 'disabled'}>${L('Export CSV', 'Exportar CSV')}</button></div>
@@ -4175,6 +4184,83 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
       ui.xlUndo = fail.length ? U : null; ui.xlMsg = fail.length ? L('Could not undo: ', 'No se pudo deshacer: ') + fail.join(', ') : L('Import undone.', 'Importación deshecha.'); render(true);
     };
   }
+  // ---------- Charts: monthly cash flow, expenses by category, EBITDA levers ----------
+  const AN_TIPS = {
+    mgmt: ['Check what is inside first: repairs and cleaning may be here. Split the fixed fee from the jobs, ask for quotes and compare another manager.', 'Revisa primero qué hay dentro: reparaciones y limpiezas pueden estar aquí. Separa la tarifa fija de los trabajos, pide cotizaciones y compara con otro administrador.'],
+    maint: ['Ask for two quotes on large jobs, plan preventive visits and check what the tenant should pay.', 'Pide dos cotizaciones en trabajos grandes, programa mantenimiento preventivo y revisa qué le corresponde al inquilino.'],
+    ins: ['Quote the policy with other insurers before renewal and review the deductible.', 'Cotiza la póliza con otras aseguradoras antes de renovar y revisa el deducible.'],
+    tax: ['Check the assessed value on the yearly notice and the deadline to appeal it.', 'Revisa el avalúo fiscal del aviso anual y el plazo para apelarlo.'],
+    util: ['See which services the lease can put in the tenant’s name.', 'Revisa qué servicios puede el contrato dejar a nombre del inquilino.'],
+    hoa: ['It is usually fixed: check for late fees and special assessments.', 'Suele ser fijo: revisa recargos por mora y cuotas extraordinarias.'],
+    comm: ['Favor renewals and compare leasing fees.', 'Favorece las renovaciones y compara comisiones de arriendo.'],
+    legal: ['Compare the yearly company renewal and filing services.', 'Compara los servicios de renovación anual y registro de la empresa.'],
+    oop: ['Check each item: personal or one-off charges should not sit on the property.', 'Revisa cada partida: cobros personales o de una sola vez no deberían cargarse al inmueble.']
+  };
+  function anData(p) {
+    const years = yearsOf(p.led), y = years.includes(ui.yr) ? ui.yr : years[0];
+    if (!y) return null;
+    const led = p.led.filter((e) => e.d.startsWith(y)), t = totals(led), months = y === today().slice(0, 4) ? +today().slice(5, 7) : 12;
+    const mon = Array.from({ length: months }, (_, i) => { const m = String(i + 1).padStart(2, '0'), l = led.filter((e) => e.d.slice(5, 7) === m), x = totals(l);
+      return { m, inc: x.inc, out: x.out, noi: x.noi, other: l.filter((e) => e.k === 'capex' || e.k === 'debt').reduce((a, e) => a + e.amt, 0), rent: l.filter((e) => e.k === 'in' && e.cat === 'rent').reduce((a, e) => a + e.amt, 0) }; });
+    const exp = led.filter((e) => e.k === 'out' && e.cat !== 'itax'), by = {};
+    exp.forEach((e) => { (by[e.cat] = by[e.cat] || []).push(e); });
+    const cats = Object.entries(by).map(([k, l]) => ({ k, amt: l.reduce((a, e) => a + e.amt, 0), n: l.length, top: l.slice().sort((a, b) => b.amt - a.amt).slice(0, 3) })).sort((a, b) => b.amt - a.amt);
+    return { years, y, t, mon, cats, exp };
+  }
+  const mName = (m) => new Date(2000, +m - 1, 1).toLocaleDateString(es() ? 'es-CO' : 'en-US', { month: 'short' }).replace('.', '');
+  // Bars rounded at the data end, square at the baseline.
+  function barPath(x, y0, y1, w) { const h = Math.abs(y1 - y0), r = Math.min(4, h, w / 2), up = y1 < y0, k = up ? r : -r; return h < 0.5 ? '' : `M${x} ${y0}V${y1 + k}Q${x} ${y1} ${x + r} ${y1}H${x + w - r}Q${x + w} ${y1} ${x + w} ${y1 + k}V${y0}Z`; }
+  function monthSvg(mon, c, series, label) {
+    const W = 760, H = 240, L0 = 56, B = 24, T = 10, vals = mon.flatMap((x) => series.map((s2) => s2.f(x)));
+    const N = nice(Math.min(0, ...vals), Math.max(1, ...vals)), Y = (v) => T + (H - T - B) * (1 - (v - N.lo) / (N.hi - N.lo)), slot = (W - L0 - 8) / mon.length, bw = Math.min(24, (slot - 10) / series.length);
+    let g = ''; for (let i = 0; i <= N.n; i++) { const v = N.lo + i * N.st; g += `<line x1="${L0}" x2="${W - 4}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="1"/><text x="${L0 - 8}" y="${Y(v) + 4}" text-anchor="end">${kfmt(v, c)}</text>`; }
+    mon.forEach((x, i) => { const x0 = L0 + i * slot + (slot - bw * series.length - 2 * (series.length - 1)) / 2;
+      series.forEach((s2, j) => { const v = s2.f(x), d = barPath(x0 + j * (bw + 2), Y(0), Y(v), bw); g += `<path d="${d}" fill="${s2.color(v)}"/>`; });
+      g += `<text x="${L0 + i * slot + slot / 2}" y="${H - 6}" text-anchor="middle">${mName(x.m)}</text><rect x="${L0 + i * slot}" y="${T}" width="${slot}" height="${H - T - B}" fill="transparent"><title>${mName(x.m)}: ${series.map((s2) => `${s2.name} ${money(s2.f(x), c, 2)}`).join(' · ')}</title></rect>`; });
+    return `<div class="an-scroll"><svg class="an-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}">${g}</svg></div>`;
+  }
+  function anHTML(p, c) {
+    const D = anData(p);
+    if (!D) return `<p class="note mt">${L('Import or record movements to see the charts.', 'Importa o registra movimientos para ver las gráficas.')}</p>`;
+    const { t, mon, cats, y } = D, view = ui.anv || 'cf';
+    const btns = [['cf', L('Cash flow', 'Flujo de caja')], ['cat', L('Expenses by category', 'Gastos por categoría')], ['lev', L('Improve EBITDA', 'Mejorar el EBITDA')]].map(([k, l]) => `<button type="button" class="btn btn-sm${view === k ? '' : ' btn-outline'}" data-anv="${k}" aria-pressed="${view === k}">${l}</button>`).join('');
+    const head = `<div class="svc-row mt">${btns}<select id="anYr" aria-label="${L('Year', 'Año')}">${D.years.map((v) => `<option${v === y ? ' selected' : ''}>${v}</option>`).join('')}</select></div>
+      <div class="kpis kpis4 mt">${kpi(L('Income', 'Ingresos'), money(t.inc, c))}${kpi(L('Operating expenses', 'Gastos operativos'), money(t.out, c), t.inc ? pct(t.out / t.inc) + ' ' + L('of income', 'del ingreso') : '')}${kpi('EBITDA (NOI)', money(t.noi, c), '', sg(t.noi))}${kpi(L('EBITDA margin', 'Margen EBITDA'), pct(t.m), '', sg(t.noi))}</div>`;
+    let body = '';
+    if (view === 'cf') {
+      const hasOther = mon.some((x) => x.other); let cum = 0; const rows = mon.map((x) => { const f = x.noi - x.other; cum += f; return Object.assign({ flow: f, cum }, x); });
+      const bad = rows.filter((x) => x.flow < 0), noRent = p.use === 'rent' || p.use === 'str' ? rows.filter((x) => !x.rent) : [];
+      body = `<div class="card mt"><h4>${L('Money in and out by month', 'Entradas y salidas por mes')} · ${y}</h4><div class="lg"><span><i style="background:var(--an-inc)"></i>${L('Income', 'Ingresos')}</span><span><i style="background:var(--an-exp)"></i>${L('Operating expenses', 'Gastos operativos')}</span></div>
+        ${monthSvg(rows, c, [{ name: L('Income', 'Ingresos'), f: (x) => x.inc, color: () => 'var(--an-inc)' }, { name: L('Expenses', 'Gastos'), f: (x) => x.out, color: () => 'var(--an-exp)' }], L('Monthly income and expenses', 'Ingresos y gastos por mes'))}</div>
+        <div class="card mt"><h4>${L('Net cash flow by month', 'Flujo neto por mes')}</h4><p class="note">${L('Above zero the house paid for itself that month; below zero you put money in.', 'Sobre cero la casa se pagó sola ese mes; bajo cero tuviste que poner dinero.')}${hasOther ? ' ' + L('Includes capex and loan payments.', 'Incluye capex y pagos de crédito.') : ''}</p>
+        ${monthSvg(rows, c, [{ name: L('Net flow', 'Flujo neto'), f: (x) => x.flow, color: (v) => (v < 0 ? 'var(--an-exp)' : 'var(--an-inc)') }], L('Monthly net cash flow', 'Flujo neto por mes'))}
+        <div class="tbl-scroll mt"><table class="tbl an-tbl"><thead><tr><th></th>${rows.map((x) => `<th>${mName(x.m)}</th>`).join('')}</tr></thead><tbody><tr><td>${L('Net flow', 'Flujo neto')}</td>${rows.map((x) => `<td class="${sg(x.flow)}">${money(x.flow, c)}</td>`).join('')}</tr><tr><td>${L('Cumulative', 'Acumulado')}</td>${rows.map((x) => `<td class="${sg(x.cum)}">${money(x.cum, c)}</td>`).join('')}</tr></tbody></table></div>
+        <p class="re-read mt">${L(`${bad.length} of ${rows.length} months ended below zero.`, `${bad.length} de ${rows.length} meses terminaron bajo cero.`)}${noRent.length ? ' ' + L('Months with no rent recorded: ', 'Meses sin arriendo registrado: ') + noRent.map((x) => mName(x.m)).join(', ') + '.' : ''}</p></div>`;
+    } else if (view === 'cat') {
+      const max = cats.length ? cats[0].amt : 1;
+      body = `<div class="card mt"><h4>${L('Where the money goes', 'En qué se va el dinero')} · ${y}</h4>${cats.length ? `<p class="note">${L('Share of operating expenses. Open a category to see its largest payments.', 'Porcentaje del gasto operativo. Abre una categoría para ver sus pagos más grandes.')}</p>${cats.map((x) => `<details class="an-cat"><summary><span>${esc(lab(CATS.out, x.k))}</span><span class="an-track"><i style="width:${Math.max(1, x.amt / max * 100)}%"></i></span><b>${pct(x.amt / t.out)}</b><span class="an-amt">${money(x.amt, c, 2)}</span></summary><ul>${x.top.map((e) => `<li>${dt(e.d)} · ${esc(e.typ || e.note)} · <b>${money(e.amt, c, 2)}</b><small>${esc(e.typ ? e.note : '')}</small></li>`).join('')}</ul></details>`).join('')}` : `<p class="note">—</p>`}</div>`;
+    } else {
+      const cut = (ui.cut = ui.cut || {}), saved = cats.reduce((a, x) => a + x.amt * (cut[x.k] || 0) / 100, 0);
+      const big = D.exp.slice().sort((a, b) => b.amt - a.amt).slice(0, 5);
+      body = `<div class="card mt"><h4>${L('What if you lower a cost?', '¿Y si bajas un costo?')}</h4><p class="note">${L('Type a % reduction for each category to see the effect on the EBITDA of', 'Escribe un % de reducción por categoría para ver el efecto en el EBITDA de')} ${y}. ${L('The actions are ideas to check, not promised savings.', 'Las acciones son ideas para revisar, no ahorros prometidos.')}</p>
+        <div class="tbl-scroll"><table class="tbl an-lev"><thead><tr><th>${L('Category', 'Categoría')}</th><th>${L('Spent', 'Gastado')}</th><th>${L('Reduce %', 'Reducir %')}</th><th>${L('Saves', 'Ahorra')}</th><th>${L('Action to review', 'Acción a revisar')}</th></tr></thead><tbody>${cats.map((x) => `<tr><td>${esc(lab(CATS.out, x.k))}</td><td>${money(x.amt, c)}</td><td><input class="w-in" inputmode="decimal" data-cut="${x.k}" data-amt="${x.amt}" value="${cut[x.k] || ''}" placeholder="0" aria-label="${L('Reduction for', 'Reducción de')} ${esc(lab(CATS.out, x.k))}"/></td><td data-save="${x.k}">${money(x.amt * (cut[x.k] || 0) / 100, c)}</td><td class="an-tip">${esc(L(...(AN_TIPS[x.k] || AN_TIPS.oop)))}</td></tr>`).join('')}</tbody></table></div>
+        <p class="re-read mt" id="anSum" data-noi="${t.noi}" data-inc="${t.inc}">${levText(t.noi, t.inc, saved, c)}</p></div>
+        <div class="card mt"><h4>${L('Five largest payments', 'Los cinco pagos más grandes')}</h4><div class="tbl-scroll"><table class="tbl an-lev"><tbody>${big.map((e) => `<tr><td>${dt(e.d)}</td><td>${esc(e.typ || lab(CATS.out, e.cat))}</td><td class="an-tip">${esc(e.note)}</td><td><b>${money(e.amt, c, 2)}</b></td></tr>`).join('')}</tbody></table></div></div>`;
+    }
+    return head + body;
+  }
+  const levText = (noi, inc, saved, c) => L(`EBITDA today ${money(noi, c)} (${pct(inc ? noi / inc : null)}). With these reductions: ${money(noi + saved, c)} (${pct(inc ? (noi + saved) / inc : null)}), ${money(saved, c)} more a year.`, `EBITDA actual ${money(noi, c)} (${pct(inc ? noi / inc : null)}). Con estas reducciones: ${money(noi + saved, c)} (${pct(inc ? (noi + saved) / inc : null)}), ${money(saved, c)} más al año.`);
+  function wireAn(root) {
+    root.querySelectorAll('[data-anv]').forEach((b) => { b.onclick = () => { ui.anv = b.dataset.anv; render(true); }; });
+    const yr = root.querySelector('#anYr'); if (yr) yr.onchange = () => { ui.yr = yr.value; render(true); };
+    const inputs = [...root.querySelectorAll('[data-cut]')];
+    inputs.forEach((i) => { i.oninput = () => {
+      ui.cut[i.dataset.cut] = Math.min(100, Math.max(0, n(i.value) || 0)); let saved = 0;
+      const c = (items[ui.sel] || {}).cur;
+      inputs.forEach((x) => { const v = +x.dataset.amt * (ui.cut[x.dataset.cut] || 0) / 100; saved += v; root.querySelector(`[data-save="${x.dataset.cut}"]`).textContent = money(v, c); });
+      const s2 = root.querySelector('#anSum'); s2.textContent = levText(+s2.dataset.noi, +s2.dataset.inc, saved, c);
+    }; });
+  }
   function html() {
     const list = Object.entries(items).sort((a, b) => a[1].name.localeCompare(b[1].name));
     const st = state === 'loading' ? L('Loading your properties…', 'Cargando tus inmuebles…') : state === 'cloud' ? L('Saved in your private space', 'Guardado en tu espacio privado') : L('Saved in this browser only', 'Guardado solo en este navegador');
@@ -4186,7 +4272,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     else if (ui.form && ui.form.kind === 'val' && items[ui.sel]) form = valueForm(items[ui.sel]);
     if (!list.length && !form) return top + `<div class="card plan-locked mt"><h3>${L('Manage your real estate here', 'Gestiona aquí tus inmuebles')}</h3><p>${L('For each property: purchase, appraisals, loan, lease, rent received and expenses. The page computes NOI, cap rate, cash flow, cash-on-cash and equity, and warns you about leases ending, missing rent and high leverage.', 'Para cada inmueble: compra, avalúos, crédito, contrato, arriendos recibidos y gastos. La página calcula NOI, cap rate, flujo de caja, cash-on-cash y patrimonio, y te avisa de contratos por vencer, arriendos sin registrar y apalancamiento alto.')}</p></div>`;
     if (list.length && !items[ui.sel]) ui.sel = list[0][0];
-    return top + closingHTML() + `<div class="mt">${summaryHTML(list)}</div>${form ? `<div class="mt">${form}</div>` : ''}<div class="q-grid mt${ui.tab === 'mov' ? ' re-wide' : ''}">${listHTML(list)}${detailHTML(ui.sel)}</div>`;
+    return top + closingHTML() + `<div class="mt">${summaryHTML(list)}</div>${form ? `<div class="mt">${form}</div>` : ''}<div class="q-grid mt${ui.tab === 'mov' || ui.tab === 'an' ? ' re-wide' : ''}">${listHTML(list)}${detailHTML(ui.sel)}</div>`;
   }
 
   function previewPl() { const p = items[ui.sel]; if (!p) return; const keep = items[ui.sel]; const d = {}; Object.keys(ui.pldraft).forEach((k) => { if (k[0] !== '_') d[k] = ui.pldraft[k]; }); items[ui.sel] = Object.assign({}, keep, { pl: d, dep: ui.depdraft }); const y = window.scrollY; render(true); items[ui.sel] = keep; window.scrollTo(0, y); }
@@ -4221,7 +4307,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
       LINES.forEach((x) => { if (x.g === 'inc') push(x.l[1], S.L[x.k]); }); push('Ingreso bruto', S.gross); push('Vacancia', -S.L.vac); push('Ingresos netos', S.egi); LINES.filter((x) => x.g === 'cor').forEach((x) => push(x.l[1], -S.L[x.k])); push('Utilidad bruta', S.gp); LINES.filter((x) => x.g === 'opx').forEach((x) => push(x.l[1], -S.L[x.k])); push('NOI', S.noi); push('Depreciacion', -S.dep); push('EBIT', S.ebit); push('Intereses', -S.interest); push('Utilidad antes de impuestos', S.ebt); push('Impuesto de renta', -S.L.itax); push('Utilidad neta', S.net); push('Flujo de caja', S.cfAfterRes);
       VCC.store.saveFile('vcc50000-pl-' + p.name.replace(/[^\w-]+/g, '_') + '.csv', '\ufeff' + rows.map((r) => r.map(q).join(',')).join('\r\n'), 'text/csv').catch(() => {}); });
     all('[data-fcv]', root).forEach((b) => { b.onclick = () => { ui.fcView = b.dataset.fcv; render(true); }; });
-    all('[data-fc]', root).forEach((e) => { e.onchange = async () => { const v = n(e.value); if (v == null || v < -50 || v > 50) { e.value = items[ui.sel].fc[e.dataset.fc]; return; } const p = clone(items[ui.sel]); p.fc[e.dataset.fc] = v; await save(ui.sel, p); render(true); }; });
+    all('[data-fc]', root).forEach((e) => { e.onchange = async () => { const isRv = e.dataset.fc === 'rv', v = n(e.value); if (isRv ? v != null && (v < 0 || v > 1e12) : v == null || v < -50 || v > 50) { e.value = items[ui.sel].fc[e.dataset.fc] ?? ''; return; } const p = clone(items[ui.sel]); p.fc[e.dataset.fc] = v; await save(ui.sel, p); render(true); }; });
     on('#fcCsv', 'click', () => { const p = items[ui.sel], F = forecast(p), q = (v) => '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"', r2 = (v) => Math.round(v * 100) / 100, r4 = (v) => (v == null ? '' : Math.round(v * 10000) / 10000);
       const rows = [['line'].concat(F.map((f) => 'year_' + f.y))], push = (l, fn) => rows.push([l].concat(F.map(fn)));
       push('Ingresos netos', (f) => r2(f.S.egi)); push('Costo de ventas', (f) => r2(-f.S.cor)); push('Utilidad bruta', (f) => r2(f.S.gp)); push('Gastos operativos', (f) => r2(-f.S.opx)); push('NOI', (f) => r2(f.S.noi)); push('Depreciacion', (f) => r2(-f.S.dep)); push('EBIT', (f) => r2(f.S.ebit)); push('Intereses', (f) => r2(-f.S.interest)); push('Impuesto de renta', (f) => r2(-f.S.L.itax)); push('Utilidad neta', (f) => r2(f.S.net)); push('Flujo de caja', (f) => r2(f.S.cfAfterRes)); push('Margen bruto', (f) => r4(f.S.gm)); push('Margen NOI', (f) => r4(f.S.nm)); push('Margen operacional', (f) => r4(f.S.om)); push('Margen neto', (f) => r4(f.S.netm)); push('Valor de mercado', (f) => r2(f.val)); push('Saldo credito', (f) => r2(f.bal));
@@ -4231,6 +4317,8 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     const cmp = $('#reCmp', root); if (cmp) cmp.ontoggle = () => { ui.cmp = cmp.open; };
     all('[data-goto]', root).forEach((b) => { b.addEventListener('click', () => { ui.tab = b.dataset.goto; render(true); }); });
     wireXl(root);
+    wireAn(root);
+    all('[data-rv]', root).forEach((e) => { e.onchange = async () => { const id = e.dataset.rv, v = n(e.value); if (v != null && (v < 0 || v > 1e12)) { e.value = items[id].fc.rv ?? ''; return; } const p = clone(items[id]); p.fc.rv = v; ui.cmp = true; await save(id, p); render(true); }; });
     const cons = $('#reCons', root); if (cons) cons.ontoggle = () => { ui.cons = cons.open; };
     const mk = $('#mvForm select[name=k]', root); if (mk) mk.onchange = () => { const fd = read($('#mvForm', root)); ui.form = Object.assign(ui.form, fd, { k: mk.value, cat: '' }); render(true); };
     on('#reForm', 'submit', async (e) => {
