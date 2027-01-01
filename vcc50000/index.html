@@ -36,17 +36,17 @@
   --bg: #ffffff; --surface: #ffffff; --surface-2: #f3f5f7; --line: #d9dee4; --ink: #0c1117; --text: #26303b; --muted: #5d6977;
   --util: #eef0f2; --tint: #f2f4f6; --band: #eab32f; --gold: #c9952c; --gold-dark: #805b0d; --gold-wash: #fbf3e0; --link: #0f56b3; --green: #0a7348; --red: #b3261e; --ok-wash: #e4f3eb; --bad-wash: #fbe9e7;
   --bar: #0c1117; --bar-2: #171e27; --on-bar: #ffffff; --on-bar-2: #aab4c0; --btn: #0c1117; --on-btn: #ffffff; --navy: var(--ink);
-  --c-us: #2a78d6; --c-intl: #eb6834; --c-bond: #1baf7a; --c-re: #eda100; --c-alt: #e87ba4; --c-trade: #008300; --c-cash: #6250d6;
+  --c-us: #2a78d6; --c-intl: #eb6834; --c-bond: #1baf7a; --c-re: #eda100; --c-alt: #e87ba4; --c-trade: #008300; --c-cash: #6250d6; --c-fx: #0891b2; --c-cry: #8d5524; --c-opt: #a43fb5; --c-fut: #5b6b82; --c-com: #8a8f12; --c-reit: #b8577a; --c-tok: #2f8f6b;
   --gA: #0a7348; --gB: #3f7a26; --gC: #8f6208; --gD: #b04a14; --gE: #b3261e; --shadow: 0 8px 28px rgba(12,17,23,.14);
   --head: "Helvetica Neue", "Segoe UI", Arial, sans-serif; --body: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
   --gut-l: max(16px, env(safe-area-inset-left, 0px)); --gut-r: max(16px, env(safe-area-inset-right, 0px));
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #0f1319; --surface: #14181f; --surface-2: #1c222b; --line: #2e3742; --ink: #f2f5f8; --text: #d4dbe3; --muted: #98a4b2; --util: #0a0d12; --tint: #141a21; --band: #d9a93f; --gold: #d9a93f; --gold-dark: #e6bd62; --gold-wash: #2b2413; --link: #7db3f5; --green: #4fc48b; --red: #f08a80; --ok-wash: #12301f; --bad-wash: #381a18;
-  --bar: #080b0f; --bar-2: #10151c; --btn: #f2f5f8; --on-btn: #0c1117; --c-us: #3987e5; --c-intl: #d95926; --c-bond: #199e70; --c-re: #c98500; --c-alt: #d55181; --c-trade: #0ca30c; --c-cash: #9085e9; --shadow: 0 8px 28px rgba(0,0,0,.5); color-scheme: dark } }
+  --bar: #080b0f; --bar-2: #10151c; --btn: #f2f5f8; --on-btn: #0c1117; --c-us: #3987e5; --c-intl: #d95926; --c-bond: #199e70; --c-re: #c98500; --c-alt: #d55181; --c-trade: #0ca30c; --c-cash: #9085e9; --c-fx: #22b8d6; --c-cry: #c0844a; --c-opt: #c774d8; --c-fut: #93a4bc; --c-com: #b5ba3a; --c-reit: #e08aa8; --c-tok: #5fc79c; --shadow: 0 8px 28px rgba(0,0,0,.5); color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #0f1319; --surface: #14181f; --surface-2: #1c222b; --line: #2e3742; --ink: #f2f5f8; --text: #d4dbe3; --muted: #98a4b2; --util: #0a0d12; --tint: #141a21; --band: #d9a93f; --gold: #d9a93f; --gold-dark: #e6bd62; --gold-wash: #2b2413; --link: #7db3f5; --green: #4fc48b; --red: #f08a80; --ok-wash: #12301f; --bad-wash: #381a18;
-  --bar: #080b0f; --bar-2: #10151c; --btn: #f2f5f8; --on-btn: #0c1117; --c-us: #3987e5; --c-intl: #d95926; --c-bond: #199e70; --c-re: #c98500; --c-alt: #d55181; --c-trade: #0ca30c; --c-cash: #9085e9; --shadow: 0 8px 28px rgba(0,0,0,.5); color-scheme: dark }
+  --bar: #080b0f; --bar-2: #10151c; --btn: #f2f5f8; --on-btn: #0c1117; --c-us: #3987e5; --c-intl: #d95926; --c-bond: #199e70; --c-re: #c98500; --c-alt: #d55181; --c-trade: #0ca30c; --c-cash: #9085e9; --c-fx: #22b8d6; --c-cry: #c0844a; --c-opt: #c774d8; --c-fut: #93a4bc; --c-com: #b5ba3a; --c-reit: #e08aa8; --c-tok: #5fc79c; --shadow: 0 8px 28px rgba(0,0,0,.5); color-scheme: dark }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 [hidden] { display: none !important; }
 body { background: var(--bg); color: var(--text); font: 15px/1.55 var(--body); font-variant-numeric: tabular-nums; }
@@ -102,7 +102,7 @@ footer { background: var(--bar); color: var(--on-bar-2); font-size: 13.5px; padd
 .tabs, .svc-tabs { display: flex; gap: 0 22px; border-bottom: 1px solid var(--line); align-items: center; flex-wrap: wrap; } .svc-tabs { margin-bottom: 18px; } [role="tab"] { border: 0; background: none; padding: 11px 0; font-weight: 600; font-size: 14px; cursor: pointer; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -1px; } [role="tab"][aria-selected="true"] { color: var(--ink); border-bottom-color: var(--gold); font-weight: 700; } .tabs .btn { margin-left: auto; } .panel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .tbl-scroll { overflow-x: auto; } .tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; } .tbl td, .tbl th { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; } .tbl td:first-child, .tbl th:first-child { text-align: left; padding-left: 0; } .tbl thead th { font-size: 12px; color: var(--muted); font-weight: 600; background: var(--surface); white-space: nowrap; } .tbl tbody tr:hover td { background: var(--surface-2); } .tbl small { display: block; color: var(--muted); font-size: 12px; font-weight: 400; } .tbl .sub td { font-weight: 700; color: var(--ink); } .tbl .tot td { font-weight: 800; color: var(--ink); border-top: 2px solid var(--ink); } .tbl .chosen td { background: var(--gold-wash); } .tbl .na { opacity: .5; } .neg, .row-bad td, .w-bad { color: var(--red) !important; } .pos, .w-ok { color: var(--green); } .tbl-routes td:first-child { width: 52%; } .npv { white-space: nowrap; } .npvbar { display: inline-block; width: 60px; height: 6px; margin-right: 8px; position: relative; background: var(--surface-2); } .npvbar i { position: absolute; left: 50%; height: 100%; background: var(--green); } .npvbar i.neg { left: auto; right: 50%; background: var(--red); } .lvl { display: inline-block; width: 8px; height: 8px; margin-right: 8px; } .lvl-high { background: var(--red); } .lvl-med { background: var(--gC); } .lvl-low { background: var(--green); } .three, .moves { padding-left: 18px; display: grid; gap: 8px; }
 .tbl.ex-table td,.tbl.ex-table th{padding-left:6px;padding-right:6px}.tbl.ex-table{min-width:1080px;font-size:13px}.tbl.ex-table td:first-child{min-width:180px;max-width:220px}.tbl.ex-table th{white-space:normal;vertical-align:bottom}
-.sim-prof{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;font-size:13.5px;font-weight:600}.sim-prof small{color:var(--muted)}
+.sim-risk{font-size:13.5px;font-weight:600;margin:10px 0 0}.sim-risk:empty{display:none}.sim-prof{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;font-size:13.5px;font-weight:600}.sim-prof small{color:var(--muted)}
 .ex-table input{width:64px;text-align:right;padding:6px 8px}.ex-table tfoot td{font-weight:700;color:var(--ink);border-top:2px solid var(--ink)}.sim-panel details[hidden]{display:none}
 .sim-panel{margin-bottom:18px}.sim-panel h4{margin:0 0 12px}.sim-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.sim-years{display:grid;gap:4px;margin:14px 0;font-size:13.5px;font-weight:600}.sim-years input{width:100%;padding:0;border:0;accent-color:var(--gold)}
 .sim-segs{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px}.sim-panel details summary{cursor:pointer;font-weight:700;font-size:13.5px;padding:6px 0}.sim-tbl input{width:84px}.sim-h{margin:24px 0 8px}#exOut .pc{max-width:960px}
@@ -2414,16 +2414,17 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
 // projections by investment type plus the aggregate.
 (function () {
   const VCC = (window.VCC = window.VCC || {});
-  const TYPES = ['us', 'intl', 'bond', 're', 'alt', 'trade', 'cash'];
+  const TYPES = ['us', 'intl', 'bond', 're', 'alt', 'trade', 'cash', 'fx', 'cry', 'opt', 'fut', 'com', 'reit', 'tok'];
   const HORIZONS = [1, 3, 5, 10];
   const MAXY = 10;
 
   // Generic long-term assumptions (estimates, editable): compound return and volatility, % a year.
   const ASSUME = {
     us: { ret: 7, vol: 16 }, intl: { ret: 7.5, vol: 18 }, bond: { ret: 4.5, vol: 6 }, re: { ret: 6.5, vol: 12 },
-    alt: { ret: 7, vol: 14 }, trade: { ret: 4, vol: 20 }, cash: { ret: 4, vol: 1 }
+    alt: { ret: 7, vol: 14 }, trade: { ret: 4, vol: 20 }, cash: { ret: 4, vol: 1 },
+    fx: { ret: 3, vol: 10 }, cry: { ret: 10, vol: 70 }, opt: { ret: 5, vol: 40 }, fut: { ret: 4, vol: 30 }, com: { ret: 4.5, vol: 17 }, reit: { ret: 6.5, vol: 19 }, tok: { ret: 7, vol: 22 }
   };
-  const C = { us: [1, .85, .1, .5, .5, .3, 0], intl: [.85, 1, .1, .45, .5, .3, 0], bond: [.1, .1, 1, .2, .1, 0, .1], re: [.5, .45, .2, 1, .4, .1, 0], alt: [.5, .5, .1, .4, 1, .2, 0], trade: [.3, .3, 0, .1, .2, 1, 0], cash: [0, 0, .1, 0, 0, 0, 1] };
+  const C = { us: [1, .85, .1, .5, .5, .3, 0, .1, .4, .6, .3, .3, .7, .9], intl: [.85, 1, .1, .45, .5, .3, 0, .3, .4, .5, .3, .4, .6, .8], bond: [.1, .1, 1, .2, .1, 0, .1, .1, 0, 0, 0, 0, .3, .1], re: [.5, .45, .2, 1, .4, .1, 0, 0, .2, .2, .1, .2, .55, .4], alt: [.5, .5, .1, .4, 1, .2, 0, .1, .4, .3, .4, .5, .35, .5], trade: [.3, .3, 0, .1, .2, 1, 0, .3, .3, .5, .4, .2, .4, .55], cash: [0, 0, .1, 0, 0, 0, 1, .1, 0, 0, 0, 0, 0, 0], fx: [.1, .3, .1, 0, .1, .3, .1, 1, .1, .1, .3, .3, .1, .1], cry: [.4, .4, 0, .2, .4, .3, 0, .1, 1, .3, .2, .2, .25, .5], opt: [.6, .5, 0, .2, .3, .5, 0, .1, .3, 1, .3, .2, .4, .65], fut: [.3, .3, 0, .1, .4, .4, 0, .3, .2, .3, 1, .5, .3, .45], com: [.3, .4, 0, .2, .5, .2, 0, .3, .2, .2, .5, 1, .25, .3], reit: [.7, .6, .3, .55, .35, .4, 0, .1, .25, .4, .3, .25, 1, .6], tok: [.9, .8, .1, .4, .5, .55, 0, .1, .5, .65, .45, .3, .6, 1] };
 
   // ---------- 1. Profile ----------
   const QUESTIONS = {
@@ -2460,6 +2461,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     { us: 47, intl: 13, bond: 16, re: 16, alt: 5, trade: 0, cash: 3 },
     { us: 55, intl: 18, bond: 5, re: 14, alt: 6, trade: 0, cash: 2 }
   ];
+  MODELS.forEach((m) => TYPES.forEach((k) => { if (!m[k]) m[k] = 0; }));
   function model(level, base, a) {
     const w = Object.assign({}, MODELS[level]);
     const shift = (from, to, x) => { const m = Math.min(x, w[from]); w[from] -= m; w[to] += m; };
@@ -2482,7 +2484,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     let v2 = 0;
     TYPES.forEach((k, i) => TYPES.forEach((m, j) => { v2 += x[i] * x[j] * A[k].vol * A[m].vol / 1e4 * C[k][j]; }));
     const illiquid = (w.re + w.alt) / tot;
-    return { ret, vol: Math.sqrt(v2), bad: ret - 1.65 * Math.sqrt(v2), illiquid };
+    return { ret, vol: Math.sqrt(v2), bad: Math.max(-1, ret - 1.65 * Math.sqrt(v2)), illiquid };
   }
 
   // ---------- 3. Projection ----------
@@ -2620,9 +2622,11 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
   const COLOR = {}; E.TYPES.forEach((k) => { COLOR[k] = `var(--c-${k})`; });
   const NAME = {
     us: ['US stocks & ETFs', 'Acciones y ETFs de EE. UU.'], intl: ['International stocks', 'Acciones internacionales'], bond: ['Fixed income', 'Renta fija'],
-    re: ['Real estate', 'Bienes raíces'], alt: ['Alternative assets', 'Activos alternativos'], trade: ['Trading strategies', 'Estrategias de trading'], cash: ['Cash', 'Efectivo']
+    re: ['Real estate', 'Bienes raíces'], alt: ['Alternative assets', 'Activos alternativos'], trade: ['Trading strategies', 'Estrategias de trading'], cash: ['Cash', 'Efectivo'],
+    fx: ['Forex', 'Forex (divisas)'], cry: ['Cryptocurrencies', 'Criptomonedas'], opt: ['Options', 'Opciones'], fut: ['Futures', 'Futuros'], com: ['Commodities & gold', 'Materias primas y oro'], reit: ['REITs (listed)', 'REIT (inmuebles en bolsa)'], tok: ['Tokenized stocks', 'Acciones tokenizadas']
   };
   const nm = (k) => L(NAME[k][0], NAME[k][1]);
+  const risky = (w) => { const k = ['fx', 'cry', 'opt', 'fut', 'tok'].filter((x) => w && w[x] > 0); return k.length ? L(`High risk: ${k.map(nm).join(', ')} can swing sharply; with leverage you can lose more than you invest. Their return and volatility here are illustrative.`, `Riesgo alto: ${k.map(nm).join(', ')} puede variar con fuerza; con apalancamiento puedes perder más de lo que inviertes. Su retorno y volatilidad aquí son ilustrativos.`) : ''; };
   const LEVEL = [
     ['Preservation', 'Preservación', 'Protecting capital comes first; small ups and downs.', 'Proteger el capital es primero; pocas variaciones.'],
     ['Conservative', 'Conservador', 'Income and stability, with a small growth portion.', 'Ingreso y estabilidad, con una parte pequeña de crecimiento.'],
@@ -2645,7 +2649,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
   const loadS = () => { S = clone(DEF); try {
     const v = JSON.parse(VCC.store.get(KEY) || 'null');
     if (v) Object.keys(DEF).forEach((k) => { if (v[k] !== undefined) S[k] = v[k]; });
-    E.TYPES.forEach((k) => { if (!S.assume[k]) S.assume[k] = clone(E.ASSUME[k]); });
+    E.TYPES.forEach((k) => { if (!S.assume[k]) S.assume[k] = clone(E.ASSUME[k]); if (S.w && !S.w[k]) S.w[k] = 0; });
   } catch (e) { S = clone(DEF); } };
   loadS(); VCC.store.onHydrate(loadS);
   const save = () => { try { VCC.store.set(KEY, JSON.stringify(S)); } catch (e) {} };
@@ -2774,7 +2778,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     const out = document.getElementById('buildOut'), x = E.stats(S.w, S.assume), ok = Math.abs(tot - 100) < 0.05;
     if (!x) { out.innerHTML = `<div class="svc-verdict bad">${L('Select at least one investment type.', 'Selecciona al menos un tipo de inversión.')}</div>`; return; }
     const ref = E.stats(E.model(p.level, base(), S.answers), S.assume), over = x.vol > ref.vol + 0.01;
-    out.innerHTML = (ok ? '' : `<div class="svc-verdict bad">${L(`Weights add up to ${f.num(tot, 1)}%. They must total 100% to project.`, `Los pesos suman ${f.num(tot, 1)}%. Deben sumar 100% para proyectar.`)}</div>`) +
+    out.innerHTML = (risky(S.w) ? `<div class="svc-verdict bad">${risky(S.w)}</div>` : '') + (ok ? '' : `<div class="svc-verdict bad">${L(`Weights add up to ${f.num(tot, 1)}%. They must total 100% to project.`, `Los pesos suman ${f.num(tot, 1)}%. Deben sumar 100% para proyectar.`)}</div>`) +
       (ok && over ? `<div class="svc-verdict bad">${L('This portfolio is riskier than your profile.', 'Este portafolio es más riesgoso que tu perfil.')}</div>` : '') +
       (ok && S.w.re > 0 && S.answers.horizon === 0 ? `<div class="svc-verdict bad">${L('Real estate is hard to sell within your horizon of under 3 years.', 'Los bienes raíces son difíciles de vender en tu plazo de menos de 3 años.')}</div>` : '') +
       `<div class="kpis kpis4"><div class="kpi"><span>${L('Return / yr before costs', 'Retorno / año antes de costos')}</span><strong>${f.pct(x.ret)}</strong></div><div class="kpi"><span>${L('Volatility', 'Volatilidad')}</span><strong>${f.pct(x.vol)}</strong></div><div class="kpi"><span>${L('Bad year (1 in 20)', 'Año malo (1 en 20)')}</span><strong>${f.pct(x.bad)}</strong></div><div class="kpi"><span>${L('Hard to sell', 'Difícil de vender')}</span><strong>${f.pct(x.illiquid, 0)}</strong></div></div>
@@ -2885,7 +2889,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
   function afterProfile() { renderResult(); renderBuild(); renderProjection(); stepper(); side(); }
   function renderAll() { renderQuestions(); afterProfile(); }
   function reset() { S = clone(DEF); save(); renderAll(); }
-  VCC.plan = { color: (k) => COLOR[k], name: nm, estTag: () => tag('est'), renderAll, afterProfile, renderProjection, refreshProperty() { if (S.reSource === 'property' && prof().done && S.w) { buildOut(); schedule(); } }, reset, apply(v) { ['amount', 'monthly', 'fee', 'infl', 'real'].forEach((k) => { if (v[k] !== S[k]) S.touched[k] = true; S[k] = v[k]; }); E.TYPES.forEach((k) => { S.assume[k] = { ret: v.ret[k], vol: v.vol[k] }; }); sync(); S.w = clone(v.w); S.scenario = 'custom'; save(); renderAll(); }, ready: () => prof().done, level: () => (prof().done ? prof().level : null), get state() { return S; } };
+  VCC.plan = { color: (k) => COLOR[k], name: nm, estTag: () => tag('est'), renderAll, afterProfile, renderProjection, refreshProperty() { if (S.reSource === 'property' && prof().done && S.w) { buildOut(); schedule(); } }, reset, apply(v) { ['amount', 'monthly', 'fee', 'infl', 'real'].forEach((k) => { if (v[k] !== S[k]) S.touched[k] = true; S[k] = v[k]; }); E.TYPES.forEach((k) => { S.assume[k] = { ret: v.ret[k], vol: v.vol[k] }; }); sync(); S.w = clone(v.w); S.scenario = 'custom'; save(); renderAll(); }, ready: () => prof().done, level: () => (prof().done ? prof().level : null), risky, get state() { return S; } };
 })();
 
 ;
@@ -2895,15 +2899,22 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
   const VCC = (window.VCC = window.VCC || {});
   const E = VCC.planner, B = 10000;
   const es = () => VCC.i18n.lang === 'es', L = (a, b) => (es() ? b : a), F = () => VCC.fmt;
-  const S = { tab: 'table', sort: 'ratio', dir: -1, pick: E.TYPES.slice(), open: false, msg: '' };
+  const S = { tab: 'table', sort: 'ratio', dir: -1, pick: ['us', 'intl', 'bond', 're', 'cash'], open: false, msg: '' };
   const INFO = {
     us: ['Broad US companies through shares or funds. Main source of long-term growth.', 'Empresas amplias de EE. UU. por acciones o fondos. Principal fuente de crecimiento de largo plazo.', 'High', 'Alta'],
     intl: ['Companies outside the US. Adds diversification and currency risk.', 'Empresas fuera de EE. UU. Aporta diversificación y riesgo cambiario.', 'High', 'Alta'],
     bond: ['Government and corporate debt. Income and stability, sensitive to interest rates.', 'Deuda pública y corporativa. Ingreso y estabilidad, sensible a las tasas.', 'High', 'Alta'],
     re: ['Property for rent and appreciation. Can use your analyzed Florida property.', 'Propiedades para renta y valorización. Puede usar tu propiedad analizada en Florida.', 'Low', 'Baja'],
-    alt: ['Private equity, commodities and other assets outside public markets.', 'Capital privado, materias primas y otros activos fuera de mercados públicos.', 'Low', 'Baja'],
+    alt: ['Private equity, private credit and other assets outside public markets.', 'Capital privado, deuda privada y otros activos fuera de mercados públicos.', 'Low', 'Baja'],
     trade: ['Short-term positions with written entry, exit and size rules.', 'Posiciones de corto plazo con reglas escritas de entrada, salida y tamaño.', 'High', 'Alta'],
-    cash: ['Deposits and very short-term instruments for needs and opportunities.', 'Depósitos e instrumentos de muy corto plazo para necesidades y oportunidades.', 'Immediate', 'Inmediata']
+    cash: ['Deposits and very short-term instruments for needs and opportunities.', 'Depósitos e instrumentos de muy corto plazo para necesidades y oportunidades.', 'Immediate', 'Inmediata'],
+    fx: ['Currency pairs, often traded with leverage. Moves on rates and policy.', 'Pares de divisas, a menudo con apalancamiento. Se mueven por tasas y política.', 'High', 'Alta'],
+    cry: ['Bitcoin, Ether and other digital assets. Very large swings.', 'Bitcoin, Ether y otros activos digitales. Variaciones muy grandes.', 'High', 'Alta'],
+    opt: ['Calls and puts. Can expire worthless; some strategies lose more than invested.', 'Calls y puts. Pueden vencer en cero; algunas estrategias pierden más de lo invertido.', 'High', 'Alta'],
+    fut: ['Leveraged contracts on indices, rates or commodities. Losses can exceed the margin.', 'Contratos apalancados sobre índices, tasas o materias primas. Las pérdidas pueden superar el margen.', 'High', 'Alta'],
+    com: ['Gold, energy and farm goods, usually through funds.', 'Oro, energía y productos agrícolas, normalmente por medio de fondos.', 'High', 'Alta'],
+    reit: ['Shares of companies that own income property. Traded daily, sensitive to interest rates.', 'Acciones de empresas que poseen inmuebles de renta. Se negocian a diario y son sensibles a las tasas.', 'Medium-high', 'Media-alta'],
+    tok: ['Stocks recorded as blockchain tokens. Depending on the issuer, a token may give no vote, dividend or direct ownership. Check before buying.', 'Acciones registradas como tokens en blockchain. Según el emisor, el token puede no dar voto, dividendo ni propiedad directa. Verifícalo antes de comprar.', 'High', 'Alta']
   };
   const Z = 1.2816;
   // Simulator: starts from the saved portfolio and does not change it until the user saves.
@@ -2913,7 +2924,8 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     E.TYPES.forEach((k) => { w[k] = (P.w || E.MODELS[2])[k] || 0; ret[k] = P.assume[k].ret; vol[k] = P.assume[k].vol; });
     return { amount: P.amount, monthly: P.monthly, fee: P.fee, infl: P.infl, real: !!P.real, reinvest: true, years: 10, w, ret, vol };
   }
-  function stored() { try { const v = JSON.parse(VCC.store.get(KEY) || 'null'); return v && v.w && v.ret && v.vol ? Object.assign(fromPlan(), v) : null; } catch (e) { return null; } }
+  function stored() { try { const v = JSON.parse(VCC.store.get(KEY) || 'null'); if (!v || !v.w || !v.ret || !v.vol) return null;
+    const d = fromPlan(); return Object.assign({}, d, v, { w: Object.assign({}, d.w, Object.fromEntries(E.TYPES.map((k) => [k, v.w[k] || 0]))), ret: Object.assign({}, d.ret, v.ret), vol: Object.assign({}, d.vol, v.vol) }); } catch (e) { return null; } }
   const sim = () => stored() || fromPlan();
   const keepSim = (v) => { try { VCC.store.set(KEY, v ? JSON.stringify(v) : 'null'); } catch (e) {} };
   const sumW = (p) => E.TYPES.reduce((s, k) => s + p.w[k], 0);
@@ -2932,7 +2944,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
 
   function row(p, k) {
     const r = p.ret[k] / 100, v = p.vol[k] / 100, part = p.w[k] / 100, g = (t) => worth(p, k, part, t, p.reinvest);
-    return { k, w: p.w[k], ret: r, vol: v, ratio: v > 0 ? r / v : 0, bad: r - 1.65 * v, real: (1 + r) / (1 + p.infl / 100) - 1,
+    return { k, w: p.w[k], ret: r, vol: v, ratio: v > 0 ? r / v : 0, bad: Math.max(-1, r - 1.65 * v), real: (1 + r) / (1 + p.infl / 100) - 1,
       cap: p.amount * part, y1: g(1), y3: g(3), y5: g(5), y10: g(10), p: 1 - ncdf(v > 0 ? Math.log(1 + r) / v : 9) };
   }
   function rows() { const p = sim(); return E.TYPES.map((k) => row(p, k)); }
@@ -2963,6 +2975,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     return `<div class="sim-prof"><span>${L('Start from a profile:', 'Partir de un perfil:')}</span>${LV.map((x, i) => `<button type="button" class="btn btn-sm ${E.TYPES.every((k) => p.w[k] === E.MODELS[i][k]) ? '' : 'btn-outline'}" data-model="${i}">${L(x[0], x[1])}${lv === i ? ' ★' : ''}</button>`).join('')}${lv == null ? '' : `<small>★ ${L('your profile', 'tu perfil')}</small>`}</div>
     <div class="tbl-scroll"><table class="tbl ex-table"><thead><tr>${th('k', L('Investment type', 'Tipo de inversión'))}${COLS.map(([k, a, b]) => th(k, L(a, b))).join('')}</tr></thead><tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div>
     <div class="svc-row mt"><button type="button" class="btn btn-outline btn-sm" id="simNorm">${L('Adjust to 100%', 'Ajustar a 100%')}</button><span id="simGap" class="note" role="status">${gap(p)}</span></div>
+    <p class="neg sim-risk" role="status">${VCC.plan.risky(p.w)}</p>
     <p class="note">${VCC.plan.estTag()} ${L('Edit weights and returns in the table. Each type starts with its share of your capital and of the monthly contribution; 1 to 10 years is its value after costs, before taxes. Estimates, not forecasts.', 'Edita pesos y retornos en la tabla. Cada activo parte de su porción de tu capital y del aporte mensual; 1 a 10 años es su valor después de costos y antes de impuestos. Son estimaciones, no pronósticos.')}</p>`;
   }
   function gap(p) {
@@ -2977,6 +2990,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     const put = (id, r) => out.querySelectorAll(`[data-row="${id}"] [data-c]`).forEach((td) => { const k = td.dataset.c, col = COLS.find((c) => c[0] === k); td.textContent = col[3](r[k]); if (k === 'bad' || k === 'real') td.className = r[k] < 0 ? 'neg' : 'pos'; });
     rs.forEach((r) => put(r.k, r)); put('tot', totalRow(p, rs));
     out.querySelector('#simGap').textContent = gap(p);
+    out.querySelector('.sim-risk').textContent = VCC.plan.risky(p.w);
   }
   function normalize(v) {
     const t = sumW(v); if (!t) return v;
@@ -3556,9 +3570,15 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
   const numx = (s) => { if (s == null) return null; let x = String(s).trim(); if (!x || /^(--|n\/a|na)$/i.test(x)) return null; const neg = /^\(.*\)$/.test(x) || /^-/.test(x.replace(/[$€\s]/g, '')); x = x.replace(/[()$€,%\s+]/g, '').replace(/^-/, ''); const v = Number(x); return x !== '' && isFinite(v) ? (neg ? -v : v) : null; };
   function guessCls(s, n, opt) {
     const u = (s + ' ' + n).toUpperCase(), nu = n.toUpperCase();
-    if (opt || /\b(ULTRA|2X|3X|LEVERAGED|INVERSE)\b/.test(nu)) return 'trade';
+    if (opt) return 'opt';
+    if (/\bTOKENI[SZ]ED\b|XSTOCK/.test(nu)) return 'tok';
+    if (/\bREITS?\b|REALTY INCOME|\bVNQ\b/.test(u)) return 'reit';
+    if (/\b(ULTRA|2X|3X|LEVERAGED|INVERSE)\b/.test(nu)) return 'trade';
+    if (/\bFUTURES?\b/.test(nu)) return 'fut';
+    if (/\bFOREX\b|\b(EUR|GBP|USD|JPY)\/(USD|JPY|COP|CHF|GBP)\b/.test(u)) return 'fx';
     if (/MONEY MARKET|\bCASH\b|SPAXX|FDRXX|FZFXX|^EUR\b|^USD\b/.test(u) || /^(EURO|US DOLLAR|DOLLAR)$/.test(nu)) return 'cash';
-    if (/ETHEREUM|BITCOIN|\bXRP\b|HBAR|SOLANA|CRYPTO|\bGOLD\b|SILVER|COMMODIT|PRECIOUS/.test(u)) return 'alt';
+    if (/ETHEREUM|BITCOIN|\bXRP\b|HBAR|SOLANA|CRYPTO/.test(u)) return 'cry';
+    if (/\bGOLD\b|SILVER|COMMODIT|PRECIOUS/.test(u)) return 'com';
     if (/\bBOND|TREASURY|T-BILL|AGGREGATE|FIXED INC|\bMUNI/.test(u)) return 'bond';
     if (/\bREIT\b|REAL ESTATE|REALTY/.test(u)) return 're';
     const isin = u.match(/ISIN #?([A-Z]{2})/);
