@@ -101,6 +101,13 @@ footer { background: var(--bar); color: var(--on-bar-2); font-size: 13.5px; padd
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); border: 1px solid var(--line); background: var(--line); gap: 1px; } .kpis4 { margin-bottom: 18px; } .kpi { background: var(--surface); padding: 13px 14px; position: relative; min-width: 0; } .kpi span { display: block; font-size: 12px; color: var(--muted); padding-right: 16px; } .kpi strong { display: block; font: 700 21px var(--head); color: var(--ink); margin-top: 3px; } .kpi small { display: block; font-size: 12px; color: var(--muted); line-height: 1.4; } .kpi i { position: absolute; top: 12px; right: 12px; font-style: normal; font-weight: 800; } .kpi.ok i { color: var(--green); } .kpi.bad i { color: var(--red); }
 .tabs, .svc-tabs { display: flex; gap: 0 22px; border-bottom: 1px solid var(--line); align-items: center; flex-wrap: wrap; } .svc-tabs { margin-bottom: 18px; } [role="tab"] { border: 0; background: none; padding: 11px 0; font-weight: 600; font-size: 14px; cursor: pointer; color: var(--muted); border-bottom: 3px solid transparent; margin-bottom: -1px; } [role="tab"][aria-selected="true"] { color: var(--ink); border-bottom-color: var(--gold); font-weight: 700; } .tabs .btn { margin-left: auto; } .panel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .tbl-scroll { overflow-x: auto; } .tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; } .tbl td, .tbl th { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; } .tbl td:first-child, .tbl th:first-child { text-align: left; padding-left: 0; } .tbl thead th { font-size: 12px; color: var(--muted); font-weight: 600; background: var(--surface); white-space: nowrap; } .tbl tbody tr:hover td { background: var(--surface-2); } .tbl small { display: block; color: var(--muted); font-size: 12px; font-weight: 400; } .tbl .sub td { font-weight: 700; color: var(--ink); } .tbl .tot td { font-weight: 800; color: var(--ink); border-top: 2px solid var(--ink); } .tbl .chosen td { background: var(--gold-wash); } .tbl .na { opacity: .5; } .neg, .row-bad td, .w-bad { color: var(--red) !important; } .pos, .w-ok { color: var(--green); } .tbl-routes td:first-child { width: 52%; } .npv { white-space: nowrap; } .npvbar { display: inline-block; width: 60px; height: 6px; margin-right: 8px; position: relative; background: var(--surface-2); } .npvbar i { position: absolute; left: 50%; height: 100%; background: var(--green); } .npvbar i.neg { left: auto; right: 50%; background: var(--red); } .lvl { display: inline-block; width: 8px; height: 8px; margin-right: 8px; } .lvl-high { background: var(--red); } .lvl-med { background: var(--gC); } .lvl-low { background: var(--green); } .three, .moves { padding-left: 18px; display: grid; gap: 8px; }
+.tbl.ex-table td,.tbl.ex-table th{padding-left:6px;padding-right:6px}.tbl.ex-table{min-width:1080px;font-size:13px}.tbl.ex-table td:first-child{min-width:180px;max-width:220px}.tbl.ex-table th{white-space:normal;vertical-align:bottom}
+.sim-prof{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;font-size:13.5px;font-weight:600}.sim-prof small{color:var(--muted)}
+.ex-table input{width:64px;text-align:right;padding:6px 8px}.ex-table tfoot td{font-weight:700;color:var(--ink);border-top:2px solid var(--ink)}.sim-panel details[hidden]{display:none}
+.sim-panel{margin-bottom:18px}.sim-panel h4{margin:0 0 12px}.sim-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.sim-years{display:grid;gap:4px;margin:14px 0;font-size:13.5px;font-weight:600}.sim-years input{width:100%;padding:0;border:0;accent-color:var(--gold)}
+.sim-segs{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px}.sim-panel details summary{cursor:pointer;font-weight:700;font-size:13.5px;padding:6px 0}.sim-tbl input{width:84px}.sim-h{margin:24px 0 8px}#exOut .pc{max-width:960px}
+.sim-bars{display:grid;gap:8px;font-size:13px}.sim-bars>div{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) 110px;gap:10px;align-items:center}.sim-bars>div>i{display:block;height:14px;background:var(--surface-2)}.sim-bars b{display:block;height:100%;border-radius:0 4px 4px 0}.sim-bars strong{text-align:right}
+@media (max-width:700px){.sim-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sim-bars>div{grid-template-columns:minmax(0,1fr) auto}.sim-bars>div>i{grid-column:1/-1;order:3}.sim-tbl input{width:64px}}
 .ex-table { min-width: 1120px; } .ex-table td:first-child { min-width: 250px; max-width: 300px; font-weight: 700; color: var(--ink); } .ex-table th button { border: 0; background: none; font: inherit; color: inherit; cursor: pointer; } .ex-table th[aria-sort]:not([aria-sort="none"]) { color: var(--ink); } .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; } .chips label { border: 1px solid var(--line); padding: 6px 10px; font-size: 13px; cursor: pointer; display: flex; gap: 6px; align-items: center; } .chips .on { border-color: var(--ink); } .corr { min-width: 760px; } .corr td { text-align: center; } .corr th { font-weight: 600; font-size: 12px; } .corr thead th { white-space: normal; text-align: center; } .corr td span { display: block; padding: 6px; background: color-mix(in srgb, var(--c-us) calc(var(--v) * 55%), var(--surface)); color: var(--ink); } .corr .self { background: var(--surface-2); color: var(--muted); }
 .route-card, .plan-profile { background: var(--bar); color: #e8edf3; padding: 22px; } .route-card { display: grid; grid-template-columns: 1.1fr 1fr; gap: 20px; } .route-card h3, .plan-profile h3 { color: #fff; font-size: 25px; margin: 4px 0; } .route-card .eyebrow-sm, .plan-profile .eyebrow-sm { color: #e6bd62; } .src, .pp-why { color: #aab4c0; font-size: 13px; } .route-vs { display: grid; gap: 8px; font-size: 13.5px; } .route-vs div { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px solid #333d49; padding-bottom: 8px; } .agree { color: #7ed3a8; } .disagree { color: #f0c46a; } .tree { list-style: none; } .tree li { display: flex; justify-content: space-between; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 13.5px; } .tree .leaf { font-weight: 800; color: var(--ink); } .tree b.yes { color: var(--green); } .tree b.no { color: var(--red); }
 .alloc-row { display: grid; grid-template-columns: 1fr 1.4fr 92px; gap: 10px; align-items: center; font-size: 13.5px; margin-bottom: 9px; } .alloc { position: relative; height: 10px; background: var(--surface-2); } .alloc .now { position: absolute; inset: 0 auto 0 0; background: var(--c-us); } .alloc .tgt { position: absolute; top: -4px; bottom: -4px; width: 3px; background: var(--ink); } .alloc-row em { font-style: normal; text-align: right; } .alloc-row small { color: var(--muted); }
@@ -2878,7 +2885,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
   function afterProfile() { renderResult(); renderBuild(); renderProjection(); stepper(); side(); }
   function renderAll() { renderQuestions(); afterProfile(); }
   function reset() { S = clone(DEF); save(); renderAll(); }
-  VCC.plan = { color: (k) => COLOR[k], name: nm, estTag: () => tag('est'), renderAll, afterProfile, renderProjection, refreshProperty() { if (S.reSource === 'property' && prof().done && S.w) { buildOut(); schedule(); } }, reset, get state() { return S; } };
+  VCC.plan = { color: (k) => COLOR[k], name: nm, estTag: () => tag('est'), renderAll, afterProfile, renderProjection, refreshProperty() { if (S.reSource === 'property' && prof().done && S.w) { buildOut(); schedule(); } }, reset, apply(v) { ['amount', 'monthly', 'fee', 'infl', 'real'].forEach((k) => { if (v[k] !== S[k]) S.touched[k] = true; S[k] = v[k]; }); E.TYPES.forEach((k) => { S.assume[k] = { ret: v.ret[k], vol: v.vol[k] }; }); sync(); S.w = clone(v.w); S.scenario = 'custom'; save(); renderAll(); }, ready: () => prof().done, level: () => (prof().done ? prof().level : null), get state() { return S; } };
 })();
 
 ;
@@ -2888,7 +2895,7 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
   const VCC = (window.VCC = window.VCC || {});
   const E = VCC.planner, B = 10000;
   const es = () => VCC.i18n.lang === 'es', L = (a, b) => (es() ? b : a), F = () => VCC.fmt;
-  const S = { tab: 'table', sort: 'ratio', dir: -1, pick: ['us', 'bond', 're'] };
+  const S = { tab: 'table', sort: 'ratio', dir: -1, pick: E.TYPES.slice(), open: false, msg: '' };
   const INFO = {
     us: ['Broad US companies through shares or funds. Main source of long-term growth.', 'Empresas amplias de EE. UU. por acciones o fondos. Principal fuente de crecimiento de largo plazo.', 'High', 'Alta'],
     intl: ['Companies outside the US. Adds diversification and currency risk.', 'Empresas fuera de EE. UU. Aporta diversificación y riesgo cambiario.', 'High', 'Alta'],
@@ -2899,18 +2906,48 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
     cash: ['Deposits and very short-term instruments for needs and opportunities.', 'Depósitos e instrumentos de muy corto plazo para necesidades y oportunidades.', 'Immediate', 'Inmediata']
   };
   const Z = 1.2816;
-  function rows() {
-    const P = VCC.plan.state, A = P.assume;
-    return E.TYPES.map((k) => {
-      const r = A[k].ret / 100, v = A[k].vol / 100, g = (t) => B * Math.pow(1 + r, t);
-      return { k, w: P.w ? P.w[k] || 0 : null, ret: r, vol: v, ratio: v > 0 ? r / v : 0, bad: r - 1.65 * v, real: (1 + r) / (1 + P.infl / 100) - 1,
-        y1: g(1), y3: g(3), y5: g(5), y10: g(10), p: 1 - ncdf(v > 0 ? Math.log(1 + r) / v : 9) };
-    });
+  // Simulator: starts from the saved portfolio and does not change it until the user saves.
+  const KEY = 'vcc-sim', copy = (o) => JSON.parse(JSON.stringify(o));
+  function fromPlan() {
+    const P = VCC.plan.state, w = {}, ret = {}, vol = {};
+    E.TYPES.forEach((k) => { w[k] = (P.w || E.MODELS[2])[k] || 0; ret[k] = P.assume[k].ret; vol[k] = P.assume[k].vol; });
+    return { amount: P.amount, monthly: P.monthly, fee: P.fee, infl: P.infl, real: !!P.real, reinvest: true, years: 10, w, ret, vol };
+  }
+  function stored() { try { const v = JSON.parse(VCC.store.get(KEY) || 'null'); return v && v.w && v.ret && v.vol ? Object.assign(fromPlan(), v) : null; } catch (e) { return null; } }
+  const sim = () => stored() || fromPlan();
+  const keepSim = (v) => { try { VCC.store.set(KEY, v ? JSON.stringify(v) : 'null'); } catch (e) {} };
+  const sumW = (p) => E.TYPES.reduce((s, k) => s + p.w[k], 0);
+  const share = (p, k) => { const t = sumW(p); return t > 0 ? p.w[k] / t : 0; };
+  const netRet = (p, k) => (p.ret[k] - (k === 'cash' ? 0 : p.fee)) / 100;
+  const deflate = (p, t) => (p.real ? Math.pow(1 + p.infl / 100, -t) : 1);
+  // Value of one type after t years. Reinvesting uses the same formula as the projection step; without it, gains earn nothing more.
+  function worth(p, k, part, t, reinvest) {
+    const r = netRet(p, k), init = p.amount * part, yr = p.monthly * 12 * part;
+    let v;
+    if (reinvest) { let c = 0; for (let i = 1; i <= t; i++) c = c * (1 + r) + yr * Math.sqrt(1 + r); v = init * Math.pow(1 + r, t) + c; }
+    else v = init * (1 + r * t) + yr * t * Math.sqrt(1 + r) + yr * r * t * (t - 1) / 2;
+    return Math.max(0, v) * deflate(p, t);
+  }
+  function paid(p, part, t) { let v = p.amount * part; for (let j = 1; j <= t; j++) v += p.monthly * 12 * part * deflate(p, j - 0.5); return v; }
+
+  function row(p, k) {
+    const r = p.ret[k] / 100, v = p.vol[k] / 100, part = p.w[k] / 100, g = (t) => worth(p, k, part, t, p.reinvest);
+    return { k, w: p.w[k], ret: r, vol: v, ratio: v > 0 ? r / v : 0, bad: r - 1.65 * v, real: (1 + r) / (1 + p.infl / 100) - 1,
+      cap: p.amount * part, y1: g(1), y3: g(3), y5: g(5), y10: g(10), p: 1 - ncdf(v > 0 ? Math.log(1 + r) / v : 9) };
+  }
+  function rows() { const p = sim(); return E.TYPES.map((k) => row(p, k)); }
+  // The portfolio line: money adds up; risk uses the correlations.
+  function totalRow(p, rs) {
+    const add = (f) => rs.reduce((s, r) => s + r[f], 0), A = {};
+    E.TYPES.forEach((k) => { A[k] = { ret: p.ret[k], vol: p.vol[k] }; });
+    const x = E.stats(p.w, A) || { ret: 0, vol: 0, bad: 0 };
+    return { w: add('w'), ret: x.ret, vol: x.vol, ratio: x.vol > 0 ? x.ret / x.vol : 0, bad: x.bad, real: (1 + x.ret) / (1 + p.infl / 100) - 1,
+      cap: add('cap'), y1: add('y1'), y3: add('y3'), y5: add('y5'), y10: add('y10'), p: 1 - ncdf(x.vol > 0 ? Math.log(1 + x.ret) / x.vol : 9) };
   }
   function ncdf(x) { const t = 1 / (1 + 0.2316419 * Math.abs(x)), d = 0.3989423 * Math.exp(-x * x / 2); const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return x > 0 ? 1 - p : p; }
   const COLS = [
-    ['w', 'My portfolio', 'Mi portafolio', (v) => (v == null ? '—' : F().num(v, v % 1 ? 1 : 0) + '%')], ['ret', 'Return / yr', 'Retorno / año', (v) => F().pct(v)], ['real', 'After inflation', 'Sobre inflación', (v) => F().pct(v)],
-    ['vol', 'Volatility', 'Volatilidad', (v) => F().pct(v)], ['ratio', 'Return ÷ risk', 'Retorno ÷ riesgo', (v) => F().num(v, 2)], ['bad', 'Bad year', 'Año malo', (v) => F().pct(v)], ['p', 'Chance of a losing year', 'Prob. de año negativo', (v) => F().pct(v, 0)],
+    ['w', 'My portfolio %', 'Mi portafolio %', (v) => F().num(v, v % 1 ? 1 : 0) + '%'], ['ret', 'Return % / yr', 'Retorno % / año', (v) => F().pct(v)], ['real', 'After inflation', 'Sobre inflación', (v) => F().pct(v)],
+    ['vol', 'Volatility', 'Volatilidad', (v) => F().pct(v)], ['ratio', 'Return ÷ risk', 'Retorno ÷ riesgo', (v) => F().num(v, 2)], ['bad', 'Bad year', 'Año malo', (v) => F().pct(v)], ['p', 'Chance of a losing year', 'Prob. de año negativo', (v) => F().pct(v, 0)], ['cap', 'Capital today', 'Capital hoy', (v) => F().usd(v)],
     ['y1', '1 year', '1 año', (v) => F().usd(v)], ['y3', '3 years', '3 años', (v) => F().usd(v)], ['y5', '5 years', '5 años', (v) => F().usd(v)], ['y10', '10 years', '10 años', (v) => F().usd(v)]
   ];
   const name = (k) => `<i class="dot-c" style="background:${VCC.plan.color(k)}"></i>${VCC.plan.name(k)}`;
@@ -2918,19 +2955,120 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
   function tableView() {
     const rs = rows().sort((a, b) => (S.sort === 'k' ? VCC.plan.name(a.k).localeCompare(VCC.plan.name(b.k)) : (a[S.sort] || 0) - (b[S.sort] || 0)) * S.dir);
     const th = (k, l) => `<th aria-sort="${S.sort === k ? (S.dir < 0 ? 'descending' : 'ascending') : 'none'}"><button type="button" data-sort="${k}">${l}${S.sort === k ? (S.dir < 0 ? ' ▼' : ' ▲') : ''}</button></th>`;
-    return `<div class="tbl-scroll"><table class="tbl ex-table"><thead><tr>${th('k', L('Investment type', 'Tipo de inversión'))}${COLS.map(([k, a, b]) => th(k, L(a, b))).join('')}</tr></thead><tbody>${rs.map((r) => `<tr><td>${name(r.k)}<small>${L(INFO[r.k][0], INFO[r.k][1])}</small></td>${COLS.map(([k, , , f]) => `<td class="${['bad', 'real'].includes(k) ? (r[k] < 0 ? 'neg' : 'pos') : ''}">${f(r[k])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
-    <p class="note">${VCC.plan.estTag()} ${L('1 to 10 years: central value of $10,000 before costs and taxes. Uses the assumptions of your portfolio; they are not market quotes or forecasts.', '1 a 10 años: valor central de $10.000 antes de costos e impuestos. Usa los supuestos de tu portafolio; no son cotizaciones ni pronósticos.')}</p>`;
+    const p = sim(), tot = totalRow(p, rs), lv = VCC.plan.level();
+    const color = (k, v) => (['bad', 'real'].includes(k) ? (v < 0 ? 'neg' : 'pos') : '');
+    const edit = (m, k) => `<input type="number" inputmode="decimal" step="${m === 'w' ? 1 : 0.1}" min="${m === 'w' ? 0 : -20}" max="${m === 'w' ? 100 : 40}" data-m="${m}.${k}" aria-label="${VCC.plan.name(k)} ${m === 'w' ? '%' : L('return', 'retorno')}" value="${p[m][k]}"/>`;
+    const body = rs.map((r) => `<tr data-row="${r.k}"><td>${name(r.k)}<small>${L(INFO[r.k][0], INFO[r.k][1])}</small></td>${COLS.map(([k, , , f]) => (k === 'w' || k === 'ret' ? `<td>${edit(k, r.k)}</td>` : `<td data-c="${k}" class="${color(k, r[k])}">${f(r[k])}</td>`)).join('')}</tr>`).join('');
+    const foot = `<tr class="tot" data-row="tot"><td>${L('My portfolio', 'Mi portafolio')}</td>${COLS.map(([k, , , f]) => `<td data-c="${k}" class="${color(k, tot[k])}">${f(tot[k])}</td>`).join('')}</tr>`;
+    return `<div class="sim-prof"><span>${L('Start from a profile:', 'Partir de un perfil:')}</span>${LV.map((x, i) => `<button type="button" class="btn btn-sm ${E.TYPES.every((k) => p.w[k] === E.MODELS[i][k]) ? '' : 'btn-outline'}" data-model="${i}">${L(x[0], x[1])}${lv === i ? ' ★' : ''}</button>`).join('')}${lv == null ? '' : `<small>★ ${L('your profile', 'tu perfil')}</small>`}</div>
+    <div class="tbl-scroll"><table class="tbl ex-table"><thead><tr>${th('k', L('Investment type', 'Tipo de inversión'))}${COLS.map(([k, a, b]) => th(k, L(a, b))).join('')}</tr></thead><tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div>
+    <div class="svc-row mt"><button type="button" class="btn btn-outline btn-sm" id="simNorm">${L('Adjust to 100%', 'Ajustar a 100%')}</button><span id="simGap" class="note" role="status">${gap(p)}</span></div>
+    <p class="note">${VCC.plan.estTag()} ${L('Edit weights and returns in the table. Each type starts with its share of your capital and of the monthly contribution; 1 to 10 years is its value after costs, before taxes. Estimates, not forecasts.', 'Edita pesos y retornos en la tabla. Cada activo parte de su porción de tu capital y del aporte mensual; 1 a 10 años es su valor después de costos y antes de impuestos. Son estimaciones, no pronósticos.')}</p>`;
   }
-  function compareView() {
-    const rs = rows(), W = 760, H = 300, ml = 58, mr = 16, mt = 14, mb = 26, f = F();
-    const sel = rs.filter((r) => S.pick.includes(r.k));
-    const val = (r, t) => B * Math.pow(1 + r.ret, t), hi = Math.max(B * 1.1, ...sel.map((r) => val(r, 10)));
-    const step = hi > 18000 ? 2500 : hi > 13000 ? 1000 : 500, lo = Math.floor(Math.min(B, ...sel.map((r) => val(r, 10))) / step) * step, top = Math.ceil(hi / step) * step;
-    const X = (t) => ml + (W - ml - mr) * t / 10, Y = (v) => mt + (H - mt - mb) * (1 - (v - lo) / (top - lo)), tk = []; for (let v = lo; v <= top + 1; v += step) tk.push(v);
-    return `<div class="chips">${rs.map((r) => `<label class="${S.pick.includes(r.k) ? 'on' : ''}"><input type="checkbox" data-pick="${r.k}" ${S.pick.includes(r.k) ? 'checked' : ''}/>${name(r.k)}</label>`).join('')}</div>
-    ${sel.length ? `<div class="pc" id="exChart"><svg viewBox="0 0 ${W} ${H}" role="img" tabindex="0" aria-label="${L('Central growth of 10,000 dollars by type', 'Crecimiento central de 10.000 dólares por tipo')}">${tk.map((v) => `<line class="grid" x1="${ml}" x2="${W - mr}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${ml - 6}" y="${Y(v) + 4}" text-anchor="end">${f.usdK(v)}</text>`).join('')}${[0, 1, 3, 5, 10].map((t) => `<text x="${X(t)}" y="${H - 6}" text-anchor="middle">${t ? t + L('y', 'a') : L('Today', 'Hoy')}</text>`).join('')}${sel.map((r) => `<polyline fill="none" stroke-width="2" style="stroke:${VCC.plan.color(r.k)}" points="${Array.from({ length: 11 }, (_, t) => X(t).toFixed(1) + ',' + Y(val(r, t)).toFixed(1)).join(' ')}"/><circle r="4" cx="${X(10)}" cy="${Y(val(r, 10))}" stroke-width="2" style="fill:${VCC.plan.color(r.k)};stroke:var(--surface)"/>`).join('')}<line class="cross" x1="-9" x2="-9" y1="${mt}" y2="${H - mb}"/></svg><div class="tip" hidden></div></div><div class="lg">${sel.map((r) => `<span>${name(r.k)}</span>`).join('')}</div>` : `<p class="note">${L('Select at least one type.', 'Selecciona al menos un tipo.')}</p>`}
-    <div class="tbl-scroll"><table class="tbl"><thead><tr><th>${L('Central growth of $10,000', 'Crecimiento central de $10.000')}</th><th>1</th><th>3</th><th>5</th><th>10 ${L('years', 'años')}</th><th>${L('10 years: low – high', '10 años: bajo – alto')}</th></tr></thead><tbody>${sel.map((r) => `<tr><td>${name(r.k)}</td><td>${f.usd(r.y1)}</td><td>${f.usd(r.y3)}</td><td>${f.usd(r.y5)}</td><td><b>${f.usd(r.y10)}</b></td><td>${f.usdK(r.y10 * Math.exp(-Z * r.vol * Math.sqrt(10)))} – ${f.usdK(r.y10 * Math.exp(Z * r.vol * Math.sqrt(10)))}</td></tr>`).join('')}</tbody></table></div>
-    <p class="note">${VCC.plan.estTag()} ${L('The scale does not start at zero. The low–high range covers 8 of 10 cases under these assumptions.', 'La escala no empieza en cero. El rango bajo–alto cubre 8 de cada 10 casos con estos supuestos.')}</p>`;
+  function gap(p) {
+    const t = sumW(p), d = t - 100;
+    if (Math.abs(d) < 0.05) return '✓ ' + L('Weights add up to 100%.', 'Los pesos suman 100%.');
+    const money = F().usd(p.amount * Math.abs(d) / 100), pct = F().num(t, t % 1 ? 1 : 0);
+    return d > 0 ? L(`Weights add up to ${pct}%: you are allocating ${money} more than your capital.`, `Los pesos suman ${pct}%: estás asignando ${money} más que tu capital.`) : L(`Weights add up to ${pct}%: ${money} is still unallocated.`, `Los pesos suman ${pct}%: faltan ${money} por asignar.`);
+  }
+  // Update the numbers in place while typing, so the cursor stays in the field.
+  function refreshTable(out) {
+    const p = sim(), rs = E.TYPES.map((k) => row(p, k));
+    const put = (id, r) => out.querySelectorAll(`[data-row="${id}"] [data-c]`).forEach((td) => { const k = td.dataset.c, col = COLS.find((c) => c[0] === k); td.textContent = col[3](r[k]); if (k === 'bad' || k === 'real') td.className = r[k] < 0 ? 'neg' : 'pos'; });
+    rs.forEach((r) => put(r.k, r)); put('tot', totalRow(p, rs));
+    out.querySelector('#simGap').textContent = gap(p);
+  }
+  function normalize(v) {
+    const t = sumW(v); if (!t) return v;
+    const keys = E.TYPES.filter((k) => v.w[k] > 0); let acc = 0;
+    keys.forEach((k) => { v.w[k] = Math.round(v.w[k] / t * 1000) / 10; acc += v.w[k]; });
+    const big = keys.reduce((a, b) => (v.w[b] > v.w[a] ? b : a)); v.w[big] = Math.round((v.w[big] + 100 - acc) * 10) / 10;
+    return v;
+  }
+
+  // ---------- Charts ----------
+  const narrow = matchMedia('(max-width: 700px)');
+  let W = 760, H = 300; const ML = 46, MR = 16, MT = 14, MB = 26;
+  const size = () => { W = narrow.matches ? 360 : 760; H = narrow.matches ? 250 : 300; };
+  const yl = (t) => (t ? t + L('y', 'a') : L('Today', 'Hoy'));
+  function frame(p, max) {
+    size();
+    const raw = max / 4, mag = Math.pow(10, Math.floor(Math.log10(raw || 1))), step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((m) => m >= raw) || mag * 10, top = Math.ceil(max / step) * step || 1;
+    const X = (t) => ML + (W - ML - MR) * t / p.years, Y = (v) => MT + (H - MT - MB) * (1 - v / top);
+    const every = (p.years <= 10 ? 1 : p.years <= 20 ? 2 : 5) * (narrow.matches ? 2 : 1);
+    let g = '';
+    for (let v = 0; v <= top + step / 2; v += step) g += `<line class="grid" x1="${ML}" x2="${W - MR}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${ML - 6}" y="${Y(v) + 4}" text-anchor="end">${F().usdK(v)}</text>`;
+    for (let t = 0; t <= p.years; t += every) g += `<text x="${X(t)}" y="${H - 6}" text-anchor="middle">${yl(t)}</text>`;
+    return { X, Y, g };
+  }
+  const chart = (id, label, body) => `<div class="pc" data-sim="${id}"><svg viewBox="0 0 ${W} ${H}" role="img" tabindex="0" aria-label="${label}">${body}<line class="cross" x1="-9" x2="-9" y1="${MT}" y2="${H - MB}"/></svg><div class="tip" hidden></div></div>`;
+  const ys = (p) => Array.from({ length: p.years + 1 }, (_, t) => t);
+  function data(p) {
+    const types = E.TYPES.filter((k) => share(p, k) > 0);
+    const by = {}; types.forEach((k) => { by[k] = ys(p).map((t) => worth(p, k, share(p, k), t, p.reinvest)); });
+    const total = ys(p).map((t) => types.reduce((s, k) => s + by[k][t], 0));
+    const other = ys(p).map((t) => types.reduce((s, k) => s + worth(p, k, share(p, k), t, !p.reinvest), 0));
+    return { types, by, total, other, paid: ys(p).map((t) => paid(p, types.length ? 1 : 0, t)) };
+  }
+  function chartsView() {
+    const p = sim(), f = F(), d = data(p), n = p.years, on = E.TYPES.filter((k) => S.pick.includes(k));
+    const pts = (X, Y, a) => a.map((v, t) => X(t).toFixed(1) + ',' + Y(v).toFixed(1)).join(' ');
+    const each = {}; on.forEach((k) => { each[k] = ys(p).map((t) => worth(p, k, 1, t, p.reinvest)); });
+    const f1 = frame(p, Math.max(1, ...on.map((k) => Math.max(...each[k]))));
+    const c1 = chart('each', L('Each investment type over time', 'Cada tipo de inversión en el tiempo'), f1.g + on.map((k) => `<polyline fill="none" stroke-width="2" style="stroke:${VCC.plan.color(k)}" points="${pts(f1.X, f1.Y, each[k])}"/>`).join(''));
+    let html = '';
+    if (d.types.length) {
+      const f2 = frame(p, Math.max(1, ...d.total, ...d.other, ...d.paid));
+      let base = ys(p).map(() => 0), areas = '';
+      d.types.forEach((k) => { const top = base.map((v, t) => v + d.by[k][t]); areas += `<polygon points="${pts(f2.X, f2.Y, top)} ${base.map((v, t) => f2.X(t).toFixed(1) + ',' + f2.Y(v).toFixed(1)).reverse().join(' ')}" style="fill:${VCC.plan.color(k)};stroke:var(--surface)" stroke-width="1"/>`; base = top; });
+      const c2 = chart('mix', L('Weighted portfolio over time', 'Portafolio ponderado en el tiempo'), f2.g + areas + `<polyline fill="none" stroke-width="2.5" style="stroke:var(--ink)" points="${pts(f2.X, f2.Y, d.total)}"/><polyline fill="none" stroke-width="2" stroke-dasharray="7 4" style="stroke:var(--ink)" points="${pts(f2.X, f2.Y, d.other)}"/><polyline fill="none" stroke-width="2" stroke-dasharray="2 3" style="stroke:var(--ink)" points="${pts(f2.X, f2.Y, d.paid)}"/>`);
+      const end = d.total[n], gain = end - d.paid[n], diff = p.reinvest ? end - d.other[n] : d.other[n] - end;
+      const wr = d.types.reduce((s, k) => s + share(p, k) * p.ret[k] / 100, 0);
+      const gains = d.types.map((k) => ({ k, g: d.by[k][n] - paid(p, share(p, k), n) })).sort((a, b) => b.g - a.g), big = Math.max(1, ...gains.map((x) => Math.abs(x.g)));
+      const yrs = n + ' ' + L(n === 1 ? 'year' : 'years', n === 1 ? 'año' : 'años');
+      const kpi = (a, b, c) => `<div class="kpi"><span>${a}</span><strong>${b}</strong><small>${c}</small></div>`;
+      html = `<div class="kpis kpis4">${kpi(L(`Value in ${yrs}`, `Valor en ${yrs}`), f.usd(end), `${L('invested', 'aportado')} ${f.usd(d.paid[n])}`)}${kpi(L('Gain', 'Ganancia'), f.usd(gain), d.paid[n] > 0 ? f.pct(gain / d.paid[n]) + ' ' + L('on invested', 'sobre lo aportado') : '')}${kpi(L('Weighted return / yr', 'Retorno ponderado / año'), f.pct(wr), L('before costs', 'antes de costos'))}${kpi(p.reinvest ? L('Reinvesting adds', 'Reinvertir te suma') : L('You give up by not reinvesting', 'Dejas de ganar al no reinvertir'), f.usd(diff), L('compound interest effect', 'efecto del interés compuesto'))}</div>
+      <h4 class="sim-h">${L('Your weighted portfolio', 'Tu portafolio ponderado')}</h4>${c2}<div class="lg">${d.types.map((k) => `<span>${name(k)} ${f.num(share(p, k) * 100, 0)}%</span>`).join('')}<span><i style="background:var(--ink)"></i>${L('Total', 'Total')}</span><span>┅ ${p.reinvest ? L('Without reinvesting', 'Sin reinvertir') : L('Reinvesting', 'Reinvirtiendo')}</span><span>┈ ${L('Invested', 'Aportado')}</span></div>
+      <h4 class="sim-h">${L(`Gain each type contributes in ${yrs}`, `Cuánto gana cada activo en ${yrs}`)}</h4><div class="sim-bars">${gains.map((x) => `<div><span>${name(x.k)}</span><i><b style="width:${Math.abs(x.g) / big * 100}%;background:${x.g < 0 ? 'var(--red)' : VCC.plan.color(x.k)}"></b></i><strong>${f.usd(x.g)}</strong></div>`).join('')}</div>`;
+    } else html = `<p class="note">${L('Give a weight to at least one type.', 'Dale peso al menos a un tipo.')}</p>`;
+    return html + `<h4 class="sim-h">${L('Each type on its own', 'Cada activo en el tiempo')}</h4><p class="note">${L('The same money put entirely into each type, to compare them.', 'El mismo dinero puesto completo en cada tipo, para compararlos.')}</p>
+    <div class="chips">${E.TYPES.map((k) => `<label class="${S.pick.includes(k) ? 'on' : ''}"><input type="checkbox" data-pick="${k}" ${S.pick.includes(k) ? 'checked' : ''}/>${name(k)}</label>`).join('')}</div>${on.length ? c1 : `<p class="note">${L('Select at least one type.', 'Selecciona al menos un tipo.')}</p>`}
+    <div class="tbl-scroll"><table class="tbl"><thead><tr><th>${L('Type', 'Tipo')}</th><th>${L('Value', 'Valor')} · ${n} ${L('yr', 'años')}</th><th>${L('Low – high', 'Bajo – alto')}</th></tr></thead><tbody>${on.map((k) => { const v = each[k][n], x = Z * p.vol[k] / 100 * Math.sqrt(n); return `<tr><td>${name(k)}</td><td><b>${f.usd(v)}</b></td><td>${f.usdK(v * Math.exp(-x))} – ${f.usdK(v * Math.exp(x))}</td></tr>`; }).join('')}</tbody></table></div>
+    <p class="note">${VCC.plan.estTag()} ${L('Constant returns, no rebalancing, before taxes. Not a forecast or a guarantee. The low–high range is indicative (8 of 10 cases).', 'Retornos constantes, sin rebalanceo, antes de impuestos. No es un pronóstico ni una garantía. El rango bajo–alto es indicativo (8 de cada 10 casos).')}</p>`;
+  }
+  function wireCharts(root) {
+    size();
+    const p = sim(), f = F(), d = data(p), on = E.TYPES.filter((k) => S.pick.includes(k));
+    root.querySelectorAll('[data-sim]').forEach((el) => {
+      const svg = el.querySelector('svg'), tip = el.querySelector('.tip'), cr = el.querySelector('.cross'), mix = el.dataset.sim === 'mix';
+      let cur = p.years;
+      const row = (k, v) => `<div class="tr"><i style="background:${VCC.plan.color(k)}"></i>${VCC.plan.name(k)} <b>${f.usd(v)}</b></div>`;
+      const show = (t) => {
+        cur = t; const x = ML + (W - ML - MR) * t / p.years, r = svg.getBoundingClientRect(), px = x / W * r.width;
+        cr.setAttribute('x1', x); cr.setAttribute('x2', x); tip.hidden = false;
+        tip.innerHTML = `<b>${t ? t + ' ' + L(t === 1 ? 'year' : 'years', t === 1 ? 'año' : 'años') : L('Today', 'Hoy')}</b>` + (mix ? d.types.slice().reverse().map((k) => row(k, d.by[k][t])).join('') + `<div>${L('Total', 'Total')} <b>${f.usd(d.total[t])}</b></div><div>${L('Invested', 'Aportado')} ${f.usd(d.paid[t])}</div>` : on.map((k) => row(k, worth(p, k, 1, t, p.reinvest))).join(''));
+        tip.style.left = Math.max(0, Math.min(r.width - tip.offsetWidth, px + 10 + tip.offsetWidth > r.width ? px - tip.offsetWidth - 10 : px + 10)) + 'px';
+      };
+      const hide = () => { tip.hidden = true; cr.setAttribute('x1', -9); cr.setAttribute('x2', -9); };
+      svg.addEventListener('pointermove', (e) => { const r = svg.getBoundingClientRect(); show(Math.max(0, Math.min(p.years, Math.round(((e.clientX - r.left) / r.width * W - ML) / (W - ML - MR) * p.years)))); });
+      svg.addEventListener('pointerleave', hide); svg.addEventListener('blur', hide); svg.addEventListener('focus', () => show(cur));
+      svg.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') show(Math.max(0, cur - 1)); else if (e.key === 'ArrowRight') show(Math.min(p.years, cur + 1)); else return; e.preventDefault(); });
+    });
+  }
+
+  // ---------- Parameters ----------
+  function panel() {
+    const p = sim(), tot = sumW(p), f = F(), dirty = !!stored();
+    const num = (k, en, sp, step, min, max) => `<label class="fld"><span>${L(en, sp)}</span><input type="number" inputmode="decimal" min="${min}" max="${max}" step="${step}" data-p="${k}" value="${p[k]}"/></label>`;
+    const seg = (k, a, b) => `<div class="seg"><button type="button" data-flag="${k}" data-v="1" aria-pressed="${!!p[k]}">${a}</button><button type="button" data-flag="${k}" data-v="0" aria-pressed="${!p[k]}">${b}</button></div>`;
+    const cell = (m, k, step, min, max) => `<td><input type="number" inputmode="decimal" step="${step}" min="${min}" max="${max}" data-m="${m}.${k}" aria-label="${VCC.plan.name(k)} ${m}" value="${p[m][k]}"/></td>`;
+    return `<div class="card sim-panel"><h4>${L('Calibrate your scenario', 'Calibra tu escenario')}</h4>
+      <div class="fld-grid sim-grid">${num('amount', 'Initial amount ($)', 'Monto inicial ($)', 1000, 0, 1e9)}${num('monthly', 'Monthly contribution ($)', 'Aporte mensual ($)', 50, 0, 1e7)}${num('fee', 'Annual cost (%)', 'Costo anual (%)', 0.1, 0, 10)}${num('infl', 'Inflation (%)', 'Inflación (%)', 0.1, 0, 30)}</div>
+      <label class="sim-years"><span>${L('Horizon', 'Plazo')}: <b id="simY">${p.years}</b> ${L('years', 'años')}</span><input type="range" min="1" max="30" step="1" data-p="years" value="${p.years}"/></label>
+      <div class="sim-segs">${seg('reinvest', L('Reinvest gains (compound)', 'Reinvertir utilidades (compuesto)'), L('Do not reinvest', 'No reinvertir'))}${seg('real', L('Today’s dollars', 'Dólares de hoy'), L('Future dollars', 'Dólares futuros'))}</div>
+      <details ${S.open ? 'open' : ''} ${S.tab === 'table' ? 'hidden' : ''}><summary>${L('Weights and returns by type', 'Pesos y rentabilidad por activo')} · <span id="simTot" class="${Math.abs(tot - 100) < 0.05 ? 'w-ok' : 'w-bad'}">${f.num(tot, tot % 1 ? 1 : 0)}%</span></summary>
+        <div class="tbl-scroll"><table class="tbl sim-tbl"><thead><tr><th>${L('Type', 'Tipo')}</th><th>${L('Weight %', 'Peso %')}</th><th>${L('Return %/yr', 'Retorno %/año')}</th><th>${L('Volatility %', 'Volatilidad %')}</th></tr></thead><tbody>${E.TYPES.map((k) => `<tr><td>${name(k)}</td>${cell('w', k, 1, 0, 100)}${cell('ret', k, 0.1, -20, 40)}${cell('vol', k, 0.5, 0, 80)}</tr>`).join('')}</tbody></table></div></details>
+      <div class="svc-row mt"><button type="button" class="btn btn-outline btn-sm" id="simBack" ${dirty ? '' : 'disabled'}>${L('Bring back my saved values', 'Traer mis valores guardados')}</button>${VCC.plan.ready() ? `<button type="button" class="btn btn-sm" id="simSave">${L('Save to my portfolio', 'Guardar en mi portafolio')}</button>` : `<a class="btn btn-sm" href="#onboarding">${L('Complete my profile to save', 'Completa tu perfil para guardar')}</a>`}<span class="note" role="status">${S.msg || (dirty ? L('Testing: your saved portfolio has not changed.', 'Estás probando: tu portafolio guardado no ha cambiado.') : '')}</span></div></div>`;
   }
   function corrView() {
     return `<div class="tbl-scroll"><table class="tbl corr"><thead><tr><th></th>${E.TYPES.map((k) => `<th>${VCC.plan.name(k)}</th>`).join('')}</tr></thead><tbody>${E.TYPES.map((k) => `<tr><th scope="row">${name(k)}</th>${E.CORR[k].map((v, j) => `<td><span style="--v:${v}" class="${E.TYPES[j] === k ? 'self' : ''}">${F().num(v, 2)}</span></td>`).join('')}</tr>`).join('')}</tbody></table></div>
@@ -2940,26 +3078,56 @@ a.nav-co, a.nav-co[aria-current]{background:#f97316;color:#111;border-radius:6px
   function home() {
     const art = document.getElementById('heroArt'), cards = document.getElementById('typeCards'), f = F();
     if (art) art.innerHTML = `<p class="art-t">${L("Starting portfolios by investor profile", "Portafolios de partida por perfil de inversor")}</p><div class="facade" role="img" aria-label="${L('Five starting portfolios by profile', 'Cinco portafolios de partida por perfil')}">${E.MODELS.map((m, i) => `<div><div class="col">${E.TYPES.filter((k) => m[k] > 0).map((k) => `<i style="flex:${m[k]};background:${VCC.plan.color(k)}" title="${VCC.plan.name(k)} ${m[k]}%">${m[k] >= 14 ? '<b>' + m[k] + '%</b>' : ''}</i>`).join('')}</div><span>${L(LV[i][0], LV[i][1])}</span></div>`).join('')}</div><div class="lg">${E.TYPES.filter((k) => E.MODELS.some((m) => m[k] > 0)).map((k) => `<span><i style="background:${VCC.plan.color(k)}"></i>${VCC.plan.name(k)}</span>`).join('')}</div>`;
-    if (cards) cards.innerHTML = rows().map((r) => `<a href="#explorer" class="ftype"><b>${name(r.k)}</b><p>${L(INFO[r.k][0], INFO[r.k][1])}</p><dl><div><dt>${L('Return / yr', 'Retorno / año')}</dt><dd>${f.pct(r.ret)}</dd></div><div><dt>${L('Volatility', 'Volatilidad')}</dt><dd>${f.pct(r.vol)}</dd></div><div><dt>${L('Liquidity', 'Liquidez')}</dt><dd>${L(INFO[r.k][2], INFO[r.k][3])}</dd></div></dl></a>`).join('') + `<p class="note">${VCC.plan.estTag()} ${L('Generic assumptions you can change; not market quotes.', 'Supuestos genéricos que puedes cambiar; no son cotizaciones.')}</p>`;
+    if (cards) cards.innerHTML = E.TYPES.map((k) => ({ k, ret: VCC.plan.state.assume[k].ret / 100, vol: VCC.plan.state.assume[k].vol / 100 })).map((r) => `<a href="#explorer" class="ftype"><b>${name(r.k)}</b><p>${L(INFO[r.k][0], INFO[r.k][1])}</p><dl><div><dt>${L('Return / yr', 'Retorno / año')}</dt><dd>${f.pct(r.ret)}</dd></div><div><dt>${L('Volatility', 'Volatilidad')}</dt><dd>${f.pct(r.vol)}</dd></div><div><dt>${L('Liquidity', 'Liquidez')}</dt><dd>${L(INFO[r.k][2], INFO[r.k][3])}</dd></div></dl></a>`).join('') + `<p class="note">${VCC.plan.estTag()} ${L('Generic assumptions you can change; not market quotes.', 'Supuestos genéricos que puedes cambiar; no son cotizaciones.')}</p>`;
   }
+  const view = () => (S.tab === 'table' ? tableView() : S.tab === 'charts' ? chartsView() : corrView());
+  const limit = (i) => Math.min(Number(i.max), Math.max(Number(i.min), Number(i.value) || 0));
+  function changed(v, from) {
+    const root = document.getElementById('explorerTool'), out = root.querySelector('#exOut');
+    keepSim(v); S.msg = '';
+    root.querySelector('#simBack').disabled = false;
+    root.querySelector('.sim-panel [role="status"]').textContent = L('Testing: your saved portfolio has not changed.', 'Estás probando: tu portafolio guardado no ha cambiado.');
+    const t = sumW(v), el = root.querySelector('#simTot'); el.textContent = F().num(t, t % 1 ? 1 : 0) + '%'; el.className = Math.abs(t - 100) < 0.05 ? 'w-ok' : 'w-bad';
+    root.querySelector('#simY').textContent = v.years;
+    // Keep the other copy of the same field in step.
+    if (from && from.dataset.m) root.querySelectorAll(`[data-m="${from.dataset.m}"]`).forEach((i) => { if (i !== from) i.value = from.value; });
+    if (from && out.contains(from)) refreshTable(out); else draw(out);
+  }
+  function wireFields(box) {
+    box.querySelectorAll('[data-m]').forEach((i) => i.addEventListener('input', () => { if (i.value === '' || i.value === '-') return; const v = copy(sim()), [m, k] = i.dataset.m.split('.'); v[m][k] = limit(i); changed(v, i); }));
+  }
+  function wireOut(out) {
+    out.querySelectorAll('[data-sort]').forEach((b) => b.addEventListener('click', () => { const k = b.dataset.sort; if (S.sort === k) S.dir *= -1; else { S.sort = k; S.dir = k === 'k' ? 1 : -1; } draw(out); }));
+    out.querySelectorAll('[data-pick]').forEach((c) => c.addEventListener('change', () => { S.pick = c.checked ? S.pick.concat(c.dataset.pick) : S.pick.filter((x) => x !== c.dataset.pick); draw(out); }));
+    out.querySelectorAll('[data-model]').forEach((b) => b.addEventListener('click', () => { const v = copy(sim()); v.w = copy(E.MODELS[+b.dataset.model]); keepSim(v); S.msg = ''; render(); }));
+    const n = out.querySelector('#simNorm');
+    if (n) n.addEventListener('click', () => { keepSim(normalize(copy(sim()))); S.msg = ''; render(); });
+    wireFields(out);
+    wireCharts(out);
+  }
+  function draw(out) { out.innerHTML = view(); wireOut(out); }
   function render() {
     home();
     const root = document.getElementById('explorerTool');
     if (!root) return;
-    const tabs = [['table', 'Overview', 'Resumen'], ['compare', 'Compare', 'Comparar'], ['corr', 'Correlations', 'Correlaciones']];
-    root.innerHTML = `<div class="svc-tabs" role="tablist">${tabs.map(([k, a, b]) => `<button type="button" role="tab" data-ex="${k}" aria-selected="${S.tab === k}">${L(a, b)}</button>`).join('')}</div><div class="card">${S.tab === 'table' ? tableView() : S.tab === 'compare' ? compareView() : corrView()}</div><div class="svc-row svc-end"><a class="btn btn-dark btn-sm" href="#build">${L('Use in my portfolio', 'Usar en mi portafolio')}</a></div>`;
-    root.querySelectorAll('[data-ex]').forEach((b) => b.addEventListener('click', () => { S.tab = b.dataset.ex; render(); }));
-    root.querySelectorAll('[data-sort]').forEach((b) => b.addEventListener('click', () => { const k = b.dataset.sort; if (S.sort === k) S.dir *= -1; else { S.sort = k; S.dir = k === 'k' ? 1 : -1; } render(); }));
-    root.querySelectorAll('[data-pick]').forEach((c) => c.addEventListener('change', () => { S.pick = c.checked ? S.pick.concat(c.dataset.pick) : S.pick.filter((x) => x !== c.dataset.pick); render(); }));
-    const ch = root.querySelector('#exChart');
-    if (ch) {
-      const svg = ch.querySelector('svg'), tip = ch.querySelector('.tip'), cr = ch.querySelector('.cross'), sel = rows().filter((r) => S.pick.includes(r.k)); let cur = 10;
-      const show = (t) => { cur = t; const x = 58 + (760 - 74) * t / 10, r = svg.getBoundingClientRect(), px = x / 760 * r.width; cr.setAttribute('x1', x); cr.setAttribute('x2', x); tip.hidden = false; tip.innerHTML = `<b>${t ? t + ' ' + L(t === 1 ? 'year' : 'years', t === 1 ? 'año' : 'años') : L('Today', 'Hoy')}</b>` + sel.slice().sort((a, b) => b.ret - a.ret).map((s) => `<div class="tr">${name(s.k)} <b>${F().usd(B * Math.pow(1 + s.ret, t))}</b></div>`).join(''); tip.style.left = Math.max(0, px + 12 + tip.offsetWidth > r.width ? px - tip.offsetWidth - 12 : px + 12) + 'px'; };
-      const hide = () => { tip.hidden = true; cr.setAttribute('x1', -9); cr.setAttribute('x2', -9); };
-      svg.addEventListener('pointermove', (e) => { const r = svg.getBoundingClientRect(); show(Math.max(0, Math.min(10, Math.round(((e.clientX - r.left) / r.width * 760 - 58) / (760 - 74) * 10)))); });
-      svg.addEventListener('pointerleave', hide); svg.addEventListener('blur', hide); svg.addEventListener('focus', () => show(cur));
-      svg.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') show(Math.max(0, cur - 1)); else if (e.key === 'ArrowRight') show(Math.min(10, cur + 1)); else return; e.preventDefault(); });
-    }
+    const tabs = [['table', 'Table', 'Tabla'], ['charts', '📈 Charts', '📈 Gráficas'], ['corr', 'Correlations', 'Correlaciones']];
+    root.innerHTML = `${panel()}<div class="svc-tabs" role="tablist">${tabs.map(([k, a, b]) => `<button type="button" role="tab" data-ex="${k}" aria-selected="${S.tab === k}">${L(a, b)}</button>`).join('')}</div><div class="card" id="exOut">${view()}</div><div class="svc-row svc-end"><a class="btn btn-dark btn-sm" href="#build">${L('Go to my portfolio', 'Ir a mi portafolio')}</a></div>`;
+    const out = root.querySelector('#exOut');
+    root.querySelectorAll('[data-ex]').forEach((b) => b.addEventListener('click', () => { S.tab = b.dataset.ex; S.msg = ''; render(); }));
+    root.querySelectorAll('[data-p]').forEach((i) => i.addEventListener('input', () => { if (i.value === '') return; const v = copy(sim()); v[i.dataset.p] = limit(i); changed(v, i); }));
+    wireFields(root.querySelector('.sim-panel'));
+    root.querySelectorAll('[data-flag]').forEach((b) => b.addEventListener('click', () => { const v = copy(sim()); v[b.dataset.flag] = b.dataset.v === '1'; keepSim(v); S.msg = ''; render(); }));
+    root.querySelector('details').addEventListener('toggle', (e) => { S.open = e.target.open; });
+    root.querySelector('#simBack').addEventListener('click', () => { keepSim(null); S.msg = L('Your saved values are back.', 'Volvieron tus valores guardados.'); render(); });
+    const sv = root.querySelector('#simSave');
+    if (sv) sv.addEventListener('click', () => {
+      const v = sim(), t = sumW(v);
+      if (Math.abs(t - 100) > 0.05) { S.msg = L('Weights must add up to 100% to save.', 'Los pesos deben sumar 100% para guardar.'); S.open = true; render(); return; }
+      const keep = { years: v.years, reinvest: v.reinvest };
+      keepSim(null); S.msg = L('Saved to your portfolio.', 'Guardado en tu portafolio.'); VCC.plan.apply(v);
+      keepSim(Object.assign(fromPlan(), keep)); render();
+    });
+    wireOut(out);
   }
   VCC.explorer = { render };
 })();
